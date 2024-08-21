@@ -10,3 +10,8 @@ Before configuring the project, complete the configuration of Server Clusters, S
 See the screenshot below for how to add.
 
 ![image](https://github.com/user-attachments/assets/271a010f-b24e-4c45-aa0f-225326dda8dd)
+
+## 1.2 Configure Servers
+Add servers, including filling in the Server Name, Server IP, SSH Port, and selecting the newly added cluster.
+
+![image](https://github.com/user-attachments/assets/e90987a1-bb40-45b4-b393-7ac84c42cc8b)
