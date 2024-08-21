@@ -38,4 +38,7 @@ brew services start mariadb
 ```
 After installation, you can use the mysql_secure_installation command for security settings.
 
+# 2. Deploy Public Key
+
+Copy the ssh id_rsa.pub of the machine where CelerBuild is deployed to the authorized_keys of the remote server's ssh.
 
