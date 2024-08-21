@@ -44,8 +44,11 @@ Fill in the basic project settings according to your situation.
 ## 2.2 Project Deployment Settings
 
 * Deployment User: The user who deploys the server, ensuring that this user exists on each server in the service cluster and has permission to execute commands.
-* Build Commands: The packaging command, the following example packages the compiled files, compresses them, and stores them in the local deployment repository, waiting for subsequent deployment.
+* Build Commands: Assuming that the build command for your project is `make build`, and the built package is in the build directory, you need to compress it and store it in the local deployment repository pending subsequent deployment. Here are the specific commands:
 ```
 make build && cd build && tar -zcvf ${LOCAL_PACKAGE_FILE} *
-
 ```
+
+In the above example, `make build && cd build` you need to adjust according to your own project situation, but this command `tar -zcvf ${LOCAL_PACKAGE_FILE} *`  must be used, because the system will automatically help you to complete the compression and stored in the local deployment repository waiting for the subsequent deployment  
+
+
