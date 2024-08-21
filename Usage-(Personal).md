@@ -1,4 +1,4 @@
-> Assuming you have subscribed to the Standard version.
+> Assuming you have subscribed to the Standard or Pro version.
 
 After installing CelerBuild, the built-in admin user is: admin. The default password is: adminadmin (please change the password after logging in).
 
