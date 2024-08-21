@@ -49,6 +49,7 @@ Fill in the basic project settings according to your situation.
 make build && cd build && tar -zcvf ${LOCAL_PACKAGE_FILE} *
 ```
 
-In the above example, `make build && cd build` you need to adjust according to your own project situation, but this command `tar -zcvf ${LOCAL_PACKAGE_FILE} *`  must be used, because the system will automatically help you to complete the compression and stored in the local deployment repository waiting for the subsequent deployment  
+In the above example, `make build && cd build` you need to adjust according to your own project situation, but this command `tar -zcvf ${LOCAL_PACKAGE_FILE} *`  must be used, because the system will automatically help you to complete the compression and stored in the local deployment repository waiting for the subsequent deployment.  
 
-
+* Pre-deployment Commands: This is an optional field, you can leave it blank or fill it in according to your situation.
+* Post-deployment Commands: This is an optional field, you can leave it blank or fill it in according to your situation.
