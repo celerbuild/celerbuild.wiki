@@ -55,3 +55,12 @@ In the above example, `make build && cd build` you need to adjust according to y
 * Post-deployment Commands: This is an optional field, you can leave it blank or fill it in according to your situation.
 
 ![image](https://github.com/user-attachments/assets/aca2ea1c-63c2-450c-8632-92811ea170a8)
+
+# 3. Initiate Deployment
+Click `Deployment/Applications`, click Apply for Deployment, initiate a ticket, fill in the title and description, click the sync icon next to Branch to sync the branch or tag, select the branch or tag to deploy, and click `submit` to submit.
+![image](https://github.com/user-attachments/assets/f7a17c9b-6611-4b98-8ac7-ed47304c06c8)
+![image](https://github.com/user-attachments/assets/470a0887-6d04-49a1-9a0a-801cd075c7fe)
+
+You can view the submitted ticket information in Tickets. For the standard version, the system will automatically approve it without review. For the Pro version, you can enable review to facilitate internal team review.
+
+
