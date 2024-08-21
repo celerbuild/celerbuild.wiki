@@ -38,3 +38,5 @@ Fill in the basic project settings according to your situation.
 * Target Repository Version Retention: Limit number of project packages stored before deployment.
 * Select Branch/Tag: Choosing whether to use branch or tag deployment.
 * Server Cluster: Select the corresponding Server Cluster for deployment.
+
+![image](https://github.com/user-attachments/assets/a608ecbf-73d6-46ac-ba13-d4b65054abd6)
