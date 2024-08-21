@@ -63,4 +63,10 @@ Click `Deployment/Applications`, click Apply for Deployment, initiate a ticket, 
 
 You can view the submitted ticket information in Tickets. For the standard version, the system will automatically approve it without review. For the Pro version, you can enable review to facilitate internal team review.
 
+# 4. Execute Deployment Task
 
+After the Deployment/Applications request is completed, there will be a corresponding ticket task in Tasks, which is NotExecuted by default. Click `Deployment` to start the deployment, and in the deployment interface, click `start` to begin the deployment.
+
+![image](https://github.com/user-attachments/assets/117d5e75-4039-4244-8562-7e21686bd328)
+
+![image](https://github.com/user-attachments/assets/231f01b9-214d-400f-ba51-1f9c1e30737b)
