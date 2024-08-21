@@ -25,7 +25,7 @@ The Envs configuration is built-in by default, you can choose not to configure i
 # 2. Project Configuration
 Project configuration is divided into basic settings and deployment settings.
 
-2.1 Basic Project Settings
+## 2.1 Basic Project Settings
 
 Fill in the basic project settings according to your situation.
 
@@ -40,3 +40,12 @@ Fill in the basic project settings according to your situation.
 * Server Cluster: Select the corresponding Server Cluster for deployment.
 
 ![image](https://github.com/user-attachments/assets/a608ecbf-73d6-46ac-ba13-d4b65054abd6)
+
+## 2.2 Project Deployment Settings
+
+* Deployment User: The user who deploys the server, ensuring that this user exists on each server in the service cluster and has permission to execute commands.
+* Build Commands: The packaging command, the following example packages the compiled files, compresses them, and stores them in the local deployment repository, waiting for subsequent deployment.
+```
+make build && cd build && tar -zcvf ${LOCAL_PACKAGE_FILE} *
+
+```
