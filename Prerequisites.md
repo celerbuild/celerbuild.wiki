@@ -1,8 +1,8 @@
 Supports deployment on Linux and Mac OS environments. Windows deployment is not supported.
 
-## 1. Install MariaDB
+# 1. Install MariaDB
 
-Install MariaDB on Linux
+## Install MariaDB on Linux
 On Linux, different distributions have different installation methods:
 
 ### Ubuntu/Debian
@@ -14,3 +14,17 @@ sudo systemctl start mariadb
 sudo systemctl enable mariadb
 sudo mysql_secure_installation
 ```
+When running the mysql_secure_installation command, follow the prompts for security settings.
+
+### CentOS/RHEL
+
+```linux
+sudo yum update
+sudo yum install mariadb-server
+sudo systemctl start mariadb
+sudo systemctl enable mariadb
+sudo mysql_secure_installation
+```
+When running the mysql_secure_installation command, follow the prompts for security settings.
+
+## Install MariaDB on Mac OS
