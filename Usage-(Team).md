@@ -38,7 +38,7 @@ Create a cluster of servers in preparation for adding servers later.
 Adding one or more servers involves filling in the server name, server IP, SSH port, and selecting the server cluster that has been created.
 ![image](https://github.com/user-attachments/assets/22a3cc9b-b25e-4255-8d06-7090e122e2d8)
 
-# 2.Space Owner Perspective
+# 2. Space Owner Perspective
 
 ## 2.1 Create Project
 Admins or space owners can create projects. For usage see `Project Configuration` in the `Usage (Personal)` section.
@@ -52,4 +52,18 @@ The project owner can designate a developer as the master to share review permis
 
 ![image](https://github.com/user-attachments/assets/5b0eca9a-dac8-433b-a139-b20be847c0da)
 
-# 3.Project Owner Perspective
+# 3. Project Owner Perspective
+Have full project management access, including viewing, editing, project deployment review and project member management.
+
+# 4. Project Master Perspective
+
+Own the project deployment review. when the applicant applies for project deployment, it will appear in the list of assigned project reviewers.
+
+# 5. Developer Perspective
+
+Developers can log in and initiate a deployment request under “Deployment/Requests”, selecting who to review (the owner of the project or the master of the project).
+
+Once approved, the applicant can publish the task under “Tasks”. For information on initiating and executing deployment tasks, see the “Usage (Personal)” section.
+
+# 6. Reporter Perspective
+Can only view tickets and deployment tasks.
