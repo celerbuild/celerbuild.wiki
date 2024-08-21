@@ -11,29 +11,29 @@ The Pro version is mainly for team use. It adds Users, Spaces, and Members on to
   - Developer: Can apply for deployment and rollback.
   - Reporter: Can only view tickets and deployment tasks.
 
-# Admin Perspective
+# 1. Admin Perspective
 
 Assuming your team has 3 people: one leader (you) and two developers.
 
 After installing CelerBuild, the admin completes adding users, adding spaces, adding Server Clusters, and adding Servers.
 
-## 1.Add Users
+## 1.1 Add Users
 By default, you log in as the admin user. The leader can act as the admin and first create two developers under Users.
 ![image](https://github.com/user-attachments/assets/3511225d-a121-4e4b-bcfe-c99c8ab019aa)
 
-## 2. Add Space
+## 1.2 Add Space
 
 Regarding Spaces, there is a default space named `default`. You can choose to add more. For the created spaces, you can set the owner. The space owner can create projects within that space.
 
 ![image](https://github.com/user-attachments/assets/4d44358f-c863-4e6b-8f06-06db8a61975b)
 
-## 3.Add Server Cluster
+## 1.3 Add Server Cluster
 
 Create a cluster of servers in preparation for adding servers later.
 
 ![image](https://github.com/user-attachments/assets/c9c933dd-761e-4a3f-9bb4-b663edad3823)
 
-## 4.Add Server
+## 1.4 Add Server
 
 Adding one or more servers involves filling in the server name, server IP, SSH port, and selecting the server cluster that has been created.
 ![image](https://github.com/user-attachments/assets/22a3cc9b-b25e-4255-8d06-7090e122e2d8)
