@@ -28,3 +28,14 @@ sudo mysql_secure_installation
 When running the mysql_secure_installation command, follow the prompts for security settings.
 
 ## Install MariaDB on Mac OS
+
+On Mac OS, you can use Homebrew to install MariaDB:
+
+```linux
+brew update
+brew install mariadb
+brew services start mariadb
+```
+After installation, you can use the mysql_secure_installation command for security settings.
+
+
