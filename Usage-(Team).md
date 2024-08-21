@@ -38,4 +38,4 @@ Create a cluster of servers in preparation for adding servers later.
 Adding one or more servers involves filling in the server name, server IP, SSH port, and selecting the server cluster that has been created.
 ![image](https://github.com/user-attachments/assets/22a3cc9b-b25e-4255-8d06-7090e122e2d8)
 
- 
+# 2.Space Owner Perspective
