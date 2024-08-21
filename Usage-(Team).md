@@ -61,9 +61,9 @@ Own the project deployment review. when the applicant applies for project deploy
 
 # 5. Developer Perspective
 
-Developers can log in and initiate a deployment request under “Deployment/Requests”, selecting who to review (the owner of the project or the master of the project).
+Developers can log in and initiate a deployment request under `Deployment/Requests`, selecting who to review (the owner of the project or the master of the project).
 
-Once approved, the applicant can publish the task under “Tasks”. For information on initiating and executing deployment tasks, see the “Usage (Personal)” section.
+Once approved, the applicant can publish the task under `Tasks`. For information on initiating and executing deployment tasks, see the `Usage (Personal)` section.
 
 # 6. Reporter Perspective
 Can only view tickets and deployment tasks.
