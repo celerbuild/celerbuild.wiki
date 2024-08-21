@@ -1,1 +1,1 @@
-Features
+Supports deployment on Linux and Mac OS environments. Windows deployment is not supported.
