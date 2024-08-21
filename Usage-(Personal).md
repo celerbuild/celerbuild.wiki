@@ -15,3 +15,26 @@ See the screenshot below for how to add.
 Add servers, including filling in the Server Name, Server IP, SSH Port, and selecting the newly added cluster.
 
 ![image](https://github.com/user-attachments/assets/e90987a1-bb40-45b4-b393-7ac84c42cc8b)
+
+## 1.3 Configure Envs
+
+The Envs configuration is built-in by default, you can choose not to configure it or modify it according to your situation.
+
+![image](https://github.com/user-attachments/assets/e4933f9f-b10c-4a32-a0a7-b906f677464f)
+
+# 2. Project Configuration
+Project configuration is divided into basic settings and deployment settings.
+
+2.1 Basic Project Settings
+
+Fill in the basic project settings according to your situation.
+
+* Project Name: Fill in the corresponding project name. 
+* Environment: Select the environment to deploy. In this example, it is a development environment, so select dev.
+* Space Selection: After the standard version, you can select default. The Pro version allows adding more.
+* Git Repository: Fill in the corresponding git project address.
+* Target Deployment Path: Target deployment address.
+* Target Deployment Repository Path: Where project packages are stored before deployment.
+* Target Repository Version Retention: Limit number of project packages stored before deployment.
+* Select Branch/Tag: Choosing whether to use branch or tag deployment.
+* Server Cluster: Select the corresponding Server Cluster for deployment.
