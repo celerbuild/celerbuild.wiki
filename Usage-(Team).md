@@ -39,3 +39,17 @@ Adding one or more servers involves filling in the server name, server IP, SSH p
 ![image](https://github.com/user-attachments/assets/22a3cc9b-b25e-4255-8d06-7090e122e2d8)
 
 # 2.Space Owner Perspective
+
+## 2.1 Create Project
+Admins or space owners can create projects. For usage see `Project Configuration` in the `Usage (Personal)` section.
+
+## 2.2 Add Project Members
+Admins or space owners can add project members for the project.
+![image](https://github.com/user-attachments/assets/d0428fde-85e5-4667-8fbe-26fc11c1b97e)
+
+## 2.3 Set Project Master
+The project owner can designate a developer as the master to share review permissions. This developer will then have review rights and can appear in the reviewer list when developers apply for deployment.
+
+![image](https://github.com/user-attachments/assets/5b0eca9a-dac8-433b-a139-b20be847c0da)
+
+# 3.Project Owner Perspective
