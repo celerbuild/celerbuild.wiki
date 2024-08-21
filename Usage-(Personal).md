@@ -53,3 +53,5 @@ In the above example, `make build && cd build` you need to adjust according to y
 
 * Pre-deployment Commands: This is an optional field, you can leave it blank or fill it in according to your situation.
 * Post-deployment Commands: This is an optional field, you can leave it blank or fill it in according to your situation.
+
+![image](https://github.com/user-attachments/assets/aca2ea1c-63c2-450c-8632-92811ea170a8)
