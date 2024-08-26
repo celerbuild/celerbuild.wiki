@@ -10,7 +10,7 @@ CelerBuild is a simple, self-hosted deployment system that can be used by indivi
 * Supports project management
 * Supports parallel deployment & rollback
 * Supports ticket management
-* Supports deployment task management
+* Supports task management
 * Supports user management (Pro plan)
 * Supports project member management (Pro plan)
 * Supports space management (Pro plan)
