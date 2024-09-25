@@ -1,4 +1,4 @@
-> Assuming you have subscribed to the Pro version.
+> Assuming you have subscribed to the Pro plan.
 
 The Pro version is mainly for team use. It adds Users, Spaces, and Members on top of the standard version.
 
