@@ -1,6 +1,6 @@
 # Compare Plans
 
-|Features   | Standard     | Pro                   |
+|Offering Details   | Standard     | Pro                   |
 |-----------| -----------  | -----------           |
 |Server cluster management |  ✅     |    ✅       |
 |Project management        |  ✅     |    ✅        |
@@ -12,3 +12,4 @@
 |Project member management        |  ❌    |    ✅        |
 |Ticket review & revoke        |  ❌    |    ✅        |
 |Notifications        |  ❌    |    ✅        |
+|Technical support |✅  |✅ （Priority） |
