@@ -13,3 +13,7 @@
 |Ticket review & revoke        |  ❌    |    ✅        |
 |Notifications        |  ❌    |    ✅        |
 |Technical support |✅  |✅ （Priority） |
+
+
+
+If you haven't subscribed yet, go subscribe: https://celerbuild.com/pricing
