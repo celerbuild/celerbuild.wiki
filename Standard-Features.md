@@ -1,4 +1,4 @@
-# Standard Features
+## Table of Contents
 - [Server Clusters](#server-clusters)
 - [Server Management](#server-management)
 - [Environment Management](#environment-management)
