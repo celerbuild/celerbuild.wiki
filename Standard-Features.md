@@ -69,3 +69,5 @@ Deploy to multiple servers simultaneously with real-time progress tracking and l
 * Efficient parallel deployments
 * Real-time progress monitoring
 * Comprehensive deployment logs
+
+Note: The deployment is in a window, and the corresponding logs are in the same window. The figure is just to show that there are two tabs: progress and logs.
