@@ -1,10 +1,10 @@
 ## Table of Contents
 - [Home](https://github.com/celerbuild/celerbuild/wiki)
+- [How it works](https://github.com/celerbuild/celerbuild/wiki/How-it-works)
 - Prerequisites
   - [Dependencies](https://github.com/celerbuild/celerbuild/wiki/Dependencies)
   - [Download and Run](https://github.com/celerbuild/celerbuild/wiki/Download-and-Run)
 
-- [How it works](https://github.com/celerbuild/celerbuild/wiki/How-it-works)
 - Features & Plans
   - [Plans](https://github.com/celerbuild/celerbuild/wiki/Plans)
   - [Standard Features](https://github.com/celerbuild/celerbuild/wiki/Standard-Features)
