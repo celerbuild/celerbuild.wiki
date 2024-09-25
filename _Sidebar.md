@@ -12,3 +12,4 @@
 
 - [For Individuals](https://github.com/celerbuild/celerbuild/wiki/For-Individuals)
 - [For Teams](https://github.com/celerbuild/celerbuild/wiki/For-Teams)
+- [FAQ](https://github.com/celerbuild/celerbuild/wiki/FAQ)
