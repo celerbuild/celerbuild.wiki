@@ -65,6 +65,9 @@ Have full project management access, including viewing, editing, project deploym
 
 Own the project deployment review. when the applicant applies for project deployment, it will appear in the list of assigned project reviewers.
 
+![image](https://github.com/user-attachments/assets/ca28e4ad-e0ac-4aa4-bc74-82a867845770)
+
+
 # 5. Developer Role
 
 Developers can log in and initiate a deployment request under `Deployment/Requests`, selecting who to review (the owner of the project or the master of the project).
