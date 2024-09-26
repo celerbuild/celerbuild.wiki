@@ -89,6 +89,8 @@ Click `Deployment/Applications`, click Apply for Deployment, initiate a ticket, 
 
 ![image](https://github.com/user-attachments/assets/34ec7d41-d062-4e29-909c-5f74f393d167)
 
+![image](https://github.com/user-attachments/assets/2dc45988-1076-45a9-b15f-45619d7d911e)
+
 
 You can view the submitted ticket information in Tickets. For the standard version, the system will automatically approve it without review. For the Pro version, you can enable review to facilitate internal team review.
 
