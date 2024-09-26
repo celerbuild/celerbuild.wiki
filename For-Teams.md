@@ -55,6 +55,12 @@ The project owner can designate a developer as the master to share review permis
 # 3. Project Owner Role
 Have full project management access, including viewing, editing, project deployment review and project member management.
 
+![image](https://github.com/user-attachments/assets/c5db308c-3355-4479-b662-87ffac145919)
+
+![image](https://github.com/user-attachments/assets/a21b9a17-7482-462b-aef0-11ac3aba75ac)
+
+![image](https://github.com/user-attachments/assets/570e7bf0-deae-4aaf-8b92-8b456338409f)
+
 # 4. Project Master Role
 
 Own the project deployment review. when the applicant applies for project deployment, it will appear in the list of assigned project reviewers.
