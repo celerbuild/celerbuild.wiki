@@ -15,7 +15,7 @@ Next, set up your project with both basic and deployment-specific settings. This
 ## 3. Initiate Deployment
 Once your project is configured, you can start the deployment process. This involves creating a deployment ticket and selecting the branch or tag to deploy.
 
-[Understand how to Initiate Deployment](./for_individuals/initiate_deployment)
+[Understand how to Initiate Deployment](#3-initiate-deployment-1)
 
 ## 4. Execute Deployment Task
 Finally, execute the deployment task. This step walks you through starting the deployment process and monitoring its progress.
