@@ -75,4 +75,10 @@ Developers can log in and initiate a deployment request under `Deployment/Reques
 Once approved, the applicant can publish the task under `Tasks`. For information on initiating and executing deployment tasks, see the `Usage (Personal)` section.
 
 # 6. Reporter Role
-Can only view tickets and deployment tasks.
+Reporters can view only tickets and deployment tasks, as well as projects for deployment tasks.
+
+![image](https://github.com/user-attachments/assets/e68a41b2-6c36-4899-a2de-acbadea38241)
+
+![image](https://github.com/user-attachments/assets/5e9f6c74-708b-4b62-af1e-3c12d10c2d78)
+
+
