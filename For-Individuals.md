@@ -5,7 +5,7 @@ CelerBuild offers a streamlined process for setting up and managing your deploym
 ## 1. Base Module Configuration
 Begin by configuring the fundamental components of your deployment environment. This includes setting up server clusters, individual servers, and environments (Envs).
 
-[Learn more about Base Module Configuration](./for_individuals/base_module_configuration)
+[Learn more about Base Module Configuration](#1-base-module-configuration-1)
 
 ## 2. Project Configuration
 Next, set up your project with both basic and deployment-specific settings. This step involves configuring your project's details, Git repository, deployment paths, and build commands.
