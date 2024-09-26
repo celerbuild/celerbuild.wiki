@@ -57,6 +57,8 @@ Have full project management access, including viewing, editing, project deploym
 
 ![image](https://github.com/user-attachments/assets/c5db308c-3355-4479-b662-87ffac145919)
 
+![image](https://github.com/user-attachments/assets/1e7604b7-41a1-4c75-945d-00c59e7e3758)
+
 ![image](https://github.com/user-attachments/assets/570e7bf0-deae-4aaf-8b92-8b456338409f)
 
 # 4. Project Master Role
