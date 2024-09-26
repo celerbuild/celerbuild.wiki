@@ -67,6 +67,9 @@ Own the project deployment review. when the applicant applies for project deploy
 
 ![image](https://github.com/user-attachments/assets/ca28e4ad-e0ac-4aa4-bc74-82a867845770)
 
+When you receive a review deployment request from a developer, you can go to notifications
+
+![image](https://github.com/user-attachments/assets/250a2cc2-5f31-4261-8b67-2521b81647ee)
 
 # 5. Developer Role
 
