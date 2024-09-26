@@ -10,7 +10,7 @@ Begin by configuring the fundamental components of your deployment environment. 
 ## 2. Project Configuration
 Next, set up your project with both basic and deployment-specific settings. This step involves configuring your project's details, Git repository, deployment paths, and build commands.
 
-[Explore Project Configuration](./for_individuals/project_configuration)
+[Explore Project Configuration](#2-project-configuration-1)
 
 ## 3. Initiate Deployment
 Once your project is configured, you can start the deployment process. This involves creating a deployment ticket and selecting the branch or tag to deploy.
