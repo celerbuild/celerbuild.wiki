@@ -1,7 +1,7 @@
 ## Table of Contents
 - [Home](https://github.com/celerbuild/celerbuild/wiki)
 - [How it works](https://github.com/celerbuild/celerbuild/wiki/How-it-works)
-- Prerequisites
+- [Prerequisites](https://github.com/celerbuild/celerbuild/wiki/Prerequisites)
   - [Dependencies](https://github.com/celerbuild/celerbuild/wiki/Dependencies)
   - [Download and Run](https://github.com/celerbuild/celerbuild/wiki/Download-and-Run)
 
