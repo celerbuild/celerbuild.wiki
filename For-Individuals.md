@@ -39,7 +39,7 @@ Fill in the basic project settings according to your situation.
 * Select Branch/Tag: Choosing whether to use branch or tag deployment.
 * Server Cluster: Select the corresponding Server Cluster for deployment.
 
-![image](https://github.com/user-attachments/assets/a608ecbf-73d6-46ac-ba13-d4b65054abd6)
+![image](https://github.com/user-attachments/assets/a50f187d-5d7d-493f-9af9-e117e5fa7ee8)
 
 ## 2.2 Project Deployment Settings
 
