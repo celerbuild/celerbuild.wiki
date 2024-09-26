@@ -80,8 +80,12 @@ In the above example, `make build && cd build` you need to adjust according to y
 
 # 3. Initiate Deployment
 Click `Deployment/Applications`, click Apply for Deployment, initiate a ticket, fill in the title and description, click the sync icon next to Branch to sync the branch or tag, select the branch or tag to deploy, and click `submit` to submit.
-![image](https://github.com/user-attachments/assets/f7a17c9b-6611-4b98-8ac7-ed47304c06c8)
-![image](https://github.com/user-attachments/assets/470a0887-6d04-49a1-9a0a-801cd075c7fe)
+![image](https://github.com/user-attachments/assets/5296f4e9-68d5-468e-825b-c3e5ed9a825b)
+
+![image](https://github.com/user-attachments/assets/4cd0bc71-afb6-4f08-b59e-e766df309b2f)
+
+
+![image](https://github.com/user-attachments/assets/bcda51bb-9bd7-4ae6-b186-a35fa4ef5acd)
 
 You can view the submitted ticket information in Tickets. For the standard version, the system will automatically approve it without review. For the Pro version, you can enable review to facilitate internal team review.
 
