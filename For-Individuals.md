@@ -20,7 +20,7 @@ Once your project is configured, you can start the deployment process. This invo
 ## 4. Execute Deployment Task
 Finally, execute the deployment task. This step walks you through starting the deployment process and monitoring its progress.
 
-[Learn about Executing Deployment Tasks](./for_individuals/execute_deployment_task)
+[Learn about Executing Deployment Tasks](#4-execute-deployment-task-1)
 
 By following these steps, you'll have a fully configured and operational deployment environment with CelerBuild. Each link provides detailed instructions and visual guides to help you through the process.
 
