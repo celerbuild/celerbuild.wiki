@@ -18,4 +18,10 @@
   - [Executing Deployment Tasks](https://github.com/celerbuild/celerbuild/wiki/Executing-Deployment-Tasks)
 
 - [For Teams](https://github.com/celerbuild/celerbuild/wiki/For-Teams)
+  - [Admin Role](https://github.com/celerbuild/celerbuild/wiki/Admin-Role)
+  - [Space Owner Role](https://github.com/celerbuild/celerbuild/wiki/Space-Owner-Role)
+  - [Project Owner Role](https://github.com/celerbuild/celerbuild/wiki/Project-Owner-Role)
+  - [Project Master Role](https://github.com/celerbuild/celerbuild/wiki/Project-Master-Role)
+  - [Developer Role](https://github.com/celerbuild/celerbuild/wiki/Developer-Role)
+  - [Reporter Role](https://github.com/celerbuild/celerbuild/wiki/Reporter-Role)
 - [FAQ](https://github.com/celerbuild/celerbuild/wiki/FAQ)
