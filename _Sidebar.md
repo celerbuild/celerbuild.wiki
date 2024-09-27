@@ -10,6 +10,12 @@
   - [Standard Features](https://github.com/celerbuild/celerbuild/wiki/Standard-Features)
   - [Pro Features](https://github.com/celerbuild/celerbuild/wiki/Pro-Features)
 
+
 - [For Individuals](https://github.com/celerbuild/celerbuild/wiki/For-Individuals)
+  - [Base-Module-Configuration](https://github.com/celerbuild/celerbuild/wiki/Base-Module-Configuration)
+  - [Project Configuration](http://localhost:3000/docs/for_individuals/project_configuration)
+  - [Initiating a Deployment](https://github.com/celerbuild/celerbuild/wiki/Initiating-a-Deployment)
+  - [Executing Deployment Tasks](https://github.com/celerbuild/celerbuild/wiki/Executing-Deployment-Tasks)
+
 - [For Teams](https://github.com/celerbuild/celerbuild/wiki/For-Teams)
 - [FAQ](https://github.com/celerbuild/celerbuild/wiki/FAQ)
