@@ -5,7 +5,7 @@
   - [Dependencies](https://github.com/celerbuild/celerbuild/wiki/Dependencies)
   - [Download and Run](https://github.com/celerbuild/celerbuild/wiki/Download-and-Run)
 
-- Features & Plans
+- [Features & Plans](https://github.com/celerbuild/celerbuild/wiki/Features-&-Plans)
   - [Plans](https://github.com/celerbuild/celerbuild/wiki/Plans)
   - [Standard Features](https://github.com/celerbuild/celerbuild/wiki/Standard-Features)
   - [Pro Features](https://github.com/celerbuild/celerbuild/wiki/Pro-Features)
