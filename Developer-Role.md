@@ -35,8 +35,8 @@ Once your deployment request is approved:
 
 For a detailed walkthrough of these processes, please refer to:
 
-[Initiating a Deployment](https://github.com/celerbuild/celerbuild/wiki/Initiating-a-Deployment)
-[Executing a Deployment Task](https://github.com/celerbuild/celerbuild/wiki/Executing-Deployment-Tasks)
+* [Initiating a Deployment](https://github.com/celerbuild/celerbuild/wiki/Initiating-a-Deployment)
+* [Executing a Deployment Task](https://github.com/celerbuild/celerbuild/wiki/Executing-Deployment-Tasks)
 
 
 ## Best Practices
