@@ -25,56 +25,121 @@ Finally, execute the deployment task. This step walks you through starting the d
 By following these steps, you'll have a fully configured and operational deployment environment with CelerBuild. Each link provides detailed instructions and visual guides to help you through the process.
 
 # 1. Base Module Configuration
-Before configuring the project, complete the configuration of Server Clusters, Servers, and Envs under the Base module.
+Before setting up your project in CelerBuild, it's essential to configure the Base module components: Server Clusters, Servers, and Environments (Envs). This guide will walk you through the process step-by-step.
 
 ## 1.1 Configure Server Clusters
 
-See the screenshot below for how to add.
+Server clusters help organize your servers into logical groups, making management easier.
+
+To add a new server cluster:
+
+* Navigate to the Base Module section
+* Click on "Server Clusters"
+* Select "Add New Cluster"
+* Enter a name for your cluster
+* Click "Submit" to create the cluster
 
 ![image](https://github.com/user-attachments/assets/271a010f-b24e-4c45-aa0f-225326dda8dd)
 
 ## 1.2 Configure Servers
-Add servers, including filling in the Server Name, Server IP, SSH Port, and selecting the newly added cluster.
+
+Once you've set up your server clusters, you can add individual servers to them.
+
+To add a new server:
+
+* Go to the "Servers" section in the Base Module
+* Click "Add New Server"
+* Fill in the following details:
+    * Server Name
+    * Server IP
+    * SSH Port
+* Select the cluster you want to add this server to
+* Click "Add Server" to save
 
 ![image](https://github.com/user-attachments/assets/e90987a1-bb40-45b4-b393-7ac84c42cc8b)
 
 ## 1.3 Configure Envs
 
-The Envs configuration is built-in by default, you can choose not to configure it or modify it according to your situation.
+Environments in CelerBuild allow you to manage different deployment stages (e.g., development, staging, production).
+
+> Note: CelerBuild comes with pre-configured environments by default. You can use these as-is or modify them to suit your needs.
+
+To modify environments:
+
+* Navigate to the "Envs" section in the Base Module
+* Click on an existing environment to edit, or "Add New Environment"
+* Customize the settings as needed
+* Save your changes
+
 
 ![image](https://github.com/user-attachments/assets/e4933f9f-b10c-4a32-a0a7-b906f677464f)
 
 # 2. Project Configuration
-Project configuration is divided into basic settings and deployment settings.
+CelerBuild project configuration consists of two main sections: Basic Settings and Deployment Settings. This guide will walk you through each section to help you set up your project effectively.
 
 ## 2.1 Basic Project Settings
 
-Fill in the basic project settings according to your situation.
+Configure the fundamental aspects of your project:
 
-* Project Name: Fill in the corresponding project name. 
-* Environment: Select the environment to deploy. In this example, it is a development environment, so select dev.
-* Space Selection: After the standard version, you can select default. The Pro version allows adding more.
-* Git Repository: Fill in the corresponding git project address.
-* Target Deployment Path: Target deployment address.
-* Target Deployment Repository Path: Where project packages are stored before deployment.
-* Target Repository Version Retention: Limit number of project packages stored before deployment.
-* Select Branch/Tag: Choosing whether to use branch or tag deployment.
-* Server Cluster: Select the corresponding Server Cluster for deployment.
+* **Project Name**: Enter a unique, descriptive name.
+
+* **Environment**: Select the deployment environment (e.g., dev, staging, production).
+
+* **Space Selection**:
+   * Standard version: Use 'default'
+   * Pro version: Add and select multiple spaces
+* **Git Repository**: Provide the URL of your project's Git repository.
+
+* **Target Deployment Path**: Specify the server path for project deployment.
+
+* **Target Deployment Repository Path**: Define the storage location for project packages pre-deployment.
+
+* **Target Repository Version Retention**: Set the number of project package versions to retain.
+
+* **Branch/Tag Selection**:
+
+   * Branch: Specify which branches to use
+   * Tag: Set the number of latest tags to use
+> * Note: Limiting the number of branches or tags improves synchronization efficiency during deployment requests.
+
+* **Server Cluster**: Choose the deployment server cluster.
 
 ![image](https://github.com/user-attachments/assets/a50f187d-5d7d-493f-9af9-e117e5fa7ee8)
 
 ## 2.2 Project Deployment Settings
 
-* Deployment User: The user who deploys the server, ensuring that this user exists on each server in the service cluster and has permission to execute commands.
-* Build Commands: Assuming that the build command for your project is `make build`, and the built package is in the build directory, you need to compress it and store it in the local deployment repository pending subsequent deployment. Here are the specific commands:
+After basic configuration, set up deployment specifics:
+
+* **Deployment User**: Specify the user account for deployment execution. Ensure this user:
+
+   * Exists on all cluster servers
+   * Has necessary execution permissions
+* **Build Commands**: Enter project build commands. Example:
+
 ```
 make build && cd build && tar -zcvf ${LOCAL_PACKAGE_FILE} *
 ```
 
-In the above example, `make build && cd build` you need to adjust according to your own project situation, but this command `tar -zcvf ${LOCAL_PACKAGE_FILE} *`  must be used, because the system will automatically help you to complete the compression and stored in the local deployment repository waiting for the subsequent deployment.  
+This command performs the following actions:
 
-* Pre-deployment Commands: This is an optional field, you can leave it blank or fill it in according to your situation.
-* Post-deployment Commands: This is an optional field, you can leave it blank or fill it in according to your situation.
+* make build: Executes the build process defined in your Makefile.
+* cd build: Changes the current directory to the 'build' folder.
+* tar -zcvf ${LOCAL_PACKAGE_FILE} *: Creates a compressed tar archive of all files in the current directory.
+
+> Important Notes:
+> 
+> * Adjust make build && cd build to match your project's specific build process.
+> * The tar -zcvf ${LOCAL_PACKAGE_FILE} * command is a required fixed syntax. It must be included at the end of your build command to package > local files for deployment.
+> * ${LOCAL_PACKAGE_FILE} is a built-in variable that CelerBuild uses to identify the package for deployment.
+> * This packaging step is crucial for preparing your files for the subsequent deployment and extraction process.
+
+
+When defining your build commands, ensure that you include your project-specific build steps followed by the required tar command. This ensures that your project is correctly built and packaged for deployment.
+
+**Pre-deployment Commands** (Optional): Commands to run before the main deployment process. Refer to the following example using built-in variables.
+
+**Post-deployment Commands** (Optional): Commands to run after the main deployment process. An example is executing the start script:
+
 
 ![image](https://github.com/user-attachments/assets/aca2ea1c-63c2-450c-8632-92811ea170a8)
 
