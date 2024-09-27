@@ -13,7 +13,7 @@
 
 - [For Individuals](https://github.com/celerbuild/celerbuild/wiki/For-Individuals)
   - [Base-Module-Configuration](https://github.com/celerbuild/celerbuild/wiki/Base-Module-Configuration)
-  - [Project Configuration](http://localhost:3000/docs/for_individuals/project_configuration)
+  - [Project Configuration](https://github.com/celerbuild/celerbuild/wiki/Project-Configuration)
   - [Initiating a Deployment](https://github.com/celerbuild/celerbuild/wiki/Initiating-a-Deployment)
   - [Executing Deployment Tasks](https://github.com/celerbuild/celerbuild/wiki/Executing-Deployment-Tasks)
 
