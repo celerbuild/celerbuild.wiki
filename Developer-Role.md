@@ -23,6 +23,8 @@ To start a new deployment:
 
 > Note: The reviewer you select will be notified and will need to approve your request before you can proceed with the deployment.
 
+![image](https://github.com/user-attachments/assets/1bc47512-2f1e-47e1-86e7-1255f0cdcd5c)
+
 
 ## Executing Approved Deployment Tasks
 
