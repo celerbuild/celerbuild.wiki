@@ -15,7 +15,7 @@ As a Space Owner, you have the authority to create new projects within your spac
 * Fill in the project details (name, description, etc.)
 * Configure project settings
 
-> For detailed instructions on project configuration, please refer to the [Project Configuration] guide in the "For Individuals" section.
+> For detailed instructions on project configuration, please refer to the [Project Configuration](https://github.com/celerbuild/celerbuild/wiki/Project-Configuration) guide in the "For Individuals" section.
 
 ## 2. Managing Project Members
 
