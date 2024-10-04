@@ -10,7 +10,9 @@
   - [Standard Features](https://github.com/celerbuild/celerbuild/wiki/Standard-Features)
   - [Pro Features](https://github.com/celerbuild/celerbuild/wiki/Pro-Features)
 
-
+- [Setup-and-Configuration](https://github.com/celerbuild/celerbuild/wiki/Setup-and-Configuration)
+  - [Database Configuration](https://github.com/celerbuild/celerbuild/wiki/Database-Configuration)
+  - [Remote Sync Setup](https://github.com/celerbuild/celerbuild/wiki/Remote-Sync-Setup)
 - [For Individuals](https://github.com/celerbuild/celerbuild/wiki/For-Individuals)
   - [Base-Module-Configuration](https://github.com/celerbuild/celerbuild/wiki/Base-Module-Configuration)
   - [Project Configuration](https://github.com/celerbuild/celerbuild/wiki/Project-Configuration)
