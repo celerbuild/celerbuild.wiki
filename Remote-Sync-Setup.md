@@ -5,7 +5,7 @@ Remote Sync is a feature that automatically maintains your CelerBuild activation
 ## Prerequisites
 
 - CelerBuild installed and running
-- Database configured (see [Database Configuration](./database_configuration.mdx))
+- Database configured (see [Database Configuration](https://github.com/celerbuild/celerbuild/wiki/Database-Configuration))
 
 ## Accessing the CelerBuild Dashboard
 
