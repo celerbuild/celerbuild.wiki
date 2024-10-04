@@ -56,4 +56,4 @@ If you encounter any issues connecting to the database:
 
 After configuring your database connection, the next important step is to set up Remote Sync. This feature ensures that your CelerBuild instance stays up-to-date and properly activated.
 
-To continue with your setup process, please proceed to the [Remote Sync Setup](../setup_and_configuration/remote_sync_setup.mdx) guide.
+To continue with your setup process, please proceed to the [Remote Sync Setup](https://github.com/celerbuild/celerbuild/wiki/Remote-Sync-Setup) guide.
