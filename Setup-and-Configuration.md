@@ -20,6 +20,6 @@ Enable and configure Remote Sync to maintain your CelerBuild activation status.
 
 After completing these configuration steps, you're ready to start using CelerBuild. Explore our user guides for more information:
 
-- [Guide for Individual Users](../for_individuals.mdx)
-- [Guide for Team Users](../for_teams.mdx)
+- [Guide for Individual Users](https://github.com/celerbuild/celerbuild/wiki/For-Individuals)
+- [Guide for Team Users](https://github.com/celerbuild/celerbuild/wiki/For-Teams)
 
