@@ -6,11 +6,11 @@ This guide outlines the essential steps for setting up and configuring CelerBuil
 
 1. **Database Configuration**
 Set up and configure the MariaDB database for CelerBuild.
-[Detailed Database Configuration Guide](./setup_and_configuration/database_configuration.mdx)
+[Detailed Database Configuration Guide](https://github.com/celerbuild/celerbuild/wiki/Database-Configuration)
 
 2. **Remote Sync Setup**
 Enable and configure Remote Sync to maintain your CelerBuild activation status.
-[Remote Sync Setup Instructions](./setup_and_configuration/remote_sync_setup.mdx)
+[Remote Sync Setup Instructions](https://github.com/celerbuild/celerbuild/wiki/Remote-Sync-Setup)
 
 ## Important Security Note
 
