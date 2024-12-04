@@ -3,7 +3,7 @@
 Celerbuild pulls the project's git repository via SSH, performs build and packaging operations, and then deploys to various clusters via SSH.
 
 ## Architecture Diagram
-![celerbuild_arch](https://github.com/user-attachments/assets/fef7313b-9846-445d-a24d-3c69e20c737a)
+![image](https://github.com/user-attachments/assets/17fdbf6c-8ade-44a0-8ad8-b5c968592e5a)
 
 ## SSH
 SSH is used throughout the entire deployment process. It's required for pulling the project's git repository and for deploying to target clusters.
