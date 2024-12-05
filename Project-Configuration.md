@@ -5,7 +5,7 @@ CelerBuild project configuration consists of two main sections: Basic Settings a
 
 Configure the fundamental aspects of your project:
 
-![image](https://github.com/user-attachments/assets/a50f187d-5d7d-493f-9af9-e117e5fa7ee8)
+![image](https://github.com/user-attachments/assets/faf81b3d-c102-4be3-b13e-32295f1dcf1a)
 
 * **Project Name**: Enter a unique, descriptive name.
 
@@ -34,7 +34,7 @@ Configure the fundamental aspects of your project:
 
 After basic configuration, set up deployment specifics:
 
-![image](https://github.com/user-attachments/assets/aca2ea1c-63c2-450c-8632-92811ea170a8)
+![image](https://github.com/user-attachments/assets/3221f86b-f494-4063-94cc-8a5d791e7d82)
 
 * **Deployment User**: Specify the user account for deployment execution. Ensure this user:
 
