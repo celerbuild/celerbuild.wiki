@@ -11,7 +11,7 @@
 |Space Management        |  ❌    |    ✅        |
 |Project Member Management        |  ❌    |    ✅        |
 |Ticket Review & Cancel        |  ❌    |    ✅        |
-|Operation Logs        |  ❌    |    ✅        |
+|Operation logs        |  ❌    |    ✅        |
 |Notifications        |  ❌    |    ✅        |
 |Technical support |Standard support  |Priority support  |
 
