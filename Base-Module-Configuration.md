@@ -9,11 +9,11 @@ To add a new server cluster:
 
 * Navigate to the Base Module section
 * Click on "Server Clusters"
-* Select "Add New Cluster"
+* Select "New"
 * Enter a name for your cluster
-* Click "Submit" to create the cluster
+* Click "Create" to create the cluster
 
-![image](https://github.com/user-attachments/assets/271a010f-b24e-4c45-aa0f-225326dda8dd)
+![image](https://github.com/user-attachments/assets/d1d04f8f-9125-48c7-967e-4c61075903ad)
 
 ## 2. Configure Servers
 
@@ -22,15 +22,15 @@ Once you've set up your server clusters, you can add individual servers to them.
 To add a new server:
 
 * Go to the "Servers" section in the Base Module
-* Click "Add New Server"
+* Click "New"
 * Fill in the following details:
     * Server Name
     * Server IP
     * SSH Port
 * Select the cluster you want to add this server to
-* Click "Add Server" to save
+* Click "Create" to save
 
-![image](https://github.com/user-attachments/assets/e90987a1-bb40-45b4-b393-7ac84c42cc8b)
+![image](https://github.com/user-attachments/assets/5dddff64-315e-4da8-a4cb-87029eb5c151)
 
 ## 3. Configure Envs
 
@@ -41,12 +41,12 @@ Environments in CelerBuild allow you to manage different deployment stages (e.g.
 To modify environments:
 
 * Navigate to the "Envs" section in the Base Module
-* Click on an existing environment to edit, or "Add New Environment"
+* Click on an existing environment to edit, or "New"
 * Customize the settings as needed
 * Save your changes
 
 
-![image](https://github.com/user-attachments/assets/e4933f9f-b10c-4a32-a0a7-b906f677464f)
+![image](https://github.com/user-attachments/assets/5f2b5e12-e46e-40db-900f-367d95e135c2)
 
 
 ## Best Practices
