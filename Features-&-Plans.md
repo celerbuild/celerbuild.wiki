@@ -6,7 +6,7 @@ CelerBuild offers two main plans: Standard and Pro.
 
 Both plans include core features such as server cluster management, project management, environment management, deployment & rollback, and ticket viewing.
 
-The Pro plan additionally offers advanced features like user management, space management, project member management, ticket review & revoke, and notifications.
+The Pro plan additionally offers advanced features like user management, space management, project member management, ticket review & cancel, operation logs, and notifications.
 Pro users also receive priority technical support.
 
 ## Standard Features
