@@ -2,17 +2,18 @@
 
 |Offering Details   | Standard     | Pro                   |
 |-----------| -----------  | -----------           |
-|Server cluster management |  ✅     |    ✅       |
-|Project management        |  ✅     |    ✅        |
-|Environment management        |  ✅     |    ✅        |
-|Deployment & rollback        |  ✅     |    ✅        |
-|Ticket view        |  ✅     |    ✅        |
-|User management        |  ❌    |    ✅        |
-|Space management        |  ❌    |    ✅        |
-|Project member management        |  ❌    |    ✅        |
-|Ticket review & revoke        |  ❌    |    ✅        |
+|Server Cluster Management |  ✅     |    ✅       |
+|Project Management        |  ✅     |    ✅        |
+|Environment Management        |  ✅     |    ✅        |
+|Deployment & Rollback        |  ✅     |    ✅        |
+|Ticket View        |  ✅     |    ✅        |
+|User Management        |  ❌    |    ✅        |
+|Space Management        |  ❌    |    ✅        |
+|Project Member Management        |  ❌    |    ✅        |
+|Ticket Review & Cancel        |  ❌    |    ✅        |
+|Operation Logs        |  ❌    |    ✅        |
 |Notifications        |  ❌    |    ✅        |
-|Technical support |✅  |✅ （Priority） |
+|Technical support |Standard support  |Priority support  |
 
 
 
