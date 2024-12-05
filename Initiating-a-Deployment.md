@@ -2,8 +2,8 @@ This guide walks you through the process of initiating a deployment in CelerBuil
 
 ## Steps to Initiate a Deployment
 
-* Navigate to Deployment/Applications in the main menu.
-* Click on "Deploy" to start a new deployment ticket.
+* Navigate to OPERATIONS/Applications in the main menu.
+* Click on "Apply Deploy" to start a new deployment ticket.
   * Fill in the required information:
   * Title: A brief, descriptive name for your deployment
 * Description: Details about what's being deployed
@@ -12,7 +12,7 @@ This guide walks you through the process of initiating a deployment in CelerBuil
   * Choose the branch or tag you want to deploy
 * Click "Submit" to create the deployment request
 
-![image](https://github.com/user-attachments/assets/4cd0bc71-afb6-4f08-b59e-e766df309b2f)
+![image](https://github.com/user-attachments/assets/20a92b4e-06c7-4ebc-b4dc-0c579fedac34)
 
 ## Managing Branch and Tag Limits
 
@@ -26,7 +26,7 @@ To adjust these settings:
 * Find the section for branch/tag limits
 * Set your preferred limits
 
-![image](https://github.com/user-attachments/assets/2dc45988-1076-45a9-b15f-45619d7d911e)
+![image](https://github.com/user-attachments/assets/b1b1d44b-3169-4643-b308-132f83cecc59)
 
 ## Viewing and Managing Deployment Tickets
 
@@ -35,7 +35,7 @@ After submitting a deployment request, you can track its progress in the Tickets
 * Standard Version: Deployment requests are automatically approved without review.
 * Pro Version: You can enable a review process for deployments.
 
-![image](https://github.com/user-attachments/assets/aa6b336f-172e-4db9-9952-77c1c02191cd)
+![image](https://github.com/user-attachments/assets/d42d84aa-b90f-4df4-bfb0-32c2c9499247)
 
 
 ## Best Practices
