@@ -27,5 +27,6 @@ In addition to all Standard features, the Pro plan includes:
 2. Space Management: Organize projects into customizable spaces.
 3. Notifications: Receive alerts for important project activities and changes.
 4. Project Member Management: Precise control over roles and access within projects.
+5. Operation Logs: Track and monitor all deployment activities with comprehensive logging.
 
 These advanced features provide enhanced organization, control, and collaboration capabilities for teams or more complex deployment scenarios.
