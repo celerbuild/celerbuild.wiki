@@ -23,26 +23,23 @@ In the deployment interface:
 
 * Review the deployment details
 
-![image](https://github.com/user-attachments/assets/70f63971-b9dd-4352-b1de-a6a0a983b61f)
+![image](https://github.com/user-attachments/assets/3a9702ad-f65c-49be-ae33-9170301a9236)
 
 * Click the "Deploy" button to open the deployment modal
 
-![image](https://github.com/user-attachments/assets/1ea91599-f59f-4787-9e15-56bedadfaad7)
+![image](https://github.com/user-attachments/assets/403154d9-8551-42ca-aca9-586cdcb5d716)
 
 * Click the Start button to begin the deployment process
 
-![image](https://github.com/user-attachments/assets/fd7d76f5-52d9-438a-b0ae-a6b8df309336)
+![image](https://github.com/user-attachments/assets/a870ce5b-0a75-40e9-b060-821772dab6fa)
 
 3. Monitor the Deployment Progress
 Once the deployment starts:
 
-* Observe the progress bar for overall status
+* Observe the progress bar for overall status and view the real-time logs in the console output
 
-![image](https://github.com/user-attachments/assets/362c8241-b9fa-4b23-8e67-7ff1706fd834)
+![image](https://github.com/user-attachments/assets/c01e0588-6454-4ea8-9ff4-4ebfa54dcf7c)
 
-* View the real-time logs in the console output
-
-![image](https://github.com/user-attachments/assets/5a706e71-77ea-4a03-b625-1ff977544023)
 
 * Pay attention to any warnings or errors that may appear
 
