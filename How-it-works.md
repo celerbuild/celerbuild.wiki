@@ -43,7 +43,6 @@ PROJECT CONFIG spans the entire deployment process, including:
 * Build command configuration
 * Deployment task configuration
 * Target cluster configuration
-* Environment variable configuration
 ## SSH
 SSH is fundamental to the entire deployment process:
 * Used for git code retrieval
