@@ -12,6 +12,8 @@ This guide walks you through the process of initiating a deployment in CelerBuil
   * Choose the branch or tag you want to deploy
 * Click "Submit" to create the deployment request
 
+![image](https://github.com/user-attachments/assets/afc48634-6cb3-4f67-a9f9-34781e72ea45)
+
 ![image](https://github.com/user-attachments/assets/20a92b4e-06c7-4ebc-b4dc-0c579fedac34)
 
 ## Managing Branch and Tag Limits
