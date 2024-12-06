@@ -11,7 +11,7 @@ As a Space Owner in CelerBuild, you have key responsibilities in managing projec
 As a Space Owner, you have the authority to create new projects within your space.
 
 * Navigate to your space dashboard
-* Click on "Create New Project"
+* Click on "New"
 * Fill in the project details (name, description, etc.)
 * Configure project settings
 
