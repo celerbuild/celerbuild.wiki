@@ -15,7 +15,7 @@ As a Project Master, you have the authority to review and approve deployment req
 * You'll receive a notification for each new deployment request.
 * Review the request details and approve or reject as appropriate.
 
-![image](https://github.com/user-attachments/assets/ca28e4ad-e0ac-4aa4-bc74-82a867845770)
+![image](https://github.com/user-attachments/assets/ee9f78c5-face-4f05-a20f-6f1fe5facc24)
 
 ## Handling Review Requests:
 
@@ -24,7 +24,7 @@ As a Project Master, you have the authority to review and approve deployment req
 * Carefully review the proposed changes and deployment settings.
 * Approve the request if everything looks correct, or provide feedback if changes are needed.
 
-![image](https://github.com/user-attachments/assets/250a2cc2-5f31-4261-8b67-2521b81647ee)
+![image](https://github.com/user-attachments/assets/f1d4ca9c-36db-4464-8d40-d656e57f6bed)
 
 # Developer Operations
 
