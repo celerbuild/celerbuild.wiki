@@ -24,12 +24,12 @@ You can add and manage members for each project in your space.
 * Go to the project settings
 * Click on "Manage Members"
 * To add a new member:
-  * Click "Add Member"
+  * Click "New"
   * Search for the user by name or email
   * Select their role (Developer, Reporter, etc.)
-  * Click "Submit" to confirm
+  * Click "Create" to confirm
 
-![image](https://github.com/user-attachments/assets/d0428fde-85e5-4667-8fbe-26fc11c1b97e)
+![image](https://github.com/user-attachments/assets/d41c15b6-914d-4a2f-b9fd-bce4ac024b71)
 
 ## 3. Designating Project Masters
 
@@ -38,12 +38,12 @@ Project Masters have special permissions, including the ability to review deploy
 To designate a Project Master:
 
 * Go to the project settings
-* Click on "Manage Roles"
+* Click on "Edit"
 * Find the developer you want to promote
-* Click "Set as Master"
+* Choose role "Master"
 * Confirm the action
 
-![image](https://github.com/user-attachments/assets/5b0eca9a-dac8-433b-a139-b20be847c0da)
+![image](https://github.com/user-attachments/assets/f00069a4-1ace-43a1-a7e4-209dafde9c4f)
 
 > Note: Only developers can be promoted to Project Masters. Ensure the user has the necessary experience and understanding of the project before promotion.
 
