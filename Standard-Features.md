@@ -77,4 +77,4 @@ Deploy to multiple servers simultaneously with real-time progress tracking and l
 * Real-time progress monitoring
 * Comprehensive deployment logs
 
-Note: Both the deployment process and its corresponding logs are displayed within a single window. The figure merely illustrates that there are two tabs within this window: 'Progress' and 'Logs'. It does not imply that two separate windows are needed - one for progress and another for logs.
+ 
