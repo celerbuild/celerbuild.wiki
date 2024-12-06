@@ -1,6 +1,6 @@
 This guide walks you through the process of initiating a deployment in CelerBuild.
 
-## Steps to Initiate a Deployment
+## Creating a Deployment Request
 
 * Navigate to OPERATIONS/Applications in the main menu.
 * Click on "Apply Deploy" to start a new deployment ticket.
