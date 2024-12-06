@@ -23,7 +23,7 @@ Common scenarios for rollback:
 
 ![image](https://github.com/user-attachments/assets/3ca12895-02e2-4526-a409-ffc9f3168e52)
 
-![image](https://github.com/user-attachments/assets/8f9aeb51-7722-4b9a-8d40-29d893540224)
+![image](https://github.com/user-attachments/assets/9848b546-0ee3-48f0-8ce1-f74410e482aa)
 
 
 
