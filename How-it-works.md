@@ -39,14 +39,14 @@ Flexible scaling of servers within clusters
 Cluster configuration changes don't affect existing project cluster selections
 ## PROJECT CONFIG
 PROJECT CONFIG spans the entire deployment process, including:
-Git repository configuration
-Build command configuration
-Deployment task configuration
-Target cluster configuration
-Environment variable configuration
+* Git repository configuration
+* Build command configuration
+* Deployment task configuration
+* Target cluster configuration
+* Environment variable configuration
 ## SSH
 SSH is fundamental to the entire deployment process:
-Used for git code retrieval
-Used for target server connections
-Used for file transfers
-Used for remote command execution
+* Used for git code retrieval
+* Used for target server connections
+* Used for file transfers
+* Used for remote command execution
