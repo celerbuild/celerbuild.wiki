@@ -20,7 +20,10 @@ Reporters can view all tickets within their assigned projects. This includes:
 * Rollback requests
 * Any other ticket types used in the project
 
-![image](https://github.com/user-attachments/assets/e68a41b2-6c36-4899-a2de-acbadea38241)
+![image](https://github.com/user-attachments/assets/ab09a3db-3aa8-466c-be2f-30bdd2d57fe7)
+
+
+![image](https://github.com/user-attachments/assets/f2030d35-7a6f-41bb-b1ff-19f60267e523)
 
 ## Deployment Task Monitoring
 
@@ -30,8 +33,9 @@ You have access to view ongoing and completed deployment tasks, allowing you to:
 * Review the history of past deployments
 * Understand the frequency and success rate of deployments
 
-![image](https://github.com/user-attachments/assets/5e9f6c74-708b-4b62-af1e-3c12d10c2d78)
+![image](https://github.com/user-attachments/assets/0d6aac3f-8499-406b-add0-fb7e91e31920)
 
+![image](https://github.com/user-attachments/assets/28ed2e14-b0f7-4f14-9747-557727433521)
 
 Project Information
 Reporters can access general project information related to deployments, including:
