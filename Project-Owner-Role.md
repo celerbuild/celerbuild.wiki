@@ -6,12 +6,14 @@ As a Project Owner, you can:
 
 * View projects
 * Edit projects
+* Delete projects
 * Copy projects
+* Import & Export YAML
 * Delete projects
 * Review project deployments
 * Manage project members
 
-![image](https://github.com/user-attachments/assets/c5db308c-3355-4479-b662-87ffac145919)
+![image](https://github.com/user-attachments/assets/b665e0dd-4da4-44e6-abe7-4564e4d2b153)
 
 ## Copying Projects
 
@@ -27,13 +29,13 @@ The copy feature helps you quickly create similar projects, saving significant s
 
 > Note: After copying, you can modify any project settings according to your requirements.
 
-![image](https://github.com/user-attachments/assets/1e7604b7-41a1-4c75-945d-00c59e7e3758)
+![image](https://github.com/user-attachments/assets/2b4191b0-cd2e-454c-98f4-6844d3f562c3)
 
 ## Project Role Management
 
 As a Project Owner, you can manage the roles of other members in your project.
 
-![image](https://github.com/user-attachments/assets/570e7bf0-deae-4aaf-8b92-8b456338409f)
+![image](https://github.com/user-attachments/assets/015394d1-e958-4d79-a892-c8142aafcdbc)
 
 ## Best Practices
 
