@@ -21,6 +21,8 @@ As a Space Owner, you have the authority to create new projects within your spac
 
 You can add and manage members for each project in your space.
 
+![image](https://github.com/user-attachments/assets/72eda76e-2667-4bf0-ad43-3b8723fd54b2)
+
 * Go to the project settings
 * Click on "Manage Members"
 * To add a new member:
