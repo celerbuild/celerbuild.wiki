@@ -20,6 +20,8 @@ As a Project Owner, you can:
 
 
 ![image](https://github.com/user-attachments/assets/895c7d0b-3742-4075-ab34-59902b0d644d)
+![image](https://github.com/user-attachments/assets/8a3b2f66-f93d-4443-a9c8-4ed17ce01731)
+
 
 ## Reviewing Deployments
 
@@ -29,6 +31,9 @@ One of your key responsibilities is managing the deployment process:
 2. Approve or reject deployment applications
 3. Monitor deployment status
 4. Ensure deployment security and stability
+
+![image](https://github.com/user-attachments/assets/b2550606-629f-484c-8d7b-f5abd0213d84)
+![image](https://github.com/user-attachments/assets/f0a9b730-0166-4cd3-8d6f-a8e6e5f8950b)
 
 ## Managing Project Members
 
