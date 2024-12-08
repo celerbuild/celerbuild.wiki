@@ -15,6 +15,10 @@ As a Project Owner, you can:
 
 ![image](https://github.com/user-attachments/assets/b665e0dd-4da4-44e6-abe7-4564e4d2b153)
 
+## Manage project members
+
+![image](https://github.com/user-attachments/assets/b5d81a2d-3cc5-41bf-9a80-51f33e7a9041)
+
 ## Copying Projects
 
 The copy feature helps you quickly create similar projects, saving significant setup time.
