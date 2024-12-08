@@ -1,52 +1,64 @@
-As a Project Owner in CelerBuild, you have comprehensive project management rights. This guide will detail your responsibilities and key operations.
+# Project Owner Role in CelerBuild
 
-# Primary Permissions
+As a Project Owner in CelerBuild, you have comprehensive project management rights within your project. This guide focuses on your key responsibilities in managing project settings, deployments, and team members.
+
+## Primary Permissions
+
+* View project details
+* Edit project settings
+* Review and approve deployment requests
+* Manage project members and their roles
+
+
+## Managing Project Settings
 
 As a Project Owner, you can:
+1. Edit project configurations
+2. Update deployment settings
+3. Modify build and deployment commands
+4. Configure branch/tag settings
 
-* View projects
-* Edit projects
-* Delete projects
-* Copy projects
-* Import & Export YAML
-* Delete projects
-* Review project deployments
-* Manage project members
 
-![image](https://github.com/user-attachments/assets/b665e0dd-4da4-44e6-abe7-4564e4d2b153)
+![image](https://github.com/user-attachments/assets/895c7d0b-3742-4075-ab34-59902b0d644d)
 
-## Manage project members
+## Reviewing Deployments
 
-![image](https://github.com/user-attachments/assets/b5d81a2d-3cc5-41bf-9a80-51f33e7a9041)
+One of your key responsibilities is managing the deployment process:
 
-## Copying Projects
+1. Review deployment requests from team members
+2. Approve or reject deployment applications
+3. Monitor deployment status
+4. Ensure deployment security and stability
 
-The copy feature helps you quickly create similar projects, saving significant setup time.
+## Managing Project Members
 
-### How to Copy a Project:
+You have full control over project member management:
 
-* Select the project you want to copy from the project list
-* Click the "Copy" button
-* The system will automatically create a new project with all settings identical to the original, except for the name
-* The new project's name will have "(copy)" appended to it
-* Adjust the new project's settings as needed
+1. View current project members
+2. Add new members to the project
+3. Adjust member roles and permissions
+4. Remove members when necessary
 
-> Note: After copying, you can modify any project settings according to your requirements.
+### How to Manage Members:
 
-![image](https://github.com/user-attachments/assets/2b4191b0-cd2e-454c-98f4-6844d3f562c3)
+![image](https://github.com/user-attachments/assets/2e445499-89aa-4f27-8e82-3ba6aa38cbe0)
 
-## Project Role Management
+1. Navigate to the Members section
+2. Click on "Members"
+3. To add a new member:
+- Click "New"
+- Search for the user by name or email
+- Select their role (Developer, Reporter, etc.)
+- Click "Create" to confirm
 
-As a Project Owner, you can manage the roles of other members in your project.
+![image](https://github.com/user-attachments/assets/3a0543cb-ff6f-44fa-87e5-587e5309d6ed)
 
-![image](https://github.com/user-attachments/assets/015394d1-e958-4d79-a892-c8142aafcdbc)
+> **Note**: For project operations like deletion, copying, or YAML export, please contact your Space Owner as these actions require space-level permissions.
 
 ## Best Practices
 
-* Regularly review project member roles and permissions
-* Ensure permission settings for each role align with project requirements
-* Provide necessary training for new members to understand their roles and responsibilities
-* By effectively managing your projects and team members, you can ensure smooth operations and successful deployments.
-
-
-
+- Regularly review member roles and permissions
+- Maintain clear deployment approval processes
+- Document project-specific requirements
+- Ensure team members understand their roles
+- Keep project settings up-to-date
