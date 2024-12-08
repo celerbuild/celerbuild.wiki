@@ -4,13 +4,13 @@ As a Space Owner in CelerBuild, you have key responsibilities in managing projec
 
 ## Key Responsibilities
 
-1. Creating projects (manually or via YAML import)
+1. Creating projects
 2. Managing space-level access control
 3. Overseeing projects within the space
 
 ## Creating Projects in Your Space
 
-You can create projects in two ways: manually or by importing a YAML configuration.
+You can create projects in three ways: manually, by importing a YAML configuration, or by copying an existing project.
 
 ### Method 1: Manual Creation
 
@@ -112,6 +112,29 @@ specifyBranches: dev
 | postDeploymentCmds | Post-deployment commands |
 | numberOfLatestTags | Number of latest tags to display (0 for branch mode) |
 | specifyBranches | Specified branches for deployment |
+
+
+### Method 3: Copy Existing Project
+
+![Copy Project](https://github.com/user-attachments/assets/14e3f0b4-73f1-46bb-ab6b-10463374fe5e)
+
+For quick project creation based on an existing project:
+
+1. Navigate to `Projects/Projects` in the main menu
+2. Find the project you want to copy
+3. Click the action menu (three dots)
+4. Select "Copy"
+5. The system will create a new project with:
+    - A new name (original name with "(copy)" suffix)
+    - Same Repository Settings
+    - Same Deployment Configuration
+    - Same Deployment Commands
+    - Same other settings
+
+> **Tip**: After copying, you can modify any settings to match your new project's requirements. This method is particularly useful when:
+> - Creating multiple projects with similar configurations
+> - Setting up projects for different environments (dev/staging/prod)
+> - Creating backup or test versions of existing projects
 
 
 ## Notes About Space Access
