@@ -34,6 +34,7 @@ One of your key responsibilities is managing the deployment process:
 
 ![image](https://github.com/user-attachments/assets/b2550606-629f-484c-8d7b-f5abd0213d84)
 ![image](https://github.com/user-attachments/assets/f0a9b730-0166-4cd3-8d6f-a8e6e5f8950b)
+![image](https://github.com/user-attachments/assets/451c34ad-1af6-45fa-b65e-0a2b3306a28d)
 
 ## Managing Project Members
 
