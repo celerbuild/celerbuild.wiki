@@ -1,111 +1,157 @@
-# Project Configuration
-CelerBuild project configuration consists of two main sections: Basic Settings and Deployment Settings. This guide will walk you through each section to help you set up your project effectively.
+# Project Configuration in CelerBuild
 
-## 1. Basic Project Settings
+> **Note**
+>   Project configuration can be managed by different roles depending on your CelerBuild version:
+> 
+>   Standard Version
+>    - Administrators: Full control over all project configurations
+> 
+>    Pro Version
+>    - Administrators: Full access to all project configurations
+>    - Space Owners: Can configure projects within their spaces
+>    - Project Owners: Can configure their own projects
 
-Configure the fundamental aspects of your project:
 
-![image](https://github.com/user-attachments/assets/faf81b3d-c102-4be3-b13e-32295f1dcf1a)
+CelerBuild project configuration consists of four main sections: Project Information, Repository Settings, Deployment Configuration, and Deployment Commands. This guide will help you understand and set up each section effectively.
 
-* **Project Name**: Enter a unique, descriptive name.
+## Configuration Overview
 
-* **Environment**: Select the deployment environment (e.g., dev, staging, production).
+![Project Configuration-part1](https://github.com/user-attachments/assets/faf81b3d-c102-4be3-b13e-32295f1dcf1a)
+![Project Configuration-part2](https://github.com/user-attachments/assets/3221f86b-f494-4063-94cc-8a5d791e7d82)
 
-* **Space Selection**:
-   * Standard version: Use 'default'
-   * Pro version: Add and select multiple spaces
-* **Git Repository**: Provide the URL of your project's Git repository.
+## 1. Project Information
 
-* **Target Deployment Path**: Specify the server path for project deployment.
+Basic information about your project:
 
-* **Target Deployment Repository Path**: Define the storage location for project packages pre-deployment.
+1. **Project Name**
+    - Enter a unique, descriptive name
+    - Used to identify your project in CelerBuild
 
-* **Target Repository Version Retention**: Set the number of project package versions to retain.
+2. **Environment**
+    - Select deployment environment (dev, staging, production)
+    - Helps organize and manage different deployment stages
 
-* **Branch/Tag Selection**:
+3. **Space Selection**
+    - Standard version: Use 'default' space
+    - Pro version: Create and manage multiple spaces
+    - Organize projects by team or department
 
-   * Branch: Specify which branches to use
-   * Tag: Set the number of latest tags to use
-> * Note: Limiting the number of branches or tags improves synchronization efficiency during deployment requests.
+## 2. Repository Settings
 
-* **Server Cluster**: Choose the deployment server cluster.
+Configure your source code repository settings:
 
-## 2. Project Deployment Settings
+1. **Git Repository**
+    - Enter your project's Git repository URL
+    - Supports GitHub, GitLab, Bitbucket, and other Git platforms
 
-After basic configuration, set up deployment specifics:
+2. **Branch/Tag Settings**
+    - Branch: Specify which branches to use
+    - Tag: Set the number of latest tags to display
+    - Limiting branches/tags improves synchronization efficiency
 
-![image](https://github.com/user-attachments/assets/3221f86b-f494-4063-94cc-8a5d791e7d82)
+## 3. Deployment Configuration
 
-* **Deployment User**: Specify the user account for deployment execution. Ensure this user:
+Set up your deployment environment:
 
-   * Exists on all cluster servers
-   * Has necessary execution permissions
-* **Build Commands**: Enter project build commands. Example:
+1. **Target Deployment Path**
+    - Specify the server path for project deployment
+    - Example: `/var/www/myapp`
 
-```
+2. **Target Repository Path**
+    - Define storage location for project packages
+    - Example: `/var/repositories/myapp`
+
+3. **Version Retention**
+    - Set number of project versions to retain
+    - Helps manage disk space and rollback options
+
+4. **Server Cluster**
+    - Choose deployment server cluster
+    - Manage multiple servers as a single unit
+
+5. **Deployment User**
+    - Specify user account for deployment execution
+    - Must exist on all cluster servers
+    - Requires necessary permissions
+
+## 4. Deployment Commands
+
+Configure the commands for your deployment process:
+
+### Build Commands
+
+Example usage:
+```shell copy
 make build && cd build && tar -zcvf ${LOCAL_PACKAGE_FILE} *
 ```
 
-This command performs the following actions:
+Key points about build commands:
+    - Customize `make build && cd build` for your project
+    - Keep `tar -zcvf ${LOCAL_PACKAGE_FILE} *` as the final command
+    - `${LOCAL_PACKAGE_FILE}` is a required CelerBuild variable
 
-* make build: Executes the build process defined in your Makefile.
-* cd build: Changes the current directory to the 'build' folder.
-* tar -zcvf ${LOCAL_PACKAGE_FILE} *: Creates a compressed tar archive of all files in the current directory.
+### Pre-deployment Commands (Optional)
+Commands executed before the main deployment:
 
-> Important Notes:
-> 
-> * Adjust make build && cd build to match your project's specific build process.
-> * The tar -zcvf ${LOCAL_PACKAGE_FILE} * command is a required fixed syntax. It must be included at the end of your build command to package > local files for deployment.
-> * ${LOCAL_PACKAGE_FILE} is a built-in variable that CelerBuild uses to identify the package for deployment.
-> * This packaging step is crucial for preparing your files for the subsequent deployment and extraction process.
+Example usage:
 
+```shell copy
+PROJECT_DIR="${TARGET_DEPLOYMENT_PATH}/${TARGET_DEPLOYMENT_PROJECT_NAME}"
+[ -d "$PROJECT_DIR" ] && cd "$PROJECT_DIR" && ./stop.sh
+```
 
-When defining your build commands, ensure that you include your project-specific build steps followed by the required tar command. This ensures that your project is correctly built and packaged for deployment.
+### Post-deployment Commands (Optional)
+Commands executed after deployment completion:
 
-**Pre-deployment Commands** (Optional): Commands to run before the main deployment process. Refer to the following example using built-in variables.
+Example usage:
 
-**Post-deployment Commands** (Optional): Commands to run after the main deployment process. An example is executing the start script:
+```shell copy
+./start.sh
+```
 
 ## Built-in Environment Variables
 
-CelerBuild provides several built-in environment variables for use in your deployment scripts:
+CelerBuild provides these variables for your deployment scripts:
 
-* ${LOCAL_PACKAGE_FILE}: Path to the file generated during packaging
-* ${TARGET_DEPLOYMENT_PATH}: The specified Target Deployment Path
-* ${TARGET_DEPLOYMENT_PROJECT_NAME}: Generated project name for target server deployment (related to project ID)
+    - `${LOCAL_PACKAGE_FILE}`: Package file path
+    - `${TARGET_DEPLOYMENT_PATH}`: Deployment path
+    - `${TARGET_DEPLOYMENT_PROJECT_NAME}`: Project name on target server
 
-Example using built-in variables:
+Example usage:
 
-```shell
-: PROJECT_DIR="${TARGET_DEPLOYMENT_PATH}/${TARGET_DEPLOYMENT_PROJECT_NAME}"; [ -d "$PROJECT_DIR" ] && cd "$PROJECT_DIR" && ./stop.sh || echo "Directory $PROJECT_DIR does not exist"
+```shell copy
+PROJECT_DIR="${TARGET_DEPLOYMENT_PATH}/${TARGET_DEPLOYMENT_PROJECT_NAME}"
+[ -d "$PROJECT_DIR" ] && cd "$PROJECT_DIR" && ./stop.sh || echo "Directory $PROJECT_DIR does not exist"
 ```
-
-This command demonstrates the use of built-in variables and performs the following actions:
-
-* Sets the PROJECT_DIR variable using TARGET_DEPLOYMENT_PATH and TARGET_DEPLOYMENT_PROJECT_NAME.
-* Checks if the directory exists using [ -d "$PROJECT_DIR" ].
-* If the directory exists:
-  * Changes to the directory (cd "$PROJECT_DIR")
-  * Executes the stop.sh script
-* If the directory doesn't exist:
-  * Prints an error message
-
-This example showcases how to use CelerBuild's built-in variables to create dynamic paths and perform conditional actions during deployment.
 
 ## Best Practices
 
-* Use descriptive, unique project names within your organization.
-* Regularly update your Git repository URL if it changes.
-* Optimize build commands for efficiency and reliability.
-* Utilize pre-deployment commands for tasks like database backups or service notifications.
-* Implement post-deployment commands for cache clearing or service restarts.
-* Limit branch/tag numbers in project configuration:
-  * Improves synchronization speed during deployment requests
-  * Specify only actively used branches or recent tags
-  * Regularly clean up old or unused branches and tags
-* Balance deployment options with system performance.
-* Leverage built-in environment variables in your deployment scripts for consistency and ease of maintenance.
-* Test your deployment configuration in a staging environment before applying to production.
-* Document any custom settings or scripts used in your deployment process.
+### Project Organization
+- Use clear, descriptive project names
+- Organize projects into appropriate spaces (Pro version)
+- Maintain consistent environment naming
 
-By carefully configuring these settings, you'll ensure a smooth and efficient deployment process with CelerBuild.
+### Repository Management
+- Keep repository URLs up to date
+- Limit branch/tag numbers for better performance
+- Regular cleanup of unused branches and tags
+
+### Deployment Configuration
+- Use appropriate deployment paths
+- Set reasonable version retention limits
+- Configure correct deployment user permissions
+
+### Command Configuration
+- Optimize build commands for efficiency
+- Test pre/post-deployment commands thoroughly
+- Utilize built-in variables for consistency
+
+### Security
+- Use secure repository URLs
+- Implement proper user permissions
+- Regular security audits of deployment scripts
+
+### Testing
+- Test configuration in staging environment
+- Verify all commands work as expected
+- Document custom configurations
