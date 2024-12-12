@@ -61,6 +61,6 @@ Learn about deployment rollback operations:
 
 [Learn about rollback operations →](./user-guide/rollback-deployment)
 
- 
+> **Note**
 > Pro version users have additional features such as deployment review process and enhanced control over deployments.
  
