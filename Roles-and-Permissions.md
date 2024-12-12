@@ -1,7 +1,7 @@
  
 This document outlines the different roles and their permissions in CelerBuild.
 
-> **Note**
+> **Note**: 
 >    All users (regardless of role) can:
 >    - Manage their profile settings
 >    - Change their password
@@ -90,7 +90,7 @@ This document outlines the different roles and their permissions in CelerBuild.
 | Read Access (Projects) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ (in Tasks) |
 | Read Access (Deployments) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 
-> **Note**
+> **Note**: 
 >     Read Access means users can:
 >    - View project information
 >    - View deployment tickets
