@@ -1,5 +1,4 @@
 # Space Management
-import { Callout } from 'nextra-theme-docs'
 
 > ***Note***:
 >  Space management is a Pro Version feature. It allows for advanced organizational control and resource allocation.
@@ -52,11 +51,10 @@ To delete a space:
 
 ![image](https://github.com/user-attachments/assets/08d86916-10d6-4398-be12-849961a7ff49)
 
-<Callout type="warning">
-    - Spaces that contain projects cannot be deleted. You must first delete or move all projects from the space.
-    - Deleting a space is permanent and cannot be undone.
-    - Ensure backups are made if necessary before deletion.
-</Callout>
+> ***Warning***:
+>   - Spaces that contain projects cannot be deleted. You must first delete or move all projects from the space.
+>   - Deleting a space is permanent and cannot be undone.
+>   - Ensure backups are made if necessary before deletion.
 
 ## Managing Space Owners
 
