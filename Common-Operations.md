@@ -1,0 +1,51 @@
+# Common Operations
+
+## User Login
+
+1. Access the CelerBuild login page at `http://localhost:8666/login` (or your configured domain)
+2. Enter your credentials:
+   - Email or Username
+   - Password
+3. Click "Login" to access your account
+
+> **Note**
+> If you forgot your password or need to reset it, please contact your system administrator. Only administrators have the permission to reset user passwords.
+
+## User Logout
+
+To logout from CelerBuild:
+1. Click your profile icon in the top-right corner
+2. Select "Logout" from the dropdown menu
+
+## Profile Settings
+
+### Update Avatar
+1. Click your profile icon
+2. Select "Settings"
+3. Click "Change Avatar"
+4. Choose an image file (supported formats: JPG, PNG)
+5. Click "Save Change" to update your avatar
+
+### Change Password
+1. Click your profile icon
+2. Select "Settings"
+3. Click "Change Password"
+4. Enter your current password
+5. Enter your new password
+6. Confirm your new password
+7. Click "Change Password" to save changes
+
+> **Note**
+> Your profile information (User ID, Username, Email, and Roles) is displayed for reference but cannot be modified through the interface. For any changes to your account information, please contact your system administrator.
+
+> **Warning**
+> When changing your password:
+> - Make sure to remember your new password
+> - Use a strong password for better security
+> - Do not share your password with others
+
+Password requirements:
+- At least 8 characters long
+- Must contain at least one letter
+- Must contain at least one number
+- Must contain at least one special character (!@#$%^&*()_+-=)
