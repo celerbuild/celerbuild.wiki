@@ -8,7 +8,7 @@
    - Password
 3. Click "Login" to access your account
 
-> **Note**
+> **Note**: 
 > If you forgot your password or need to reset it, please contact your system administrator. Only administrators have the permission to reset user passwords.
 
 ## User Logout
@@ -35,10 +35,10 @@ To logout from CelerBuild:
 6. Confirm your new password
 7. Click "Change Password" to save changes
 
-> **Note**
+> **Note**: 
 > Your profile information (User ID, Username, Email, and Roles) is displayed for reference but cannot be modified through the interface. For any changes to your account information, please contact your system administrator.
 
-> **Warning**
+> **Warning**: 
 > When changing your password:
 > - Make sure to remember your new password
 > - Use a strong password for better security
