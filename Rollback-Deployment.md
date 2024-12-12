@@ -2,6 +2,8 @@
 
 This guide explains how to initiate a rollback deployment in CelerBuild when you need to revert to a previous version.
 
+> **Important**: Rollback is only available for versions that were successfully deployed through CelerBuild. This ensures system consistency and reliability.
+
 ## When to Rollback
 
 Common scenarios for rollback:
@@ -12,44 +14,45 @@ Common scenarios for rollback:
 
 ## Initiating a Rollback
 
-1. Navigate to `Deployment/Applications`
-2. Find the deployment you want to roll back to
-3. Click the "Rollback" button
-4. Fill in the required information:
-- Title: Describe the rollback reason
-- Description: Detail why rollback is necessary
-5. Review the version information
-6. Submit the rollback request
+1. Navigate to `OPERATIONS/Applications` in the main menu
+
+2. Click on "Apply Rollback" to start a new rollback deployment ticket
+
+3. Fill in the required information:
+    - Title: Describe the rollback reason
+    - Description: Detail why rollback is necessary
+
+4. Sync and select the branch or tag to roll back to
+    - Only successfully deployed versions are available for selection
+    - The deployment history shows deployment status and details
+
+5. Select a reviewer (Pro version only):
+    - Choose one team member to review the rollback request
+    - Standard version: System automatically approves rollbacks
+
+6. Click "Submit Rollback" to create the rollback deployment request
+
+> **Note**: In the Standard version, rollbacks are automatically approved without manual review. The Pro version requires selecting a reviewer for additional rollback control and safety.
 
 ![image](https://github.com/user-attachments/assets/3ca12895-02e2-4526-a409-ffc9f3168e52)
-
 ![image](https://github.com/user-attachments/assets/efa18ab9-f19e-4679-bef6-536cdeddd9b3)
-
-
-
-
 
 ## Best Practices
 
 ### Before Rollback
 - Verify the issue cannot be fixed with a forward deployment
-- Identify the last known good version
+- Identify the last known good version from successful deployments
 - Document the reason for rollback
+- Choose an appropriate reviewer who understands the system impact
 
 ### During Rollback
 - Monitor the rollback process
 - Keep stakeholders informed
 - Verify database compatibility
+- Follow up with reviewers if needed
 
 ### After Rollback
 - Verify system functionality
 - Document the incident
 - Plan for forward fixes
-
-## Pro Version Features
-
-Additional rollback features in Pro version:
-- Automated database rollback
-- Configurable approval process
-- Detailed rollback analytics
-- Custom rollback scripts
+- Review and update deployment procedures if necessary
