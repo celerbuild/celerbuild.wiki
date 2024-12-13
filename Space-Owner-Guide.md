@@ -24,7 +24,9 @@ As a Space Owner in CelerBuild, you have overall responsibility for managing you
 
 For detailed instructions on managing your space:
 - Edit space: Click the "Edit" button next to your space to modify its name
-- Delete space: Use the "Delete" button to remove the space and all its projects
+- Delete space:
+1. First remove all projects in the space
+2. Use the "Delete" button to remove the empty space
 - Transfer ownership: Assign a new owner through the edit interface
 
 ![image](https://github.com/user-attachments/assets/f677a607-20a1-49e0-a936-7e04cb8b829d)
