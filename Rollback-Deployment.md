@@ -52,7 +52,7 @@ Common scenarios for rollback:
 - Once approved, follow the same execution process as Standard Version
 - Task execution steps are identical to regular deployments
 
-![image](https://github.com/user-attachments/assets/33f8fab5-74d8-49f1-8d6b-c6aa0a8a0aa8)
+![image](https://github.com/user-attachments/assets/93f88cdc-b865-4b7c-82db-c1bfde72a6da)
 
 > **Note**:
 > The main difference between Standard and Pro versions is the review requirement. Standard Version allows immediate execution, while Pro Version may require reviewer approval before execution.
