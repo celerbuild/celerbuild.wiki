@@ -2,6 +2,25 @@
 
 This guide walks you through the process of initiating a deployment in CelerBuild.
 
+## Deployment Types
+
+CelerBuild supports two types of deployments based on your project configuration:
+
+### Branch Deployment
+- Deploy from a specific branch
+- Click the sync icon next to "Branch" to update the available branch list
+- Suitable for development and testing environments
+
+![image](https://github.com/user-attachments/assets/49f5620c-fcc6-4a4b-ae19-d18a1c53958d)
+
+### Tag Deployment
+- Deploy from a specific tag
+- Click the sync icon next to "Tag" to view available tags
+- Recommended for production environments
+- Tags represent stable versions of your code
+
+![image](https://github.com/user-attachments/assets/ba42ff40-9bab-4dd5-843f-37cdf3e88e6f)
+
 ## Creating a Deployment Request
 
 1. Navigate to `OPERATIONS/Applications` in the main menu
