@@ -27,6 +27,13 @@ CelerBuild supports two types of deployments based on your project configuration
 
 2. Click on "Apply Deploy" to start a new deployment ticket
 
+> **Note**: Before proceeding, carefully verify:
+   > - Project: Ensure you've selected the correct project for deployment
+   > - Space: Confirm the space matches your target project
+   > - Env: Double-check if the environment (development/staging/production) is correct
+   >
+   > This verification helps prevent accidental deployments to wrong projects or environments.
+
 3. Fill in the required information:
     - Title: A brief, descriptive name for your deployment
     - Description: Details about what's being deployed
