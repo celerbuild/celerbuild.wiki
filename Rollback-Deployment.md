@@ -37,6 +37,27 @@ Common scenarios for rollback:
 ![image](https://github.com/user-attachments/assets/3ca12895-02e2-4526-a409-ffc9f3168e52)
 ![image](https://github.com/user-attachments/assets/efa18ab9-f19e-4679-bef6-536cdeddd9b3)
 
+
+## After Submitting Rollback Request
+
+### Standard Version
+- After submitting the rollback request, you can find the rollback task directly in `Operations/Tasks`
+- Execute the rollback task immediately without review
+- The rollback execution process is similar to regular deployment tasks
+- For detailed execution steps, refer to [Execute Deployment Task](/user-guide/execute-deployment-task)
+
+### Pro Version
+- If review is enabled, the rollback task will be pending for reviewer approval
+- Only after reviewer approval can you find and execute the task in `Operations/Tasks`
+- Once approved, follow the same execution process as Standard Version
+- Task execution steps are identical to regular deployments
+
+![image](https://github.com/user-attachments/assets/33f8fab5-74d8-49f1-8d6b-c6aa0a8a0aa8)
+
+> **Note**:
+> The main difference between Standard and Pro versions is the review requirement. Standard Version allows immediate execution, while Pro Version may require reviewer approval before execution.
+
+
 ## Best Practices
 
 ### Before Rollback
