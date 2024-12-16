@@ -72,10 +72,17 @@ For detailed steps, see [Creating Deployment](/user-guide/creating-deployment)
 
 ![image](https://github.com/user-attachments/assets/78a4d04b-366b-4724-b0a9-d8d7d7269b9f)
  
+![image](https://github.com/user-attachments/assets/9326130e-3356-48d8-8b70-140830aab383)
+
 For detailed steps, see [Execute Deployment Task](/user-guide/execute-deployment-task)
 
 ### 5. Verification
 Access `http://server:8080/version` (replace "server" with your server address)
+
+```
+➜  ~ curl http://3.23.17.200:8080/version
+{"version":"1.0.6"}%
+```
 > **Note**: Ensure port 8080 is accessible on your server
 
 ## Tag Deployment Setup
