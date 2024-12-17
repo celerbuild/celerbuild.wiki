@@ -7,9 +7,58 @@ This guide demonstrates how to deploy a Go project using CelerBuild, covering bo
 
 ## Prerequisites
 
+
 1. Complete all [Prerequisites](/prerequisites) setup steps
 
-## Branch Deployment Setup
+### Installing Go
+
+#### macOS
+```bash
+# Using Homebrew
+brew install go
+
+# Verify installation
+go version
+```
+
+#### Ubuntu/Debian
+```bash
+# Add the repository
+sudo add-apt-repository ppa:longsleep/golang-backports
+sudo apt update
+
+# Install Go
+sudo apt install golang-go
+
+# Verify installation
+go version
+```
+
+#### CentOS/RHEL
+```bash
+# Install Go
+sudo yum install epel-release
+sudo yum install golang
+
+# Verify installation
+go version
+```
+
+### Environment Setup
+Add these lines to your shell profile (~/.bashrc, ~/.zshrc, etc.):
+```bash
+# Go environment variables
+export GOPATH=$HOME/go
+export GOROOT=/usr/local/go  # This might vary based on installation method
+export PATH=$PATH:$GOROOT/bin:$GOPATH/bin
+```
+
+> **Note**:
+> - The deployment process uses [makefile](https://github.com/celerbuild/celerbuild-example-go/blob/dev/makefile) for testing and building
+> - Minimum Go version required: 1.16 or later
+> - After setting environment variables, run `source ~/.bashrc` (or your shell profile) to apply changes
+
+## Branch Deployment
 
 ### 1. Create Server Infrastructure
 
@@ -35,7 +84,7 @@ This guide demonstrates how to deploy a Go project using CelerBuild, covering bo
 - Download project template: celerbuild-example-go-dev.yaml
 - Template source: [celerbuild-example-go dev template](https://github.com/celerbuild/celerbuild-example-go/blob/main/project-template/celerbuild-example-go-dev.yaml)
 
-![Download Template](https://github.com/user-attachments/assets/13e0441f-7017-44dd-82d1-95d39f0c9dee)
+![image](https://github.com/user-attachments/assets/13ce1c95-816b-4a85-a96f-865c8aa2e6dc)
 
 #### Import Template
 - Navigate to `Projects/Projects`
@@ -71,7 +120,7 @@ For detailed steps, see [Creating Deployment](/user-guide/creating-deployment)
 5. If issues occur, check error messages and retry deployment after fixing
 
 ![image](https://github.com/user-attachments/assets/78a4d04b-366b-4724-b0a9-d8d7d7269b9f)
- 
+
 ![image](https://github.com/user-attachments/assets/9326130e-3356-48d8-8b70-140830aab383)
 
 For detailed steps, see [Execute Deployment Task](/user-guide/execute-deployment-task)
@@ -79,13 +128,23 @@ For detailed steps, see [Execute Deployment Task](/user-guide/execute-deployment
 ### 5. Verification
 Access `http://server:8080/version` (replace "server" with your server address)
 
-```
-➜  ~ curl http://3.23.17.200:8080/version
-{"version":"1.0.6"}%
-```
-> **Note**: Ensure port 8080 is accessible on your server
+```bash
+# Example command
+➜  ~ curl http://server:8080/version
 
-## Tag Deployment Setup
+# Expected response
+{"version":"1.0.6"}
+```
+
+> **Note**:
+> - Replace "server" with your actual server IP address
+> - A response similar to `{"version":"1.0.6"}` indicates successful deployment
+> - If you cannot access the endpoint, check:
+>   - Server firewall settings
+>   - Port 8080 accessibility
+>   - Application running status
+
+## Tag Deployment
 
 ### 1. Create Server Infrastructure
 
@@ -111,8 +170,7 @@ Access `http://server:8080/version` (replace "server" with your server address)
 - Download project template: celerbuild-example-go-prod.yaml
 - Template source: [celerbuild-example-go prod template](https://github.com/celerbuild/celerbuild-example-go/blob/main/project-template/celerbuild-example-go-prod.yaml)
 
-![Download Production Template](https://github.com/user-attachments/assets/bb52940a-495e-41ac-af6d-67ea4d941cd7)
-
+![image](https://github.com/user-attachments/assets/d20831b9-152f-453a-b425-c7e847c33239)
 #### Import Template
 - Navigate to `Projects/Projects`
 - Click "Import YAML"
@@ -133,32 +191,98 @@ Access `http://server:8080/version` (replace "server" with your server address)
 4. Click sync icon next to "Tag" and select latest tag
 5. Click "Submit Application"
 
+![image](https://github.com/user-attachments/assets/045bad64-beef-4fde-bef0-bd1102ad1550)
 
 For detailed steps, see [Creating Deployment](/user-guide/creating-deployment)
 
 ### 4. Executing Deployment
 Follow the same steps as branch deployment execution.
 
+![image](https://github.com/user-attachments/assets/59681770-fc8d-4693-8bc7-e00115fedcb8)
+![image](https://github.com/user-attachments/assets/1e556e2d-56dc-41a8-9ba1-5bdde79cf9ba)
+
+### 5. Verification
+Access `http://server:8080/version` (replace "server" with your server address)
+
+```bash
+# Example command
+➜  ~ curl http://server:8080/version
+
+# Expected response
+{"version":"1.0.6"}
+```
+> **Note**:
+> - Replace "server" with your actual server IP address
+> - A response similar to `{"version":"1.0.6"}` indicates successful deployment
+> - If you cannot access the endpoint, check:
+>   - Server firewall settings
+>   - Port 8080 accessibility
+>   - Application running status
+
 ## Rollback Operations
 
-### Branch Rollback
+> **Note**: Branch deployment rollback is not demonstrated here because the system only maintains the latest committed version. We'll demonstrate rollback using tag deployments instead.
+
+### Tag Deployment Rollback Example
+
+#### 1. Initial Deployment (v1.0.5)
+> For detailed deployment steps, refer to the [Tag Deployment](#tag-deployment) section above.
+
+1. Go to `Operations/Applications`
+2. Select project "celerbuild-example-go-prod"
+3. Fill in deployment information:
+    - Title: "Deploy v1.0.5"
+    - Description: "Initial deployment of v1.0.5"
+4. Click sync icon next to "Tag" and select "v1.0.5"
+5. Click "Submit Application"
+6. Execute deployment and verify:
+```bash
+curl http://server:8080/version
+{"version":"1.0.5"}
+```
+
+#### 2. Upgrade to v1.0.6
+> Follow the same deployment steps as above, referring to [Tag Deployment](#tag-deployment) section.
+
+1. Go to `Operations/Applications`
+2. Create new deployment
+3. Fill in deployment information:
+    - Title: "Upgrade to v1.0.6"
+    - Description: "Upgrading from v1.0.5 to v1.0.6"
+4. Select tag "v1.0.6"
+5. Submit and execute deployment
+6. Verify upgrade:
+```bash
+curl http://server:8080/version
+{"version":"1.0.6"}
+```
+
+#### 3. Rollback to v1.0.5
 1. In `Operations/Applications`, find your project
 2. Click Actions (three dots) and select "Apply Rollback"
-3. Fill in Title and Description
-4. Click sync icon next to "Select Rollback Branch" and choose dev branch
-5. Click "Submit Application"
+3. Fill in rollback information:
+    - Title: "Rollback to v1.0.5"
+    - Description: "Rolling back from v1.0.6 to v1.0.5"
+4. Click sync icon next to "Select Rollback Tag"
+5. Select "v1.0.5" from the available tags
+6. Click "Submit Application"
 
-### Tag Rollback
-1. Follow same steps as branch rollback
-2. Instead of branch, select tag version when prompted
+![image](https://github.com/user-attachments/assets/ad2305e3-5762-4ebc-9c90-216fec2bd3ec)
+![image](https://github.com/user-attachments/assets/daada9c8-a6cb-4427-87b3-c025ee4671d7)
 
-### Executing Rollback
+#### 4. Execute Rollback
 1. Go to `Operations/Tasks`
 2. Find your rollback task
 3. Click "Rollback" in Actions
 4. Click "Start Rollback" on the task page
 5. Monitor Server Status and Operation Logs
-6. Fix any issues and retry if needed
+6. Verify rollback success:
+```bash
+curl http://server:8080/version
+{"version":"1.0.5"}
+```
+![image](https://github.com/user-attachments/assets/e5b3b885-1460-4e43-af82-830bc80a703f)
+![image](https://github.com/user-attachments/assets/982732b8-3962-4d92-9a91-38169f80fbb6)
 
 For detailed rollback instructions, see:
 - [Rollback Deployment](/user-guide/rollback-deployment#initiating-a-rollback)
