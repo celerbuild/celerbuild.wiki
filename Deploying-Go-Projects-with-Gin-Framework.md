@@ -1,18 +1,26 @@
 # Deploying Go Projects with Gin Framework
 
-This guide demonstrates how to deploy a Go project using CelerBuild, covering both branch and tag deployments. We'll use the `celerbuild-example-go` project built with the Gin framework.
+This guide demonstrates how to deploy a Go project using CelerBuild Standard Version, including:
+- Branch deployment for development environment
+- Tag deployment for production environment
+- Tag version rollback operations
 
-> **Note**
-> This tutorial uses the Standard Version with the admin user. For Pro Version features, please refer to the [Pro Version Guide](/pro-version-guide).
+We'll use the [celerbuild-example-go](https://github.com/celerbuild/celerbuild-example-go) project built with the Gin framework.
+
+> **Note**:
+> - This tutorial uses the Standard Version with the admin user
+> - For Pro Version features with multiple roles and approval process, please refer to the [Pro Version Guide](/deployment-examples/go-projects/gin-framework-pro)
 
 ## Prerequisites
 
+### 1. System Prerequisites
+Complete all [Prerequisites](/prerequisites) setup steps
 
-1. Complete all [Prerequisites](/prerequisites) setup steps
+### 2. Go Environment Setup
 
-### Installing Go
+#### Installing Go
 
-#### macOS
+##### macOS
 ```bash
 # Using Homebrew
 brew install go
@@ -21,7 +29,7 @@ brew install go
 go version
 ```
 
-#### Ubuntu/Debian
+##### Ubuntu/Debian
 ```bash
 # Add the repository
 sudo add-apt-repository ppa:longsleep/golang-backports
@@ -34,7 +42,7 @@ sudo apt install golang-go
 go version
 ```
 
-#### CentOS/RHEL
+##### CentOS/RHEL
 ```bash
 # Install Go
 sudo yum install epel-release
@@ -44,7 +52,7 @@ sudo yum install golang
 go version
 ```
 
-### Environment Setup
+#### Environment Variables
 Add these lines to your shell profile (~/.bashrc, ~/.zshrc, etc.):
 ```bash
 # Go environment variables
@@ -57,6 +65,43 @@ export PATH=$PATH:$GOROOT/bin:$GOPATH/bin
 > - The deployment process uses [makefile](https://github.com/celerbuild/celerbuild-example-go/blob/dev/makefile) for testing and building
 > - Minimum Go version required: 1.16 or later
 > - After setting environment variables, run `source ~/.bashrc` (or your shell profile) to apply changes
+
+### 3. Build Tools Setup
+
+#### Installing Make Tool
+
+##### macOS
+```bash
+# make is included in Command Line Tools
+xcode-select --install
+
+# Verify installation
+make --version
+```
+
+##### Ubuntu/Debian
+```bash
+# make is usually pre-installed, if not:
+sudo apt update
+sudo apt install make
+
+# Verify installation
+make --version
+```
+
+##### CentOS/RHEL
+```bash
+# make is usually pre-installed, if not:
+sudo yum install make
+
+# Verify installation
+make --version
+```
+
+> **Note**:
+> - Most Unix-like systems (macOS, Linux) come with `make` pre-installed
+> - For macOS, if `make` is not found, installing Command Line Tools will include it
+> - The deployment process requires `make` for building and packaging operations
 
 ## Branch Deployment
 
@@ -231,8 +276,8 @@ Access `http://server:8080/version` (replace "server" with your server address)
 1. Go to `Operations/Applications`
 2. Select project "celerbuild-example-go-prod"
 3. Fill in deployment information:
-    - Title: "Deploy v1.0.5"
-    - Description: "Initial deployment of v1.0.5"
+ - Title: "Deploy v1.0.5"
+ - Description: "Initial deployment of v1.0.5"
 4. Click sync icon next to "Tag" and select "v1.0.5"
 5. Click "Submit Application"
 6. Execute deployment and verify:
@@ -247,8 +292,8 @@ curl http://server:8080/version
 1. Go to `Operations/Applications`
 2. Create new deployment
 3. Fill in deployment information:
-    - Title: "Upgrade to v1.0.6"
-    - Description: "Upgrading from v1.0.5 to v1.0.6"
+ - Title: "Upgrade to v1.0.6"
+ - Description: "Upgrading from v1.0.5 to v1.0.6"
 4. Select tag "v1.0.6"
 5. Submit and execute deployment
 6. Verify upgrade:
@@ -261,8 +306,8 @@ curl http://server:8080/version
 1. In `Operations/Applications`, find your project
 2. Click Actions (three dots) and select "Apply Rollback"
 3. Fill in rollback information:
-    - Title: "Rollback to v1.0.5"
-    - Description: "Rolling back from v1.0.6 to v1.0.5"
+ - Title: "Rollback to v1.0.5"
+ - Description: "Rolling back from v1.0.6 to v1.0.5"
 4. Click sync icon next to "Select Rollback Tag"
 5. Select "v1.0.5" from the available tags
 6. Click "Submit Application"
