@@ -496,7 +496,7 @@ Navigate to `Operations/Applications`
 ![image](https://github.com/user-attachments/assets/44eaa869-6c85-4df9-b96c-d3997cc99277)
 ![image](https://github.com/user-attachments/assets/b24bd43a-472d-47d7-975d-c31521dbb899)
 
- 
+
 
 2. Leader (Tom) reviews and approves:
 ```
@@ -516,8 +516,6 @@ Navigate to `Operations/Applications`
 > - Both Project Owner (Tom) and Project Master (Jerry) have permission to review rollback requests
 > - In this example, we demonstrate Tom reviewing the rollback for clarity of role responsibilities
 > - In practice, Jerry could also review and approve this rollback request
-
-![Review Rollback](https://github.com/user-attachments/assets/daada9c8-a6cb-4427-87b3-c025ee4671d7)
 
 3. Developer B (Bob) executes rollback:
 ```
