@@ -100,42 +100,173 @@ make --version
 ## Role Setup and Permissions
 
 ### 1. Team Structure
-- Leader: Admin + Space Owner + Project Owner
-- Developer A: Project Master
-- Developer B: Developer
+- Leader (Tom): Admin + Space Owner + Project Owner
+- Username: tom
+- Email: tom@example.com
 
-### 2. Role Setup Process (by Leader)
-1. Create Users:
+- Developer A (Jerry): Project Master
+- Username: jerry
+- Email: jerry@example.com
+
+- Developer B (Bob): Developer
+- Username: bob
+- Email: bob@example.com
+
+### 2. Initial Setup Process (by Tom)
+
+#### 2.1 Create Users
+1. Navigate to `Base/Users`
+2. Create team members' accounts:
 ```
-Navigate to `Settings/Users`
-- Create Developer A account
-- Create Developer B account
+Create Jerry's account:
+- Username: jerry
+- Email: jerry@example.com
+
+Create Bob's account:
+- Username: bob
+- Email: bob@example.com
    ```
 
-2. Create Space:
-```
-Navigate to `Spaces/Spaces`
-- Create new space "go-example-space"
-- Set self (Leader) as Space Owner
-   ```
+> **Note**:
+> - By default, there is an admin user
+> - You can promote yourself (Tom) to admin and then delete the default admin user
 
-3. Create Projects:
-```
-Navigate to `Projects/Projects`
+![Create Users](https://github.com/user-attachments/assets/d89c0d80-76ae-46b5-9b32-def0628036f6)
 
-Development Project:
-- Import dev project template YAML
-- Set project name: "celerbuild-example-go-dev"
-- Add all team members
-- No approval required for deployments
+#### 2.2 Create and Configure Space
+1. Navigate to `Spaces/Spaces`
+2. Create new space:
+ - Name: go-example-space
+3. Set space ownership:
+ - Set self (Tom) as Space Owner
 
-Production Project:
-- Import prod project template YAML
-- Set project name: "celerbuild-example-go-prod"
-- Add all team members
-- Set Developer A as Project Master
-- Enable deployment approval
-   ```
+![Create Space](https://github.com/user-attachments/assets/e98ca25a-5a8e-46cf-8190-4ad9e2037af5)
+
+### 3. Create Server Infrastructure
+
+#### 3.1 Create Server Clusters
+1. Navigate to `Base/Server Clusters`
+2. Create development cluster:
+- Click "New"
+- Fill in cluster details:
+- Name: pro-example-go-server-cluster(dev)
+- Click "Submit"
+
+![image](https://github.com/user-attachments/assets/cc78c789-e46e-4ab4-a404-d410764d8b32)
+
+3. Create production cluster:
+- Click "New"
+- Fill in cluster details:
+ - Name: pro-example-go-server-cluster(prod)
+- Click "Submit"
+
+![image](https://github.com/user-attachments/assets/c2e5e511-d70a-4439-ae7f-dc2a5ab360cb)
+
+
+#### 3.2 Add Servers
+1. Navigate to `Base/Servers`
+2. Add development server:
+- Click "New"
+- Fill in server details:
+ - Server Name: pro-go-dev-server-1
+ - Server IP: Your server IP
+ - SSH Port: Your SSH port (default: 22)
+
+Select cluster: pro-example-go-server-cluster(dev)
+
+- Click "Submit"
+
+![image](https://github.com/user-attachments/assets/60f010a7-0d14-4a47-8eb1-90681526f10b)
+
+3. Add production server:
+- Click "New"
+- Fill in server details:
+- Server Name: pro-go-prod-server-1
+- Server IP: Your server IP
+- SSH Port: Your SSH port (default: 22)
+Select cluster: pro-example-go-server-cluster(prod)
+
+- Click "Submit"
+
+![image](https://github.com/user-attachments/assets/f7e30588-a9c0-476d-9dd0-aed3b6641233)
+
+> **Note**:
+> - Server names are prefixed with "pro-" to distinguish from standard version
+> - Ensure SSH access is properly configured for each server
+> - Multiple servers can be added to each cluster if needed
+
+
+### 4. Create Projects
+
+#### 4.1 Development Project
+
+##### Download Template
+- Download project template: celerbuild-example-go-dev.yaml
+- Template source: [celerbuild-example-go dev template](https://github.com/celerbuild/celerbuild-example-go/blob/main/project-template/celerbuild-example-go-dev.yaml)
+
+![Download Dev Template](https://github.com/user-attachments/assets/13ce1c95-816b-4a85-a96f-865c8aa2e6dc)
+
+##### Import Template
+The imported project name, Space, and server cluster need to be changed, and others need to be modified according to your own requirements
+
+1. Navigate to `Projects/Projects`
+2. Click "Import YAML"
+3. Upload the downloaded template
+4. Configure development project:
+ - Project name: "pro-celerbuild-example-go-dev"
+ - Disable deployment approval requirement (It is off by default)
+5. Click "Create"
+
+![image](https://github.com/user-attachments/assets/ee07dd24-d6c5-4c51-b423-d47966587905)
+![image](https://github.com/user-attachments/assets/5a08714b-53a9-4d15-8b5f-b53bd27a17be)
+
+Add team members:
+  - Jerry (Project Master)
+  - Bob (Developer)
+
+![image](https://github.com/user-attachments/assets/518390cf-4ec4-46e9-ac6c-c8c9f91bcada)
+![image](https://github.com/user-attachments/assets/41cdbef5-2da7-4f64-8e04-951c2eb64c02)
+![image](https://github.com/user-attachments/assets/27337cf3-1994-4b4c-86b7-97ce7c1f7484)
+
+#### 4.2 Production Project
+
+##### Download Template
+- Download project template: celerbuild-example-go-prod.yaml
+- Template source: [celerbuild-example-go prod template](https://github.com/celerbuild/celerbuild-example-go/blob/main/project-template/celerbuild-example-go-prod.yaml)
+
+![Download Prod Template](https://github.com/user-attachments/assets/d20831b9-152f-453a-b425-c7e847c33239)
+
+##### Import Template
+1. Navigate to `Projects/Projects`
+2. Click "Import YAML"
+3. Upload the downloaded template
+4. Configure production project:
+- Project name: "pro-celerbuild-example-go-prod"
+
+5. Click "Create"
+
+![Import Prod Project](https://github.com/user-attachments/assets/a5065941-6d42-496e-b9cc-150ece1c3eca)
+![image](https://github.com/user-attachments/assets/f0be7a63-76e6-4606-aedb-a6a357528a61)
+
+Enable deployment approval requirement
+
+![image](https://github.com/user-attachments/assets/b7cb4612-e335-4465-8e9e-3020172f6682)
+
+Add team members:
+ - Jerry (Project Master)
+ - Bob (Developer)
+
+Set Jerry as Project Master
+
+![image](https://github.com/user-attachments/assets/f1da5db5-3f39-45df-b106-9ed858992b19)
+![image](https://github.com/user-attachments/assets/d13c4afc-e1cf-4aa1-b7f0-f3881ac3fa3d)
+![image](https://github.com/user-attachments/assets/5ef68630-3316-4519-b193-5b1c316e5c6a)
+
+> **Note**:
+> - Development project allows direct deployment without approval
+> - Production project requires approval from Project Owner (Tom) or Project Master (Jerry)
+> - Project templates can be found in the [example repository](https://github.com/celerbuild/celerbuild-example-go/tree/main/project-template)
+> - Make sure to review project settings before creation
 
 ## Deployment Workflows
 
@@ -178,103 +309,235 @@ Project Owner/Master Role (Leader/Developer A):
 ## Example Deployment Scenarios
 
 ### Scenario 1: Development Branch Deployment
-1. Developer B creates deployment for dev environment:
+1. Developer B (Bob) creates deployment for dev environment:
 ```
 Navigate to `Operations/Applications`
-- Select project "celerbuild-example-go-dev"
-- Fill in Title and Description
+- Select project "pro-celerbuild-example-go-dev"
+- Fill in:
+  Title: "Deploy version update to Dev"
+  Description: "Updating version constant in routes.go:
+  - Changed Version constant from 1.0.5 to 1.0.6
+  - Testing version endpoint update
+  Branch: dev"
 - Select dev branch
 - Click "Submit Application"
-   ```
+```
+![Create Dev Deployment](https://github.com/user-attachments/assets/105a6385-6bdd-4dd1-9517-31a79c6aa9af)
+![image](https://github.com/user-attachments/assets/d84ac3f3-b0ae-4e79-ad41-6d9885d3772b)
 
-2. Developer B executes deployment:
+2. Developer B (Bob) executes deployment:
 ```
 Navigate to `Operations/Tasks`
 - Find the deployment task
 - Click "Deploy"
 - Click "Start Deploy"
-- Monitor deployment progress
-   ```
+- Monitor deployment progress in Operation Logs
+```
+![Execute Dev Deployment](https://github.com/user-attachments/assets/d5caf8e6-307e-49cf-b918-fe382abbef1e)
+![image](https://github.com/user-attachments/assets/155868ea-ca41-43e4-b880-e5f00878b7d4)
 
 3. Verify deployment:
 ```bash
+# Check version endpoint
 curl http://server:8080/version
 {"version":"1.0.6"}
-   ```
+
+# Check main endpoint
+curl http://server:8080/
+{"message":"Hello World from CelerBuild!"}
+```
 
 ### Scenario 2: Production Tag Deployment
-1. Developer B creates deployment for prod environment:
+1. Developer B (Bob) creates deployment for prod environment:
 ```
 Navigate to `Operations/Applications`
-- Select project "celerbuild-example-go-prod"
+- Select project "pro-celerbuild-example-go-prod"
 - Fill in:
-  Title: "Deploy v1.0.6"
-  Description: "Production deployment of v1.0.6"
+  Title: "Deploy v1.0.6 to Production"
+  Description: "Updating production version to 1.0.6:
+  - Version constant updated in routes.go
+  - All endpoints tested in development
+  - No breaking changes"
 - Select tag "v1.0.6"
 - Submit for review
-   ```
+```
 
-2. Developer A (Project Master) reviews and approves:
+> **Note**:
+> - Here we select v1.0.6 as an example
+> - For testing rollback operations, you can:
+>   1. First deploy v1.0.5 (refer to [Rollback Operations](#rollback-operations))
+>   2. Then deploy v1.0.6
+>   3. Finally perform rollback to v1.0.5
+> - The deployment process remains the same regardless of which tag version you select
+
+
+![image](https://github.com/user-attachments/assets/a8fb0b59-2caa-4c6d-a8df-089555402d35)
+![image](https://github.com/user-attachments/assets/74bf0b30-7fb0-48d0-ad3f-3aaa4b259062)
+
+
+2. Developer A (Jerry) reviews and approves:
 ```
 Navigate to `Operations/Applications`
 - Find pending deployment
 - Review deployment details
-- Add approval comments
+- Add approval comments:
+  "Version update verified in development environment.
+   Basic endpoints tested successfully.
+   Approved for production deployment."
 - Click "Approve"
-   ```
+```
+![image](https://github.com/user-attachments/assets/d6814974-e15c-4ad8-9f33-e75f5fd60f27)
+![image](https://github.com/user-attachments/assets/51ee7861-d472-4d9b-a17d-5ec120ca5839)
 
-3. Developer A executes deployment:
+
+
+3. Developer B (Bob) executes deployment:
 ```
 Navigate to `Operations/Tasks`
 - Find approved deployment
 - Click "Deploy"
 - Click "Start Deploy"
 - Monitor deployment progress
-   ```
+```
+![image](https://github.com/user-attachments/assets/c5d746ed-33b8-4f76-8ed2-539d4fe96321)
+
+![image](https://github.com/user-attachments/assets/41049bad-b73d-4014-bd1c-a271f5f723ce)
+
+![image](https://github.com/user-attachments/assets/1de32128-4c8d-499c-9db1-3d9a629dc033)
 
 4. Verify deployment:
 ```bash
+# Check version endpoint
 curl http://server:8080/version
 {"version":"1.0.6"}
-   ```
 
-### Scenario 3: Production Rollback
-1. Developer B initiates rollback:
+# Check main endpoint
+curl http://server:8080/
+{"message":"Hello World from CelerBuild!"}
+```
+
+## Rollback Operations
+
+> **Note**:
+> - Branch deployment rollback is not demonstrated here because the system only maintains the latest committed version
+> - We'll demonstrate rollback using tag deployments instead
+> - Rollback can only be performed to previously deployed tags in the system
+
+### Tag Deployment Rollback Example
+
+#### 1. Initial Deployment (v1.0.5)
+> For detailed deployment steps, refer to the [Production Tag Deployment](/deployment-examples/go-projects/gin-framework-pro#scenario-2-production-tag-deployment) section above.
+
+1. Developer B (Bob) creates deployment:
+```
+Navigate to `Operations/Applications`
+- Select project "pro-celerbuild-example-go-prod"
+- Fill in:
+  Title: "Initial Deploy v1.0.5"
+  Description: "Initial production deployment:
+  - Version: v1.0.5
+  - Base version for testing rollback
+  - All endpoints tested in development"
+- Select tag "v1.0.5"
+- Submit for review
+```
+
+2. Developer A (Jerry) reviews and approves
+3. Developer B (Bob) executes deployment
+4. Verify deployment:
+```bash
+curl http://server:8080/version
+{"version":"1.0.5"}
+```
+
+#### 2. Upgrade to v1.0.6
+> For detailed deployment steps, refer to the [Production Tag Deployment](/deployment-examples/go-projects/gin-framework-pro#scenario-2-production-tag-deployment) section above.
+
+
+1. Developer B (Bob) creates deployment:
+```
+Navigate to `Operations/Applications`
+- Select project "pro-celerbuild-example-go-prod"
+- Fill in:
+  Title: "Upgrade to v1.0.6"
+  Description: "Production version upgrade:
+  - From: v1.0.5
+  - To: v1.0.6
+  - All endpoints verified in development"
+- Select tag "v1.0.6"
+- Submit for review
+```
+
+2. Developer A (Jerry) reviews and approves
+3. Developer B (Bob) executes deployment
+4. Verify upgrade:
+```bash
+curl http://server:8080/version
+{"version":"1.0.6"}
+```
+
+#### 3. Rollback to v1.0.5
+1. Developer B (Bob) initiates rollback:
 ```
 Navigate to `Operations/Applications`
 - Find project
 - Click Actions → "Apply Rollback"
 - Fill in:
-  Title: "Rollback to v1.0.5"
-  Description: "Rolling back from v1.0.6 to v1.0.5"
+  Title: "Rollback from v1.0.6 to v1.0.5"
+  Description: "Rolling back production version:
+  - Current version: v1.0.6
+  - Target version: v1.0.5
+  - Reason: Version compatibility issues
+  - Impact: Minor API inconsistencies
+  - Urgency: High"
 - Select rollback version v1.0.5
 - Submit for review
-   ```
+```
+![image](https://github.com/user-attachments/assets/44eaa869-6c85-4df9-b96c-d3997cc99277)
+![image](https://github.com/user-attachments/assets/b24bd43a-472d-47d7-975d-c31521dbb899)
 
-2. Leader (Project Owner) reviews and approves:
+ 
+
+2. Leader (Tom) reviews and approves:
 ```
 Navigate to `Operations/Applications`
 - Review rollback request
-- Add approval comments
+- Add approval comments:
+  "Reviewed version compatibility issues.
+   Confirmed API inconsistencies in v1.0.6.
+   Rollback to v1.0.5 approved."
 - Click "Approve"
-   ```
+```
 
-3. Leader executes rollback:
+![image](https://github.com/user-attachments/assets/1d570ae7-29d1-41d6-85b6-affe1bd98ccb)
+![image](https://github.com/user-attachments/assets/3da4b6fb-b0bc-4d80-b132-f6366864fe2c)
+
+> **Note**:
+> - Both Project Owner (Tom) and Project Master (Jerry) have permission to review rollback requests
+> - In this example, we demonstrate Tom reviewing the rollback for clarity of role responsibilities
+> - In practice, Jerry could also review and approve this rollback request
+
+![Review Rollback](https://github.com/user-attachments/assets/daada9c8-a6cb-4427-87b3-c025ee4671d7)
+
+3. Developer B (Bob) executes rollback:
 ```
 Navigate to `Operations/Tasks`
 - Find rollback task
 - Click "Rollback"
 - Click "Start Rollback"
 - Monitor rollback progress
-   ```
+```
+
+![image](https://github.com/user-attachments/assets/1d8323b2-7afe-472f-be7b-6217346296c4)
+![image](https://github.com/user-attachments/assets/a4fc808e-f6d7-4f32-be8a-6a1dbd8fea10)
+![image](https://github.com/user-attachments/assets/32ccc436-06f8-45db-aed9-ed4900c330fa)
 
 4. Verify rollback:
 ```bash
 curl http://server:8080/version
 {"version":"1.0.5"}
-   ```
+```
 
-For detailed instructions, see:
-- [Creating Deployment](/user-guide/creating-deployment)
+For detailed rollback instructions, see:
+- [Rollback Deployment](/user-guide/rollback-deployment#initiating-a-rollback)
 - [Execute Deployment Task](/user-guide/execute-deployment-task)
-- [Rollback Deployment](/user-guide/rollback-deployment)
