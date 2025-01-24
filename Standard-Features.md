@@ -7,7 +7,7 @@
 - [Ticket Management](#ticket-management)
 - [Parallel Multi-server Deployment](#parallel-multi-server-deployment)
 ## Server Clusters
-![server-clusters](https://github.com/user-attachments/assets/96cceace-7490-46a5-aa82-c7a611c04df8)
+![server-clusters](https://github.com/user-attachments/assets/d8be89d1-1246-4691-af17-9293fbd3360e)
 
 
 Simplify deployment and enhance efficiency with our intuitive Server Clusters feature.
@@ -17,7 +17,7 @@ Simplify deployment and enhance efficiency with our intuitive Server Clusters fe
 * Flexibly adjust cluster size to meet deployment needs
 
 ## Server Management
-![servers](https://github.com/user-attachments/assets/efbbb7aa-d38b-49ec-aaba-d0338c688e5f)
+![servers](https://github.com/user-attachments/assets/fb3b9a23-1ef3-4718-b5c7-e23b08726173)
 
 
 Centralize and streamline your server management.
@@ -27,8 +27,7 @@ Centralize and streamline your server management.
 * Flexible addition and removal of servers within clusters
 
 ## Environment Management
-![envs](https://github.com/user-attachments/assets/1080e834-3920-4e94-a604-7ffe20952f5f)
-
+![envs](https://github.com/user-attachments/assets/171d4e29-67e3-41a2-b91b-440185040da6)
 
 Efficiently manage and distinguish various deployment stages for your projects.
 
@@ -37,8 +36,7 @@ Efficiently manage and distinguish various deployment stages for your projects.
 * Clear identification of project deployment stages
 
 ## Project Management
-![projects](https://github.com/user-attachments/assets/74290108-57b1-4d4c-959b-19061fc41347)
-
+![projects](https://github.com/user-attachments/assets/8037a5df-d522-4b6b-ab75-fb8d71504f34)
 
 Manage an unlimited number of projects with ease, all in one place.
 
@@ -47,7 +45,7 @@ Manage an unlimited number of projects with ease, all in one place.
 * Configurable review settings for project deployment and rollback
 
 ## Application Management
-![applications](https://github.com/user-attachments/assets/12d089be-a898-45ce-a945-8e8d921e5b08)
+![applications](https://github.com/user-attachments/assets/bfb90abe-d6fe-43c6-b73e-63015c9b36c1)
 
 
 Flexibly control your application deployments and rollbacks.
@@ -57,7 +55,7 @@ Flexibly control your application deployments and rollbacks.
 * Rollback capability for successfully deployed projects
 
 ## Ticket Management
-![tickets](https://github.com/user-attachments/assets/7ef9e42b-306e-489d-aafc-1e20129e1f59)
+![tickets](https://github.com/user-attachments/assets/9abce382-9d46-4987-b58b-8854c4e6aaca)
 
 
 Keep track of your deployment requests with our ticket system.
@@ -67,8 +65,7 @@ Keep track of your deployment requests with our ticket system.
 * Maintain a clear history of all deployment activities
 
 ## Parallel Multi-server Deployment
-![tasks](https://github.com/user-attachments/assets/4259ab18-4b67-4add-80b2-b9a96f3e4138)
-
+![tasks](https://github.com/user-attachments/assets/f1dad15b-2dc1-4653-ac0a-9f6cd1f87323)
 
 
 Deploy to multiple servers simultaneously with real-time progress tracking and logging.
