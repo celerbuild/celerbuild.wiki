@@ -108,20 +108,23 @@ make --version
 ### 1. Create Server Infrastructure
 
 #### Create Server Cluster
-- Navigate to `Base/Server Clusters`
+- Navigate to `Global/Server Clusters`
 - Create a cluster named "example-go-server-cluster(dev)"
 
-![Create Server Cluster](https://github.com/user-attachments/assets/8f0b204b-24fe-45d7-9335-b2323ba3fa5a)
+![Create Server Cluster](https://github.com/user-attachments/assets/103d9819-4746-4c4c-a50a-3b3e23c5683b)
 
+ 
 #### Add Server
-- Go to `Base/Servers` and click "New"
+- Navigate to the `Global/Servers` section or go to the `Actions` menu of the newly created `example-go-server-cluster(dev)` and select "Servers"
+- Click "New" to add a server
 - Fill in:
-- Server Name
-- Server IP
-- SSH Port
-- Select cluster "example-go-server-cluster(dev)"
+    - Server Name
+    - Server IP
+    - SSH Port
+- Select the cluster "example-go-server-cluster(dev)"
 
-![Add Server](https://github.com/user-attachments/assets/0e90185c-332e-479d-b0db-61958ac51083)
+![servers](https://github.com/user-attachments/assets/74e1377c-6876-4d49-b634-f75696bce062)
+
 
 ### 2. Import Project Template
 
@@ -136,13 +139,16 @@ make --version
 - Click "Import YAML"
 - Upload the downloaded template
 
-![Import Template](https://github.com/user-attachments/assets/13669288-9f5c-49b0-aeeb-84a6621aed90)
+![projects-import-yaml](https://github.com/user-attachments/assets/aebc41f4-c8e0-4d01-abd3-2a1fb47ab965)
 
 #### Create Project
 - Review and confirm project settings
 - Click "Create" to finish
 
-![Create Project](https://github.com/user-attachments/assets/b1295862-531b-4d7b-915d-c21d33fe42ff)
+![add-project-part-1](https://github.com/user-attachments/assets/adb068aa-6228-497c-9e07-6172b8680aae)
+
+![add-project-part-2](https://github.com/user-attachments/assets/ce3d6c61-f0ef-41d5-a2f1-7d657611df7b)
+
 
 ### 3. Initiating Deployment
 1. Go to `Operations/Applications`
@@ -151,9 +157,8 @@ make --version
 4. Click sync icon next to "Branch" and select latest dev branch
 5. Click "Submit Application"
 
-![image](https://github.com/user-attachments/assets/ee4df16f-2247-4492-a2a0-21b1e699e7d4)
-
-![image](https://github.com/user-attachments/assets/036b8fc6-000f-44e8-8562-769ff4fe5321)
+![apply-deploy-part-1](https://github.com/user-attachments/assets/8ede609f-4be7-4d43-8e6f-0af6a89ba0e9)
+![apply-deploy-part-2](https://github.com/user-attachments/assets/9f56a1dc-b297-4593-be5f-dec0e61f477b)
 
 For detailed steps, see [Creating Deployment](/user-guide/creating-deployment)
 
@@ -164,9 +169,9 @@ For detailed steps, see [Creating Deployment](/user-guide/creating-deployment)
 4. Monitor Server Status and Operation Logs
 5. If issues occur, check error messages and retry deployment after fixing
 
-![image](https://github.com/user-attachments/assets/78a4d04b-366b-4724-b0a9-d8d7d7269b9f)
+![tasks](https://github.com/user-attachments/assets/ecd56e8f-3e28-46f1-820b-ad6f93812241)
+![tasks-2](https://github.com/user-attachments/assets/b8f15bfd-3831-48f5-9772-75b688520b77)
 
-![image](https://github.com/user-attachments/assets/9326130e-3356-48d8-8b70-140830aab383)
 
 For detailed steps, see [Execute Deployment Task](/user-guide/execute-deployment-task)
 
