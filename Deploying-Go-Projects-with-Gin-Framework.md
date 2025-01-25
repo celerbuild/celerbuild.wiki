@@ -332,8 +332,9 @@ curl http://server:8080/version
 5. Select "v1.0.5" from the available tags
 6. Click "Submit Application"
 
-![image](https://github.com/user-attachments/assets/ad2305e3-5762-4ebc-9c90-216fec2bd3ec)
-![image](https://github.com/user-attachments/assets/daada9c8-a6cb-4427-87b3-c025ee4671d7)
+![apply-rollback-1](https://github.com/user-attachments/assets/d8ac47fc-f1d1-40c6-9f5f-b1a62100640f)
+![apply-rollback-2](https://github.com/user-attachments/assets/a1f70a3c-a7b0-46aa-9e7b-308c1503aa67)
+
 
 #### 4. Execute Rollback
 1. Go to `Operations/Tasks`
@@ -346,8 +347,9 @@ curl http://server:8080/version
 curl http://server:8080/version
 {"version":"1.0.5"}
 ```
-![image](https://github.com/user-attachments/assets/e5b3b885-1460-4e43-af82-830bc80a703f)
-![image](https://github.com/user-attachments/assets/982732b8-3962-4d92-9a91-38169f80fbb6)
+![rollback-tasks-1](https://github.com/user-attachments/assets/1b420e0b-7303-45a7-aff7-7c5ca1e469c4)
+![rollback-tasks-2](https://github.com/user-attachments/assets/3517b7f9-218f-4cb7-84ab-e5fc6ae01446)
+
 
 For detailed rollback instructions, see:
 - [Rollback Deployment](/user-guide/rollback-deployment#initiating-a-rollback)
