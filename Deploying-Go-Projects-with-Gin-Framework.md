@@ -116,12 +116,13 @@ make --version
  
 #### Add Server
 - Navigate to the `Global/Servers` section or go to the `Actions` menu of the newly created `example-go-server-cluster(dev)` and select "Servers"
+- Select the cluster "example-go-server-cluster(dev)"
 - Click "New" to add a server
 - Fill in:
     - Server Name
     - Server IP
     - SSH Port
-- Select the cluster "example-go-server-cluster(dev)"
+
 
 ![servers](https://github.com/user-attachments/assets/74e1377c-6876-4d49-b634-f75696bce062)
 
@@ -169,8 +170,9 @@ For detailed steps, see [Creating Deployment](/user-guide/creating-deployment)
 4. Monitor Server Status and Operation Logs
 5. If issues occur, check error messages and retry deployment after fixing
 
-![tasks](https://github.com/user-attachments/assets/ecd56e8f-3e28-46f1-820b-ad6f93812241)
+![tasks-1](https://github.com/user-attachments/assets/ecd56e8f-3e28-46f1-820b-ad6f93812241)
 ![tasks-2](https://github.com/user-attachments/assets/b8f15bfd-3831-48f5-9772-75b688520b77)
+![tasks-3](https://github.com/user-attachments/assets/d9b28e48-ddd4-40c1-8124-3cc36793fdc2)
 
 
 For detailed steps, see [Execute Deployment Task](/user-guide/execute-deployment-task)
@@ -199,20 +201,22 @@ Access `http://server:8080/version` (replace "server" with your server address)
 ### 1. Create Server Infrastructure
 
 #### Create Server Cluster
-- Navigate to `Base/Server Clusters`
+- Navigate to `Global/Server Clusters`
 - Create a cluster named "example-go-server-cluster(prod)"
 
-![Create Production Cluster](https://github.com/user-attachments/assets/37dd99ac-b1da-46c8-84c3-5468709e1285)
+![prod-server-cluster](https://github.com/user-attachments/assets/2fc7590f-b599-4771-8b99-26e23102bc17)
+
 
 #### Add Server
-- Go to `Base/Servers` and click "New"
+- Navigate to the `Global/Servers` section or go to the `Actions` menu of the newly created `example-go-server-cluster(prod)` and select "Servers"
 - Fill in:
 - Server Name
 - Server IP
 - SSH Port
 - Select cluster "example-go-server-cluster(prod)"
 
-![Add Production Server](https://github.com/user-attachments/assets/b0ab916a-121a-4ae3-b7d5-f88088643b2f)
+![server-cluster-prod](https://github.com/user-attachments/assets/c59cf0ef-d69c-4ef3-8be4-3de012c2b636)
+
 
 ### 2. Import Project Template
 
@@ -226,30 +230,37 @@ Access `http://server:8080/version` (replace "server" with your server address)
 - Click "Import YAML"
 - Upload the downloaded template
 
-![Import Production Template](https://github.com/user-attachments/assets/a5065941-6d42-496e-b9cc-150ece1c3eca)
+![Import Production Template](https://github.com/user-attachments/assets/18e4fa88-0806-4845-818b-39ca869b2953)
 
 #### Create Project
 - Review and confirm project settings
-- Click "Create" to finish
+- Click "Create Project" to finish
 
-![Create Production Project](https://github.com/user-attachments/assets/220419d1-6e4c-4384-8e9a-b22650b7d142)
+![create-project-prod-1](https://github.com/user-attachments/assets/b776b9f3-8f4e-4b80-aa72-4543bbce8fbf)
+
+![create-project-prod-2](https://github.com/user-attachments/assets/794506fc-44f2-4e51-a179-4f6018ee02b2)
 
 ### 3. Initiating Deployment
 1. Go to `Operations/Applications`
-2. Select project "celerbuild-example-go-prod"
+2. Select project "celerbuild-example-go-prod" and Click "Apply Deploy"
 3. Fill in Title and Description
 4. Click sync icon next to "Tag" and select latest tag
 5. Click "Submit Application"
 
-![image](https://github.com/user-attachments/assets/045bad64-beef-4fde-bef0-bd1102ad1550)
+![apply-deploy-1](https://github.com/user-attachments/assets/3e09dcf7-6a1c-4203-915e-021b69ab04a4)
+![apply-deploy-2](https://github.com/user-attachments/assets/1f7259ab-0de3-464e-ba66-33bb21e88f8b)
+
+
+
 
 For detailed steps, see [Creating Deployment](/user-guide/creating-deployment)
 
 ### 4. Executing Deployment
 Follow the same steps as branch deployment execution.
 
-![image](https://github.com/user-attachments/assets/59681770-fc8d-4693-8bc7-e00115fedcb8)
-![image](https://github.com/user-attachments/assets/1e556e2d-56dc-41a8-9ba1-5bdde79cf9ba)
+![prod-task-1](https://github.com/user-attachments/assets/9de56bc4-2bde-4b45-914a-d3053b3b22a8)
+![prod-task-2](https://github.com/user-attachments/assets/51997b6a-027f-4b78-861f-199425702e65)
+![prod-task-3](https://github.com/user-attachments/assets/b368d74a-bd09-4b0d-8e19-39f342a7396c)
 
 ### 5. Verification
 Access `http://server:8080/version` (replace "server" with your server address)
@@ -276,7 +287,11 @@ Access `http://server:8080/version` (replace "server" with your server address)
 ### Tag Deployment Rollback Example
 
 #### 1. Initial Deployment (v1.0.5)
+
+If you have completed the tag deployment example above, you can ignore the v1.0.5 deployment here and continue with the v1.0.6 deployment below
+
 > For detailed deployment steps, refer to the [Tag Deployment](#tag-deployment) section above.
+
 
 1. Go to `Operations/Applications`
 2. Select project "celerbuild-example-go-prod"
