@@ -5,7 +5,7 @@
 - [Project Member Management](#project-member-management)
 
 ## User Management
-![users](https://github.com/user-attachments/assets/7d14498a-7b88-489c-b328-f55edc2e3430)
+![users](https://github.com/user-attachments/assets/13054258-e3a0-47fe-96d6-6a505de9abc7)
 
 Centralized control over user accounts across your deployment platform.
 
@@ -14,13 +14,31 @@ Centralized control over user accounts across your deployment platform.
 * Enhanced security features including account disabling and password reset
 
 ## Space Management
-![spaces](https://github.com/user-attachments/assets/75b7f631-7e31-4dfc-9047-633dd8b7ae63)
+![spaces](https://github.com/user-attachments/assets/38ca31e7-1422-40d7-933c-34cc5ff44e91)
 
 Organize and control your projects with dedicated spaces.
 
 * Create and customize spaces for logical project grouping
 * Flexible space administration with add, edit, and delete capabilities
 * Granular control through space ownership assignment and management
+
+## Space Resources Management
+Efficiently manage shared resources within a space for seamless collaboration.
+* Manage space members imported from the global pool, with roles like space owner and space member
+* Oversee server clusters imported from global resources for shared use
+* Facilitate resource sharing across multiple projects within the space
+
+![image](https://github.com/user-attachments/assets/1c5b6b3d-8f14-4164-8f5d-5fb54043008e)
+
+## Project Member Management
+![members](https://github.com/user-attachments/assets/f9b294cc-899d-4308-885a-16d1cacdbe95)
+
+
+Simplify project member management with precise control over roles and access.
+
+* Direct member addition by project owner
+* Granular role-based permissions
+* Easy member role editing and removal
 
 ## Notifications
 ![notifications](https://github.com/user-attachments/assets/aee9fec2-fd49-4a5f-9716-f4246205bf8f)
@@ -32,12 +50,20 @@ Keep track of important project activities and changes.
 * Get notified about Space ownership changes
 * Track deployment and rollback request notifications
 
-## Project Member Management
-![members](https://github.com/user-attachments/assets/f9b294cc-899d-4308-885a-16d1cacdbe95)
+## Comprehensive Audit Logs
+![image](https://github.com/user-attachments/assets/72873136-4af2-4aa5-94d9-482a0aa36286)
 
+Monitor and review all activities across your deployment platform with detailed audit logs.
 
-Simplify project member management with precise control over roles and access.
+* Track all user actions with precise timestamps
+* Review changes in resources, permissions, and configurations
+* Ensure compliance and security with comprehensive logging
 
-* Direct member addition by project owner
-* Granular role-based permissions
-* Easy member role editing and removal
+## Detailed Operation Logs
+![image](https://github.com/user-attachments/assets/87e0ba90-aebd-4e39-ac42-191ec0d40b06)
+
+Track and monitor all deployment activities with comprehensive logging.
+
+* Complete history of deployments and rollbacks
+* Detailed user activity tracking with timestamps
+* Version information and deployment details
