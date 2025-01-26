@@ -1,8 +1,11 @@
 ## Table of Contents
 - [User Management](#user-management)
 - [Space Management](#space-management)
-- [Notifications](#notifications)
+- [Space Resources Management](#space-resources-management)
 - [Project Member Management](#project-member-management)
+- [Project Notifications](#project-notifications)
+- [Comprehensive Audit Logs](#comprehensive-audit-logs)
+- [Detailed Operation Logs](#detailed-operation-logs)
 
 ## User Management
 ![users](https://github.com/user-attachments/assets/13054258-e3a0-47fe-96d6-6a505de9abc7)
@@ -23,16 +26,16 @@ Organize and control your projects with dedicated spaces.
 * Granular control through space ownership assignment and management
 
 ## Space Resources Management
+
+![image](https://github.com/user-attachments/assets/1c5b6b3d-8f14-4164-8f5d-5fb54043008e)
+
 Efficiently manage shared resources within a space for seamless collaboration.
 * Manage space members imported from the global pool, with roles like space owner and space member
 * Oversee server clusters imported from global resources for shared use
 * Facilitate resource sharing across multiple projects within the space
 
-![image](https://github.com/user-attachments/assets/1c5b6b3d-8f14-4164-8f5d-5fb54043008e)
-
 ## Project Member Management
 ![members](https://github.com/user-attachments/assets/f9b294cc-899d-4308-885a-16d1cacdbe95)
-
 
 Simplify project member management with precise control over roles and access.
 
@@ -40,9 +43,8 @@ Simplify project member management with precise control over roles and access.
 * Granular role-based permissions
 * Easy member role editing and removal
 
-## Notifications
-![notifications](https://github.com/user-attachments/assets/aee9fec2-fd49-4a5f-9716-f4246205bf8f)
-
+## Project Notifications
+![notifications](https://github.com/user-attachments/assets/3e459afb-8c39-4763-a12b-70610a16022b)
 
 Keep track of important project activities and changes.
 
