@@ -131,7 +131,10 @@ Create Bob's account:
 > - By default, there is an admin user
 > - You can promote yourself (Tom) to admin and then delete the default admin user
 
-![Create Users](https://github.com/user-attachments/assets/d89c0d80-76ae-46b5-9b32-def0628036f6)
+![create-user-1](https://github.com/user-attachments/assets/9216f24f-ff3b-4be2-a9e6-b29a23d4a0d8)
+![create-user-2](https://github.com/user-attachments/assets/d885eea8-968d-464f-a088-191afb6cfa5c)
+
+
 
 #### 2.2 Create and Configure Space
 1. Navigate to `Spaces/Spaces`
