@@ -136,38 +136,57 @@ Create Bob's account:
 
 
 
-#### 2.2 Create and Configure Space
-1. Navigate to `Spaces/Spaces`
+#### 2.2 Create Space
+1. Navigate to `Global/Spaces`
 2. Create new space:
- - Name: go-example-space
-3. Set space ownership:
- - Set self (Tom) as Space Owner
+    - Name: go-example-space
 
-![Create Space](https://github.com/user-attachments/assets/e98ca25a-5a8e-46cf-8190-4ad9e2037af5)
+
+![create-space](https://github.com/user-attachments/assets/35731a5e-aeba-4789-883e-59370314eb2d)
+
+#### 2.3 Import Space Members
+
+Import members from the global user pool to ensure team members have access and can collaborate.
+
+![import-members](https://github.com/user-attachments/assets/3b75e4f8-4e8d-4206-9789-25e0dab272af)
+
+![space-members](https://github.com/user-attachments/assets/a51e846c-0f44-4555-b1ba-70fb43e905fa)
+
+#### 2.4 Set Space Owner
+
+Designate a member as the space owner, responsible for managing resources and permissions within the space.
+In this example, set Tom as the Space Owner.
+
+![set-space-owner](https://github.com/user-attachments/assets/bd9ce6dc-6672-42a0-b390-796423e8c0ab)
+
 
 ### 3. Create Server Infrastructure
 
 #### 3.1 Create Server Clusters
-1. Navigate to `Base/Server Clusters`
+1. Navigate to `Global/Server Clusters`
 2. Create development cluster:
-- Click "New"
-- Fill in cluster details:
-- Name: pro-example-go-server-cluster(dev)
-- Click "Submit"
+    - Click "New"
+    - Fill in cluster details:
+        - Name: pro-example-go-server-cluster(dev)
+        - Select Environment: dev
+        - Select Status: Available
+    - Click "Create"
 
-![image](https://github.com/user-attachments/assets/cc78c789-e46e-4ab4-a404-d410764d8b32)
+![create-server-cluster](https://github.com/user-attachments/assets/3ade25f2-0020-440e-8166-a42b0806f6f2)
+
 
 3. Create production cluster:
-- Click "New"
-- Fill in cluster details:
- - Name: pro-example-go-server-cluster(prod)
-- Click "Submit"
-
-![image](https://github.com/user-attachments/assets/c2e5e511-d70a-4439-ae7f-dc2a5ab360cb)
+    - Click "New"
+    - Fill in cluster details:
+        - Name: pro-example-go-server-cluster(prod)
+        - Select Environment: prod
+        - Select Status: Available
+    - Click "Create"
+![create-server-cluster-prod](https://github.com/user-attachments/assets/63bb894e-290a-47fc-8a8d-d345ea39fac4)
 
 
 #### 3.2 Add Servers
-1. Navigate to `Base/Servers`
+1. Navigate to `Global/Servers`
 2. Add development server:
 - Click "New"
 - Fill in server details:
@@ -177,9 +196,11 @@ Create Bob's account:
 
 Select cluster: pro-example-go-server-cluster(dev)
 
-- Click "Submit"
+- Click "Create"
 
-![image](https://github.com/user-attachments/assets/60f010a7-0d14-4a47-8eb1-90681526f10b)
+![create-server](https://github.com/user-attachments/assets/2fd5b7b0-2f64-40b3-a1a2-618d31288eed)
+
+
 
 3. Add production server:
 - Click "New"
