@@ -182,6 +182,7 @@ In this example, set Tom as the Space Owner.
         - Select Environment: prod
         - Select Status: Available
     - Click "Create"
+
 ![create-server-cluster-prod](https://github.com/user-attachments/assets/63bb894e-290a-47fc-8a8d-d345ea39fac4)
 
 
