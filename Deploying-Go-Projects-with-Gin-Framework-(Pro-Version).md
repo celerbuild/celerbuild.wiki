@@ -191,11 +191,12 @@ In this example, set Tom as the Space Owner.
 2. Add development server:
 - Click "New"
 - Fill in server details:
+ - Select cluster: pro-example-go-server-cluster(dev)
  - Server Name: pro-go-dev-server-1
  - Server IP: Your server IP
  - SSH Port: Your SSH port (default: 22)
 
-Select cluster: pro-example-go-server-cluster(dev)
+
 
 - Click "Create"
 
@@ -206,19 +207,32 @@ Select cluster: pro-example-go-server-cluster(dev)
 3. Add production server:
 - Click "New"
 - Fill in server details:
-- Server Name: pro-go-prod-server-1
-- Server IP: Your server IP
-- SSH Port: Your SSH port (default: 22)
-Select cluster: pro-example-go-server-cluster(prod)
+ - Select cluster: pro-example-go-server-cluster(prod)
+ - Server Name: pro-go-prod-server-1
+ - Server IP: Your server IP
+ - SSH Port: Your SSH port (default: 22)
 
-- Click "Submit"
 
-![image](https://github.com/user-attachments/assets/f7e30588-a9c0-476d-9dd0-aed3b6641233)
+- Click "Create"
+
+![create-prod-server](https://github.com/user-attachments/assets/184f6a68-4d52-40d2-9847-735c164228ac)
+
 
 > **Note**:
 > - Server names are prefixed with "pro-" to distinguish from standard version
 > - Ensure SSH access is properly configured for each server
 > - Multiple servers can be added to each cluster if needed
+
+#### 3.3 Import Space Server Clusters
+
+1. Locate the left navigation and select `Space Resources`, then choose `Server Cluster`.
+2. Switch to the space you created earlier, `go-example-space`.
+3. Click the "Import Server Clusters" button and select the existing server cluster from Global to import.
+
+Once imported, the space server cluster can be used as a selectable server cluster list for projects within the current space.
+
+![space-server-cluster](https://github.com/user-attachments/assets/1dda749d-d76a-48f0-b132-362982c400fa)
+![space-resources](https://github.com/user-attachments/assets/7000f78e-f047-4dab-a9bd-f98c78f5f2d6)
 
 
 ### 4. Create Projects
