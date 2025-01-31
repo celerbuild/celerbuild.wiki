@@ -232,10 +232,11 @@ In this example, set Tom as the Space Owner.
 Once imported, the space server cluster can be used as a selectable server cluster list for projects within the current space.
 
 ![space-server-cluster](https://github.com/user-attachments/assets/1dda749d-d76a-48f0-b132-362982c400fa)
-![space-resources](https://github.com/user-attachments/assets/7000f78e-f047-4dab-a9bd-f98c78f5f2d6)
+![space-server-cluster-import-2](https://github.com/user-attachments/assets/1d8b9c8d-91bc-4b14-9eeb-f5a5ede37381)
 
 
-### 4. Create Projects
+
+### 4. Create Projects and Import Project Members
 
 #### 4.1 Development Project
 
@@ -253,19 +254,34 @@ The imported project name, Space, and server cluster need to be changed, and oth
 3. Upload the downloaded template
 4. Configure development project:
  - Project name: "pro-celerbuild-example-go-dev"
- - Disable deployment approval requirement (It is off by default)
-5. Click "Create"
+ - The development environment can choose not to enable deployment approval (It is off by default)
+5. Click "Create Project"
 
-![image](https://github.com/user-attachments/assets/ee07dd24-d6c5-4c51-b423-d47966587905)
-![image](https://github.com/user-attachments/assets/5a08714b-53a9-4d15-8b5f-b53bd27a17be)
+![create-project-1](https://github.com/user-attachments/assets/fe5d6480-1bff-4d71-8ff2-7c4584cb69f8)
 
-Add team members:
-  - Jerry (Project Master)
-  - Bob (Developer)
+![create-project-2](https://github.com/user-attachments/assets/3fe3b6c6-2fed-40b9-9ff8-e6841fa82c5a)
 
-![image](https://github.com/user-attachments/assets/518390cf-4ec4-46e9-ac6c-c8c9f91bcada)
-![image](https://github.com/user-attachments/assets/41cdbef5-2da7-4f64-8e04-951c2eb64c02)
-![image](https://github.com/user-attachments/assets/27337cf3-1994-4b4c-86b7-97ce7c1f7484)
+
+
+
+##### Import Project Members
+1. In the newly created project, find `Members` under the `Actions` menu and click to import project members.
+2. Click "Import Members" to add project members.
+3. After importing, assign specific roles to the members:
+    - Set Tom as the Project Owner
+    - Set Jerry as the Project Master
+    - Set Bob as the Developer
+
+![add-project-members](https://github.com/user-attachments/assets/e9daf70d-3a4d-4f01-8629-1fefcf3c7039)
+
+![import-project-members](https://github.com/user-attachments/assets/808a8140-6c19-482c-a280-6f8a7377d416)
+
+![set-project-owner](https://github.com/user-attachments/assets/48f196c7-d846-44ee-8792-70fc1e0012c6)
+
+![set-project-master](https://github.com/user-attachments/assets/305f38cc-15c8-4767-8ea4-ab45c2fcc4ce)
+
+![project-members](https://github.com/user-attachments/assets/f38b32ec-6ae5-4ead-baaa-9e018163098e)
+
 
 #### 4.2 Production Project
 
@@ -282,24 +298,27 @@ Add team members:
 4. Configure production project:
 - Project name: "pro-celerbuild-example-go-prod"
 
-5. Click "Create"
-
-![Import Prod Project](https://github.com/user-attachments/assets/a5065941-6d42-496e-b9cc-150ece1c3eca)
-![image](https://github.com/user-attachments/assets/f0be7a63-76e6-4606-aedb-a6a357528a61)
+5. Click "Create Project"
+![create-project-pro-prod-1](https://github.com/user-attachments/assets/a0869ec1-9404-4fba-a411-1a101dc9c711)
 
 Enable deployment approval requirement
+![create-project-pro-prod-2](https://github.com/user-attachments/assets/a0821fa4-5a6a-479e-b5ae-2b44a620d86e)
 
-![image](https://github.com/user-attachments/assets/b7cb4612-e335-4465-8e9e-3020172f6682)
 
-Add team members:
- - Jerry (Project Master)
- - Bob (Developer)
+##### Import Project Members
+1. In the newly created project, find `Members` under the `Actions` menu and click to import project members.
+2. Click "Import Members" to add project members.
+3. After importing, assign specific roles to the members:
+    - Set Tom as the Project Owner
+    - Set Jerry as the Project Master
+    - Set Bob as the Developer
 
-Set Jerry as Project Master
+![pro-import-members-1](https://github.com/user-attachments/assets/9b56a88d-b05c-4d2c-9d56-c871770e2e24)
 
-![image](https://github.com/user-attachments/assets/f1da5db5-3f39-45df-b106-9ed858992b19)
-![image](https://github.com/user-attachments/assets/d13c4afc-e1cf-4aa1-b7f0-f3881ac3fa3d)
-![image](https://github.com/user-attachments/assets/5ef68630-3316-4519-b193-5b1c316e5c6a)
+![import-pro-project-members-2](https://github.com/user-attachments/assets/c66b3c66-9b06-4bcc-9cab-f9cff57c1feb)
+![import-project-member-set-owner](https://github.com/user-attachments/assets/670271f3-8bc7-4098-b419-2fffb33539c8)
+![pro-set-master](https://github.com/user-attachments/assets/00ac0147-7399-4424-9862-89f1a41c01e8)
+
 
 > **Note**:
 > - Development project allows direct deployment without approval
@@ -316,6 +335,14 @@ Set Jerry as Project Master
 1. Create deployment application
 2. Execute deployment directly
 3. Monitor deployment status
+
+![application-dev-1](https://github.com/user-attachments/assets/3e8b2df0-9c0c-4107-807f-a33a959f1fcc)
+
+![application-dev-2](https://github.com/user-attachments/assets/59f6eba6-a4ab-4bb7-aa4c-17db57ce5de2)
+
+![task-pro-deploy](https://github.com/user-attachments/assets/dcc0dd35-2048-408c-8f26-ab78c5f9c72a)
+
+![task-pro](https://github.com/user-attachments/assets/7b5fad21-d01d-4af9-a293-4ae390ca4ba5)
 
 ### Production Environment
 
@@ -392,26 +419,26 @@ curl http://server:8080/
 Navigate to `Operations/Applications`
 - Select project "pro-celerbuild-example-go-prod"
 - Fill in:
-  Title: "Deploy v1.0.6 to Production"
-  Description: "Updating production version to 1.0.6:
+  Title: "Deploy v1.0.5 to Production"
+  Description: "Updating production version to 1.0.5:
   - Version constant updated in routes.go
   - All endpoints tested in development
   - No breaking changes"
-- Select tag "v1.0.6"
+- Select tag "v1.0.5"
 - Submit for review
 ```
 
 > **Note**:
-> - Here we select v1.0.6 as an example
+> - Here we select v1.0.5 as an example
 > - For testing rollback operations, you can:
 >   1. First deploy v1.0.5 (refer to [Rollback Operations](#rollback-operations))
 >   2. Then deploy v1.0.6
 >   3. Finally perform rollback to v1.0.5
 > - The deployment process remains the same regardless of which tag version you select
 
+![pro-prod-application-1](https://github.com/user-attachments/assets/45cf7a37-b54d-43a5-bb84-04c97c01ed52)
 
-![image](https://github.com/user-attachments/assets/a8fb0b59-2caa-4c6d-a8df-089555402d35)
-![image](https://github.com/user-attachments/assets/74bf0b30-7fb0-48d0-ad3f-3aaa4b259062)
+![pro-prod-application-2](https://github.com/user-attachments/assets/0c993d9c-4fe2-4ed2-94f6-c349ed7036a2)
 
 
 2. Developer A (Jerry) reviews and approves:
@@ -425,30 +452,30 @@ Navigate to `Operations/Applications`
    Approved for production deployment."
 - Click "Approve"
 ```
-![image](https://github.com/user-attachments/assets/d6814974-e15c-4ad8-9f33-e75f5fd60f27)
-![image](https://github.com/user-attachments/assets/51ee7861-d472-4d9b-a17d-5ec120ca5839)
 
+![review-tag-ticket-1](https://github.com/user-attachments/assets/27bdc37f-8d11-400e-980c-9cb40a26ad8b)
+
+![review-tag-ticket-2](https://github.com/user-attachments/assets/cf9d0480-e4e2-469e-a207-e67979668d3a)
 
 
 3. Developer B (Bob) executes deployment:
-```
-Navigate to `Operations/Tasks`
-- Find approved deployment
-- Click "Deploy"
-- Click "Start Deploy"
-- Monitor deployment progress
-```
-![image](https://github.com/user-attachments/assets/c5d746ed-33b8-4f76-8ed2-539d4fe96321)
 
-![image](https://github.com/user-attachments/assets/41049bad-b73d-4014-bd1c-a271f5f723ce)
+* 1. After logging in, ensure the correct space is selected.
+* 2. Check the notifications for new messages. You'll see your ticket has been reviewed and approved; click "View Details".
+* 3. In the ticket details, click the "Deploy" button.
+* 4. Navigate to the specific task page, click "Start Deployment" to begin the deployment. Monitor the logs and server status. If any issues arise, a prompt will provide guidance.
 
-![image](https://github.com/user-attachments/assets/1de32128-4c8d-499c-9db1-3d9a629dc033)
+
+![ticket-approved-1](https://github.com/user-attachments/assets/890c25d0-c23d-45a0-ae96-1df022fa3521)
+![ticket-approved-2](https://github.com/user-attachments/assets/69220d5d-1bf5-4894-8e58-1ebda8fade51)
+![ticket-approved-3](https://github.com/user-attachments/assets/57ce6d30-2cb1-4d92-a228-d280ebd3099b)
+
 
 4. Verify deployment:
 ```bash
 # Check version endpoint
 curl http://server:8080/version
-{"version":"1.0.6"}
+{"version":"1.0.5"}
 
 # Check main endpoint
 curl http://server:8080/
