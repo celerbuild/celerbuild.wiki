@@ -541,6 +541,8 @@ Navigate to `Operations/Applications`
 curl http://server:8080/version
 {"version":"1.0.6"}
 ```
+![deployment-release](https://github.com/user-attachments/assets/0c426ec0-cc45-467f-912a-912a80eda00e)
+
 
 #### 3. Rollback to v1.0.5
 1. Developer B (Bob) initiates rollback:
@@ -559,8 +561,10 @@ Navigate to `Operations/Applications`
 - Select rollback version v1.0.5
 - Submit for review
 ```
-![image](https://github.com/user-attachments/assets/44eaa869-6c85-4df9-b96c-d3997cc99277)
-![image](https://github.com/user-attachments/assets/b24bd43a-472d-47d7-975d-c31521dbb899)
+
+![pro-apply-rollback-1](https://github.com/user-attachments/assets/dd8dc54d-05b7-4a1c-9243-4120b4560637)
+
+![pro-apply-rollback-2](https://github.com/user-attachments/assets/3f8d9b72-871b-42a8-9c0a-8000263f93a3)
 
 
 
@@ -574,9 +578,10 @@ Navigate to `Operations/Applications`
    Rollback to v1.0.5 approved."
 - Click "Approve"
 ```
+![pro-review-rollback-ticket-1](https://github.com/user-attachments/assets/bcef3649-4ec6-4fbb-b8fc-62f8019a547f)
 
-![image](https://github.com/user-attachments/assets/1d570ae7-29d1-41d6-85b6-affe1bd98ccb)
-![image](https://github.com/user-attachments/assets/3da4b6fb-b0bc-4d80-b132-f6366864fe2c)
+![pro-review-rollback-ticket-2](https://github.com/user-attachments/assets/029c3daa-98a3-4a8f-803a-a398b4a93822)
+
 
 > **Note**:
 > - Both Project Owner (Tom) and Project Master (Jerry) have permission to review rollback requests
@@ -592,9 +597,12 @@ Navigate to `Operations/Tasks`
 - Monitor rollback progress
 ```
 
-![image](https://github.com/user-attachments/assets/1d8323b2-7afe-472f-be7b-6217346296c4)
-![image](https://github.com/user-attachments/assets/a4fc808e-f6d7-4f32-be8a-6a1dbd8fea10)
-![image](https://github.com/user-attachments/assets/32ccc436-06f8-45db-aed9-ed4900c330fa)
+![pro-review-rollback-ticket-3](https://github.com/user-attachments/assets/ca5c0085-42fb-435e-b910-0ca441d8e8e1)
+
+![pro-review-rollback-ticket-4](https://github.com/user-attachments/assets/ce6447bd-88b9-4f60-9edd-287213595b00)
+
+![pro-review-rollback-ticket-5](https://github.com/user-attachments/assets/d83470ce-cc3b-42dc-b204-052c36e3fd41)
+
 
 4. Verify rollback:
 ```bash
