@@ -11,7 +11,7 @@ CelerBuild supports two types of deployments based on your project configuration
 - Click the sync icon next to "Branch" to update the available branch list
 - Suitable for development and testing environments
 
-![image](https://github.com/user-attachments/assets/49f5620c-fcc6-4a4b-ae19-d18a1c53958d)
+![apply-for-deployment](https://github.com/user-attachments/assets/b905c227-7e65-4b31-9b06-de421be5bea3)
 
 ### Tag Deployment
 - Deploy from a specific tag
@@ -19,7 +19,8 @@ CelerBuild supports two types of deployments based on your project configuration
 - Recommended for production environments
 - Tags represent stable versions of your code
 
-![image](https://github.com/user-attachments/assets/ba42ff40-9bab-4dd5-843f-37cdf3e88e6f)
+![apply-for-deployment-tag](https://github.com/user-attachments/assets/4ef25369-f5b6-494f-b8e7-ec73c0de53fd)
+
 
 ## Creating a Deployment Request
 
@@ -50,8 +51,9 @@ CelerBuild supports two types of deployments based on your project configuration
 
 > **Note**: In the Standard version, deployments are automatically approved without manual review. The Pro version requires selecting a reviewer for additional deployment control and safety.
 
-![image](https://github.com/user-attachments/assets/e682079f-4ef5-4cf3-a11a-9c8d77931c5d)
-![image](https://github.com/user-attachments/assets/20a92b4e-06c7-4ebc-b4dc-0c579fedac34)
+![image](https://github.com/user-attachments/assets/8ede609f-4be7-4d43-8e6f-0af6a89ba0e9)
+![image](https://github.com/user-attachments/assets/9f56a1dc-b297-4593-be5f-dec0e61f477b)
+
 
 ## Managing Branch and Tag Limits
 
@@ -64,8 +66,8 @@ To adjust these settings:
 2. Find the section for branch/tag limits
 3. Set your preferred limits
 
-![image](https://github.com/user-attachments/assets/b1b1d44b-3169-4643-b308-132f83cecc59)
-
+![add-project-branch-limit](https://github.com/user-attachments/assets/18bdaf2d-b500-4d32-8bf5-0f0660aa31e2)
+![add-project-tag-limit](https://github.com/user-attachments/assets/ef083b5b-582c-4e2d-9a15-bececd0af0b8)
 
 
 ## Viewing and Managing Deployment Tickets
@@ -75,7 +77,8 @@ After submitting a deployment request, you can track its progress in the Tickets
 - **Standard Version**: Deployment requests are automatically approved without review.
 - **Pro Version**: You can enable a review process for deployments.
 
-![Deployment Tickets](https://github.com/user-attachments/assets/d42d84aa-b90f-4df4-bfb0-32c2c9499247)
+![tickets-overview](https://github.com/user-attachments/assets/2f6ded96-0706-420c-bab1-8906c5b5a9ba)
+
 
 ## Best Practices
 
