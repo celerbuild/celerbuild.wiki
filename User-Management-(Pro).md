@@ -8,6 +8,7 @@ This guide explains how to manage users in CelerBuild. Only administrators have 
 ## User List
 
 The user list displays all users in the system with the following information:
+- User ID
 - Username
 - Email
 - User Type (Admin/User)
@@ -16,7 +17,7 @@ The user list displays all users in the system with the following information:
 
 Users can be searched by username or email using the search bar.
 
-![image](https://github.com/user-attachments/assets/09ec0a8e-499f-49c4-9195-06a82fa34749)
+![global-user-overview](https://github.com/user-attachments/assets/47e99259-5f55-47d0-88a0-358d0d21f860)
 
 
 ## Creating Users
@@ -30,7 +31,7 @@ To create a new user:
 - Password
 3. Click "Create" to add the user
 
-![image](https://github.com/user-attachments/assets/0f6989bd-b92e-4770-bde9-946b065a3a88)
+![create-user](https://github.com/user-attachments/assets/bf258641-9ab6-4031-8168-15dc46f4ba60)
 
 > ***Note***:
 > New users are created with regular user permissions by default and "Active" status.
@@ -40,17 +41,18 @@ To create a new user:
 
 ### Promoting to Admin
 To grant admin privileges:
-1. Click the "..." (more actions) button next to the user
+1. Click the "..." (more actions) button
 2. Select "Set as Admin"
 
-![image](https://github.com/user-attachments/assets/1afb39b3-ed10-48b4-b961-bc1fd2701ba0)
+![set-as-admin](https://github.com/user-attachments/assets/7ae6db47-603f-45b9-afbb-c6a107fdc312)
+
 
 ### Removing Admin Rights
 To remove admin privileges:
-1. Click the "..." button next to the admin user
+1. Click the "..." button
 2. Select "Remove Admin"
 
-![image](https://github.com/user-attachments/assets/99745575-5236-4e35-bfe8-637e5f0b6d19)
+![remove-admin](https://github.com/user-attachments/assets/1297798c-0174-4e00-8e24-e6b77bee3d33)
 
 > ***Warning***:
 >     Be careful when managing admin rights. There should always be at least one admin user in the system.
@@ -63,14 +65,14 @@ To temporarily prevent a user from accessing the system:
 1. Click the "..." button
 2. Select "Disable User"
 
-![image](https://github.com/user-attachments/assets/1edfce80-debd-4b11-a642-3c869d436919)
+![disable-user](https://github.com/user-attachments/assets/db074075-4d57-4feb-9455-f4d6cf0b2d9e)
 
 ### Enabling Users
 To re-enable a disabled user:
 1. Click the "..." button
 2. Select "Enable User"
 
-![image](https://github.com/user-attachments/assets/ab781f77-d206-41a0-a221-b8a1c1364c72)
+![enabled-user](https://github.com/user-attachments/assets/c608aed5-2568-4abe-9620-d928e2dde322)
 
 
 ## User Account Management
@@ -82,7 +84,7 @@ To reset a user's password:
 3. Enter and confirm the new password
 4. Click "Save" to apply the changes
 
-![image](https://github.com/user-attachments/assets/5df845ad-1f17-43ec-9459-77d71095a265)
+![reset-password](https://github.com/user-attachments/assets/54e3ec9e-f303-42cb-ac99-fc4125512e0c)
 
 
 ### Delete User
@@ -91,7 +93,7 @@ To permanently remove a user:
 2. Select "Delete"
 3. Confirm the deletion
 
-![image](https://github.com/user-attachments/assets/44a6ac08-f6d3-4abc-85c8-341a905e304d)
+![delete-user](https://github.com/user-attachments/assets/dce0ee86-03f0-49d9-bf74-24e975795b73)
 
 <Callout type="warning">
     User deletion is permanent and cannot be undone. Make sure to backup any important user data before deletion.
