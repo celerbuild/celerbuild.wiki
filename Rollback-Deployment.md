@@ -34,8 +34,9 @@ Common scenarios for rollback:
 
 > **Note**: In the Standard version, rollbacks are automatically approved without manual review. The Pro version requires selecting a reviewer for additional rollback control and safety.
 
-![image](https://github.com/user-attachments/assets/3ca12895-02e2-4526-a409-ffc9f3168e52)
-![image](https://github.com/user-attachments/assets/efa18ab9-f19e-4679-bef6-536cdeddd9b3)
+![apply-rollback-1](https://github.com/user-attachments/assets/03db2797-0ca0-44bd-83c2-a6c46ac96865)
+![apply-rollback-2](https://github.com/user-attachments/assets/7bd77717-b175-44c6-bd91-3edbe3f4beb3)
+
 
 
 ## After Submitting Rollback Request
@@ -51,8 +52,6 @@ Common scenarios for rollback:
 - Only after reviewer approval can you find and execute the task in `Operations/Tasks`
 - Once approved, follow the same execution process as Standard Version
 - Task execution steps are identical to regular deployments
-
-![image](https://github.com/user-attachments/assets/93f88cdc-b865-4b7c-82db-c1bfde72a6da)
 
 > **Note**:
 > The main difference between Standard and Pro versions is the review requirement. Standard Version allows immediate execution, while Pro Version may require reviewer approval before execution.
