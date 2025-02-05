@@ -15,9 +15,13 @@
 CelerBuild project configuration consists of four main sections: Project Information, Repository Settings, Deployment Configuration, and Deployment Commands. This guide will help you understand and set up each section effectively.
 
 ## Configuration Overview
+![configuration-project-overview-1](https://github.com/user-attachments/assets/60ef80e7-038b-4d95-9148-8d1572c94159)
+![configuration-project-overview-2](https://github.com/user-attachments/assets/3e88b7cf-c622-4ddb-a831-66c54e48d39f)
 
-![Project Configuration-part1](https://github.com/user-attachments/assets/faf81b3d-c102-4be3-b13e-32295f1dcf1a)
-![Project Configuration-part2](https://github.com/user-attachments/assets/3221f86b-f494-4063-94cc-8a5d791e7d82)
+### Space Selection
+- **Standard Version**: Use the 'default' space.
+- **Pro Version**: Create and manage multiple spaces.
+- Organize projects by team or department.
 
 ## 1. Project Information
 
@@ -30,11 +34,6 @@ Basic information about your project:
 2. **Environment**
     - Select deployment environment (dev, staging, production)
     - Helps organize and manage different deployment stages
-
-3. **Space Selection**
-    - Standard version: Use 'default' space
-    - Pro version: Create and manage multiple spaces
-    - Organize projects by team or department
 
 ## 2. Repository Settings
 
@@ -67,6 +66,7 @@ Set up your deployment environment:
 
 4. **Server Cluster**
     - Choose deployment server cluster
+    - Server clusters must be imported into the current space resources to be selectable
     - Manage multiple servers as a single unit
 
 5. **Deployment User**
