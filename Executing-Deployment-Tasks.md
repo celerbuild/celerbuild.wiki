@@ -25,15 +25,16 @@ In the deployment interface:
 
 * Review the deployment details
 
-![image](https://github.com/user-attachments/assets/3a9702ad-f65c-49be-ae33-9170301a9236)
+![task-view-ticket](https://github.com/user-attachments/assets/541583cb-8cb9-47a7-a87f-972a45f47566)
+
 
 * Click the "Deploy" button to open the deployment modal
 
-![image](https://github.com/user-attachments/assets/403154d9-8551-42ca-aca9-586cdcb5d716)
+![task-deploy](https://github.com/user-attachments/assets/bfa50434-cbfd-4d01-8af7-0aa310f190e7)
+
 
 * Click the "Start" button to begin the deployment process
-
-![image](https://github.com/user-attachments/assets/a870ce5b-0a75-40e9-b060-821772dab6fa)
+![task-deploy-start-deploy](https://github.com/user-attachments/assets/9b137ca2-b985-44cd-9d94-0d5917429ce6)
 
 ### 3. Monitor the Deployment Progress
 
@@ -41,8 +42,7 @@ Once the deployment starts:
 
 * Observe the progress bar for overall status and view the real-time logs in the console output
 
-![image](https://github.com/user-attachments/assets/c01e0588-6454-4ea8-9ff4-4ebfa54dcf7c)
-
+![task-in-process](https://github.com/user-attachments/assets/3310df3b-62fa-4b85-81da-fdca5bd7edee)
 
 * Pay attention to any warnings or errors that may appear
 
