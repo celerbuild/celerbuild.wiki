@@ -66,9 +66,8 @@ To adjust these settings:
 2. Find the section for branch/tag limits
 3. Set your preferred limits
 
-![add-project-branch-limit](https://github.com/user-attachments/assets/18bdaf2d-b500-4d32-8bf5-0f0660aa31e2)
-![add-project-tag-limit](https://github.com/user-attachments/assets/ef083b5b-582c-4e2d-9a15-bececd0af0b8)
-
+![add-project-brancg-limit](https://github.com/user-attachments/assets/05ebee92-34e4-4629-8077-b4c37bc75d30)
+![add-project-tag-limit](https://github.com/user-attachments/assets/20ba9168-4a7d-46f1-af2d-92999d47d3a3)
 
 ## Viewing and Managing Deployment Tickets
 
