@@ -19,7 +19,7 @@ To create a new server cluster:
 - Cluster Name
 4. Click "Create" to add the server cluster
 
-![image](https://github.com/user-attachments/assets/cb7898f4-e065-45e6-a02b-7feb2944d8dd)
+![admin-add-server-cluster](https://github.com/user-attachments/assets/95a9f534-1e06-4380-9d70-b06de816d7ef)
 
 > ***Note***:
 > Use descriptive names for clusters to easily identify their purpose and environment.
@@ -33,7 +33,8 @@ To edit an existing server cluster:
 3. Modify the cluster details as needed
 4. Click "Save" to apply changes
 
-![image](https://github.com/user-attachments/assets/fa2f4ccd-6f94-4e8d-ad5f-35be48086703)
+![admin-edit-server-cluster](https://github.com/user-attachments/assets/19356477-72bd-4a4a-bfe7-36ae94bd90c4)
+
 
 ## Deleting a Server Cluster
 
@@ -43,7 +44,8 @@ To delete a server cluster:
 2. Click "Delete" next to the cluster name
 3. Confirm the deletion
 
-![image](https://github.com/user-attachments/assets/3fec1ccd-dc25-4fbc-ac99-e7f667885277)
+![admin-delete-server-cluster](https://github.com/user-attachments/assets/4e51f945-8c64-4c68-a5af-bccf438eacdf)
+
 
 > ***Warning***:
 >   - Server clusters that are currently used by projects cannot be deleted. Ensure all dependencies are removed before attempting deletion.
