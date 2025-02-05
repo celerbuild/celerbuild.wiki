@@ -22,13 +22,9 @@ To create a new space:
 3. Fill in the required information:
 - Space Name
 - Description
-4. Assign a space owner (optional)
-5. Click "Create" to add the space
+4. Click "Create" to add the space
 
-![image](https://github.com/user-attachments/assets/13d4bd59-5276-4a3b-8bad-c597c3f7e0d5)
-
-> ***Note***:
->    Space owners have full control over their spaces, including project management and user access.
+![admin-create-space](https://github.com/user-attachments/assets/a5bf5a1b-f002-4ca1-bc33-a45013eb2412)
 
 ## Editing a Space
 
@@ -39,7 +35,7 @@ To edit an existing space:
 3. Modify the space details as needed
 4. Click "Save" to apply changes
 
-![image](https://github.com/user-attachments/assets/9fd3df94-079d-4c9b-94c7-792a40f1b0fc)
+![admin-edit-space](https://github.com/user-attachments/assets/651e77ba-b865-418d-933f-3001a8eb949c)
 
 ## Deleting a Space
 
@@ -49,7 +45,7 @@ To delete a space:
 2. Click "Delete" next to the space name
 3. Confirm the deletion
 
-![image](https://github.com/user-attachments/assets/08d86916-10d6-4398-be12-849961a7ff49)
+![admin-delete-space](https://github.com/user-attachments/assets/fc79f369-f713-4e6e-bb9b-7842f2e75f91)
 
 > ***Warning***:
 >   - Spaces that contain projects cannot be deleted. You must first delete or move all projects from the space.
@@ -58,14 +54,25 @@ To delete a space:
 
 ## Managing Space Owners
 
-To assign or change a space owner:
+### Adding a Space Owner
 
-1. Select the space
-2. Click "Edit"
-3. Choose a new owner from the user list
-4. Click "Save" to update the owner
+1. Click on `Spaces` and select `Members`.
+2. Import users and assign the role as `Owner`.
+3. Click the `Import` button to add the user as an owner.
 
-![image](https://github.com/user-attachments/assets/9adb7da9-3c46-44ab-9600-74cefd9c766a)
+![admin-members](https://github.com/user-attachments/assets/f5370258-c21e-45dc-b336-7a53dea8c310)
+
+![admin-import-owner](https://github.com/user-attachments/assets/1ec8a203-9919-4d7a-bcfc-b005236db1f2)
+
+### Managing Space Members
+
+- For members already in the space, you can edit their roles or remove them as needed.
+
+![admin-space-actions](https://github.com/user-attachments/assets/e1a2d00f-7e9b-4e56-bae0-b403400979c1)
+
+### Additional Notes
+
+- It is recommended that space member management be handled by the space owner. The admin's responsibility is primarily to import and assign the space owner.
 
 
 ## Best Practices
