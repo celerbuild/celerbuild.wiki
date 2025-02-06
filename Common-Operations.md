@@ -9,7 +9,7 @@
 3. Click "Login" to access your account
 
 > **Note**: 
-> If you forgot your password or need to reset it, please contact your system administrator. Only administrators have the permission to reset user passwords.
+>  If you forgot your password, it can only be reset by your system administrator. Once reset, you can log in and change your password by navigating to `Settings` under `Profile` and selecting `Change Password`.
 
 ## User Logout
 
