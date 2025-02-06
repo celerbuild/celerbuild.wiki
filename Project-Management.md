@@ -9,7 +9,7 @@
 
 You can create projects in three ways:
 
-![image](https://github.com/user-attachments/assets/cb9bdbc6-f36c-48b1-8a60-fbe416f4412d)
+![admin-project-create](https://github.com/user-attachments/assets/e20fb752-ba15-4f9a-8931-ea3fb2cafb93)
 
 ### Method 1: Manual Creation
 
@@ -57,7 +57,8 @@ You can create projects in three ways:
 2. Use the search bar to find specific projects
 3. Click "View" to see project details
 
-![image](https://github.com/user-attachments/assets/a5b8bf6a-d08a-4198-a857-6289d8f2c3f0)
+![admin-project-view](https://github.com/user-attachments/assets/7d5f92d6-f90c-4c65-8be9-f21f2a309e5f)
+
 
 ### Editing Projects
 
@@ -69,7 +70,7 @@ You can create projects in three ways:
 - Build commands
 4. Save your changes
 
-![image](https://github.com/user-attachments/assets/264fc76c-e815-45de-9296-603b5c92b257)
+![admin-project-edit](https://github.com/user-attachments/assets/a70bb2ac-3e07-4841-a6d8-4a1fbbbc0c57)
 
 ### Exporting Project Configuration
 
@@ -79,7 +80,7 @@ You can create projects in three ways:
 4. Select "Export YAML"
 5. The YAML file will be automatically downloaded
 
-![image](https://github.com/user-attachments/assets/c963263b-57b8-45af-835f-e237301635f5)
+![admin-project-export-yaml](https://github.com/user-attachments/assets/92215ada-0761-4e23-aa63-f005e24881ac)
 
 ### Deleting Projects
 
@@ -88,7 +89,7 @@ You can create projects in three ways:
 3. Select "Delete"
 4. Confirm the deletion
 
-![image](https://github.com/user-attachments/assets/b66fff48-34e4-4b02-85bd-757cb358b572)
+![admin-project-delete](https://github.com/user-attachments/assets/29a3526f-b8ac-4df0-96d7-11954752883b)
 
 > ***Warning***:
 > Projects that are referenced by tickets cannot be deleted. You must first remove all ticket dependencies before deletion.
