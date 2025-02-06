@@ -4,32 +4,45 @@ As a Space Owner in CelerBuild, you have overall responsibility for managing you
 
 ## Key Responsibilities
 
-1. Managing your space
-    - Edit space name
-    - Delete space when needed
-    - Transfer space ownership
-
-2. Managing projects within your space
+1. Managing Space Resources
+     - Space Member Management
+     - Space Server Cluster Management
+2. Managing your space
+    - Edit space name and description
+3. Managing projects within your space
     - Creating projects
     - Overseeing all projects in the space
     - Having access to all project configurations
 
-> ***Note***:
->    When you create a new project, you automatically become the Project Owner. You can also assign other users as Project Owners through project settings.
+## Managing Space Resources
 
-> ***Warning***:
->  Deleting a space will remove all projects within it. Please ensure you have backed up any necessary data before proceeding with space deletion.
+- **Space Member Management**:
+  - Import members from the Global user pool.
+  - Set roles (Owner, Member; multiple Owners allowed).
+  - Remove members. (Project members are imported from the current space's members.)
 
-## Space Management
+![space-resources-members](https://github.com/user-attachments/assets/621fb5fe-493e-4758-a359-e40843a8a235)
 
-For detailed instructions on managing your space:
-- Edit space: Click the "Edit" button next to your space to modify its name
-- Delete space:
- 1. First remove all projects in the space
- 2. Use the "Delete" button to remove the empty space
-- Transfer ownership: Assign a new owner through the edit interface
+- **Space Server Cluster Management**:
+  - Import server clusters from the Global server cluster pool.
+  - Remove server clusters. (The project's server cluster selection list is based on the current space's server cluster pool.)
 
-![image](https://github.com/user-attachments/assets/f677a607-20a1-49e0-a936-7e04cb8b829d)
+![space-resources-server-clusters](https://github.com/user-attachments/assets/5e29db2e-4799-4f66-b23c-6179a6ae87a2)
+
+## Managing your space
+
+1. View the list of spaces you own:
+    - Click the space switch dropdown at the top.
+    - Click the "My Space" button to see the list of spaces where you are the owner.
+
+![space-manage](https://github.com/user-attachments/assets/552dfcf0-d9ee-44a1-911f-7884d1d22ca8)
+
+2. Edit a space:
+    - Click the space switch dropdown at the top.
+    - Click "My Space" to access the space list.
+    - Edit the name and description of your spaces.
+
+![my-space-edit](https://github.com/user-attachments/assets/4d5e818f-b43c-4fd5-82eb-c94740522582)
 
 ## Creating and Managing Projects
 
@@ -38,11 +51,12 @@ For detailed instructions on creating and managing projects, please refer to [Pr
 - YAML configuration import
 - Project copying
 
-> ***Warning***:
->    While Space Owners have full access to all projects in their space, it's recommended to:
->    - Let Project Owners handle their project member management
->    - Focus on space-level oversight
->    - Maintain overall space organization
+
+    While Space Owners have full access to all projects in their space, it's recommended to:
+    - Let Project Owners handle their project member management
+    - Focus on space-level oversight
+    - Maintain overall space organization
+
 
 ## Best Practices
 
