@@ -65,3 +65,4 @@ For detailed instructions on creating and managing projects, please refer to [Pr
 - Ensure proper initial setup of new projects
 - Maintain overview of projects within your space
 - Delegate project-level management to Project Owners
+- Efficiently manage space resources, including members and server clusters
