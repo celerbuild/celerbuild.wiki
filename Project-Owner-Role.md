@@ -18,10 +18,9 @@ As a Project Owner, you can:
 3. Modify build and deployment commands
 4. Configure branch/tag settings
 
+![project-owner-edit-1](https://github.com/user-attachments/assets/418f3189-6add-4efe-a5d5-6210b950f213)
 
-![image](https://github.com/user-attachments/assets/895c7d0b-3742-4075-ab34-59902b0d644d)
-![image](https://github.com/user-attachments/assets/8a3b2f66-f93d-4443-a9c8-4ed17ce01731)
-
+![project-owner-edit-2](https://github.com/user-attachments/assets/fad87ed3-1999-4612-b8f4-200f3392a09a)
 
 ## Reviewing Deployments
 
@@ -32,9 +31,9 @@ One of your key responsibilities is managing the deployment process:
 3. Monitor deployment status
 4. Ensure deployment security and stability
 
-![image](https://github.com/user-attachments/assets/b2550606-629f-484c-8d7b-f5abd0213d84)
-![image](https://github.com/user-attachments/assets/f0a9b730-0166-4cd3-8d6f-a8e6e5f8950b)
-![image](https://github.com/user-attachments/assets/451c34ad-1af6-45fa-b65e-0a2b3306a28d)
+![project-owner-reviewing-1](https://github.com/user-attachments/assets/6eb5801f-51b4-4b8b-9b5d-0924c819d6f3)
+
+![project-owner-reviewing-2](https://github.com/user-attachments/assets/79b902ee-d1b4-4ff5-9705-9e3411d8937e)
 
 ## Managing Project Members
 
@@ -47,7 +46,7 @@ You have full control over project member management:
 
 ### How to Manage Members:
 
-![image](https://github.com/user-attachments/assets/2e445499-89aa-4f27-8e82-3ba6aa38cbe0)
+![project-owner-members-1](https://github.com/user-attachments/assets/28029df5-8c16-4abb-b190-7810e9d9846c)
 
 1. Navigate to the Members section
 2. Click on "Members"
@@ -57,7 +56,7 @@ You have full control over project member management:
 - Select their role (Developer, Reporter, etc.)
 - Click "Create" to confirm
 
-![image](https://github.com/user-attachments/assets/3a0543cb-ff6f-44fa-87e5-587e5309d6ed)
+![project-owner-members-2](https://github.com/user-attachments/assets/ce8e3086-ef93-45e5-bbbb-a32bd2e45da1)
 
 > **Note**: For project operations like deletion, copying, or YAML export, please contact your Space Owner as these actions require space-level permissions.
 
