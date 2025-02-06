@@ -42,7 +42,8 @@ As a Space Owner in CelerBuild, you have overall responsibility for managing you
     - Click "My Space" to access the space list.
     - Edit the name and description of your spaces.
 
-![my-space-edit](https://github.com/user-attachments/assets/4d5e818f-b43c-4fd5-82eb-c94740522582)
+![my-space-edit](https://github.com/user-attachments/assets/4385735b-9277-4e35-92d9-b2e74d81f06c)
+
 
 ## Creating and Managing Projects
 
