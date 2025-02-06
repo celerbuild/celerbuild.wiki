@@ -21,15 +21,15 @@ To logout from CelerBuild:
 
 ### Update Avatar
 1. Click your profile icon
-2. Select "Settings"
+2. Select "Profile" under Settings
 3. Click "Change Avatar"
 4. Choose an image file (supported formats: JPG, PNG)
 5. Click "Save Change" to update your avatar
 
 ### Change Password
 1. Click your profile icon
-2. Select "Settings"
-3. Click "Change Password"
+2. Select "Profile" under Settings
+3. Locate the "Change Password"
 4. Enter your current password
 5. Enter your new password
 6. Confirm your new password
