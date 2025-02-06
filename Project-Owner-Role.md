@@ -51,10 +51,10 @@ You have full control over project member management:
 1. Navigate to the Members section
 2. Click on "Members"
 3. To add a new member:
-- Click "New"
+- Click "Import Members"
 - Search for the user by name or email
 - Select their role (Developer, Reporter, etc.)
-- Click "Create" to confirm
+- Click "Import" to confirm
 
 ![project-owner-members-2](https://github.com/user-attachments/assets/ce8e3086-ef93-45e5-bbbb-a32bd2e45da1)
 
