@@ -98,4 +98,3 @@ This document outlines the different roles and their permissions in CelerBuild.
 >    - Monitor deployment progress
 >    - Access deployment history
 > 
->   Reporter can view all Tickets and Tasks, and access project information for any projects that appear in the Tasks list.
