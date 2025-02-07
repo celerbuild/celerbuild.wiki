@@ -76,7 +76,7 @@ After submitting a deployment request, you can track its progress in the Tickets
 - **Standard Version**: Deployment requests are automatically approved without review.
 - **Pro Version**: You can enable a review process for deployments.
 
-![tickets-overview](https://github.com/user-attachments/assets/2f6ded96-0706-420c-bab1-8906c5b5a9ba)
+![view-tickets](https://github.com/user-attachments/assets/42c08a08-1671-47e0-8299-f3b023a2c3c3)
 
 
 ## Best Practices
