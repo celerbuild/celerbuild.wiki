@@ -157,6 +157,11 @@ Import members from the global user pool to ensure team members have access and 
 Designate a member as the space owner, responsible for managing resources and permissions within the space.
 In this example, set Tom as the Space Owner.
 
+
+1. Locate the user named Tom.
+2. In the corresponding Actions menu, click **Edit**.
+3. Change his permissions to **Owner**.
+
 ![set-space-owner](https://github.com/user-attachments/assets/bd9ce6dc-6672-42a0-b390-796423e8c0ab)
 
 
