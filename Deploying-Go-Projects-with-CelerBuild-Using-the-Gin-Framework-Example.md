@@ -1,4 +1,4 @@
-# Deploying Go Projects with Gin Framework
+# Deploying Go Projects with CelerBuild Using the Gin Framework Example
 
 This guide demonstrates how to deploy a Go project using CelerBuild Standard Version, including:
 - Branch deployment for development environment
