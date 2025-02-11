@@ -574,3 +574,126 @@ curl http://server:8081/
 {"message":"Hello World from CelerBuild!"}
 
 ```
+
+
+## Rollback Operations
+
+> **Note**:
+> - Branch deployment rollback is not demonstrated here because the system only maintains the latest committed version
+> - We'll demonstrate rollback using tag deployments instead
+> - Rollback can only be performed to previously deployed tags in the system
+
+### Tag Deployment Rollback Example
+
+#### 1. Initial Deployment (v1.0.3)
+
+> For detailed deployment steps, refer to the [Production Tag Deployment](/deployment-examples/php-projects/symfony-framework-pro#scenario-2-production-tag-deployment) section above.
+
+1. Developer B (Bob) creates deployment:
+
+Navigate to `Operations/Applications`
+- Select project "pro-celerbuild-example-php-prod"
+- Fill in:
+    - Title: "Initial Deploy v1.0.3"
+    - Description: "Initial production deployment: Version: v1.0.3"
+- Select tag "v1.0.3"
+- Submit for review
+
+2. Developer A (Jerry) reviews and approves
+
+3. Developer B (Bob) executes deployment
+
+4. Verify deployment:
+```bash
+curl http://server:8081/version
+{"version":"1.0.3"}
+```
+
+#### 2. Upgrade to v1.0.4
+> For detailed deployment steps, refer to the [Production Tag Deployment](/deployment-examples/php-projects/symfony-framework-pro#scenario-2-production-tag-deployment) section above.
+
+
+1. Developer B (Bob) creates deployment:
+
+Navigate to `Operations/Applications`
+- Select project "pro-celerbuild-example-php-prod"
+- Fill in:
+      - Title: "Upgrade to v1.0.4"
+      - Description: "Production version upgrade: From v1.0.3 To v1.0.4"
+- Select tag "v1.0.4"
+- Submit for review
+
+
+2. Developer A (Jerry) reviews and approves
+
+3. Developer B (Bob) executes deployment
+
+
+4. Verify upgrade:
+```bash
+curl http://server:8081/version
+{"version":"1.0.4"}
+```
+
+
+#### 3. Rollback to v1.0.3
+1. Developer B (Bob) initiates rollback:
+
+Navigate to `Operations/Applications`
+- Find project
+- Click Actions → "Apply Rollback"
+- Fill in:
+  - Title: "Rollback from v1.0.4 to v1.0.3"
+  - Description: "Rolling back production version"
+- Select rollback version v1.0.3
+- Submit for review
+
+![pro-php-example-apply-rollback-1](https://github.com/user-attachments/assets/2d23434f-61b9-45ec-9ece-b2db0ce480c3)
+
+![pro-php-example-apply-rollback-2](https://github.com/user-attachments/assets/b1ee63ba-782d-4c2b-b11d-eed00679013e)
+
+
+2. Leader (Tom) reviews and approves:
+
+Navigate to `Operations/Applications`
+- Review rollback request
+- Select Review Status "Approved"
+- Add approval comments: "Rollback to v1.0.3 approved."
+- Click "Submit Review"
+
+![pro-php-example-apply-rollback-3](https://github.com/user-attachments/assets/a387d760-7b67-4d6e-8950-a4ae5809e84f)
+
+![pro-php-example-apply-rollback-4](https://github.com/user-attachments/assets/dc4498cf-e0a4-47cc-bd8a-2e7c31a496cb)
+
+> **Note**:
+> - Both Project Owner (Tom) and Project Master (Jerry) have permission to review rollback requests
+> - In this example, we demonstrate Tom reviewing the rollback for clarity of role responsibilities
+> - In practice, Jerry could also review and approve this rollback request
+
+3. Developer B (Bob) executes rollback:
+
+- Check the notifications for new messages. You'll see your ticket has been reviewed and approved; click "View Details".
+- Click "Rollback"
+- Click "Start Rollback"
+- Monitor rollback progress
+
+![pro-php-example-apply-rollback-5](https://github.com/user-attachments/assets/5bcfac62-599e-41a5-88df-d40485368171)
+
+![pro-php-example-apply-rollback-6](https://github.com/user-attachments/assets/4875c268-810a-45da-922b-1daa032bb1e5)
+
+![pro-php-example-apply-rollback-7](https://github.com/user-attachments/assets/c5300483-0dcf-4c0b-9ab9-9a91bcb27a87)
+
+![pro-php-example-apply-rollback-8](https://github.com/user-attachments/assets/141dcd77-c2b4-4e57-affb-1630f615c5ef)
+
+
+4. Verify rollback:
+```bash
+curl http://server:8081/version
+{"version":"1.0.3"}
+```
+
+For detailed rollback instructions, see:
+- [Rollback Deployment](/user-guide/rollback-deployment#initiating-a-rollback)
+- [Execute Deployment Task](/user-guide/execute-deployment-task)
+
+
