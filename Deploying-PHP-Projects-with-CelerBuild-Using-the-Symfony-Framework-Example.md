@@ -295,3 +295,81 @@ Access `http://server:8081/version` (replace "server" with your server address)
 >   - Server firewall settings
 >   - Port 8080 accessibility
 >   - Application running status
+
+
+## Rollback Operations
+
+> **Note**: Branch deployment rollback is not demonstrated here because the system only maintains the latest committed version. We'll demonstrate rollback using tag deployments instead.
+
+### Tag Deployment Rollback Example
+
+#### 1. Initial Deployment (v1.0.3)
+> For detailed deployment steps, refer to:
+
+
+1. Go to `Operations/Applications`
+2. Select project "celerbuild-example-php-prod"
+3. Fill in deployment information:
+  - Title: "Deploy v1.0.3"
+  - Description: "Initial deployment of v1.0.3"
+4. Click sync icon next to "Tag" and select "v1.0.3"
+5. Click "Submit Application"
+6. Execute deployment and verify:
+```bash
+curl http://server:8081/version
+{"version":"1.0.3"}
+
+```
+
+#### 2. Upgrade to v1.0.4
+
+> For detailed deployment steps, refer to:
+
+1. Go to `Operations/Applications`
+2. Create new deployment
+3. Fill in deployment information:
+     - Title: "Upgrade to v1.0.4"
+     - Description: "Upgrading from v1.0.3 to v1.0.4"
+4. Select tag "v1.0.4"
+5. Submit and execute deployment
+6. Verify upgrade:
+```bash
+curl http://server:8081/version
+{"version":"1.0.4"}
+```
+
+#### 3. Rollback to v1.0.3
+1. In `Operations/Applications`, find your project
+2. Click Actions (three dots) and select "Apply Rollback"
+3. Fill in rollback information:
+  - Title: "Rollback to v1.0.3"
+  - Description: "Rolling back from v1.0.4 to v1.0.3"
+4. Click sync icon next to "Select Rollback Tag"
+5. Select "v1.0.3" from the available tags
+6. Click "Submit Rollback"
+
+![php-apply-rollback](https://github.com/user-attachments/assets/8e2e0d46-ac33-4df4-83fb-f66b5b6bc579)
+
+![php-rollback-apply-2](https://github.com/user-attachments/assets/ff8785cb-5fd3-4aa7-81ec-83c0feb3c8f1)
+
+#### 4. Execute Rollback
+1. Go to `Operations/Tasks`
+2. Find your rollback task
+3. Click "Rollback" in Actions
+4. Click "Start Rollback" on the task page
+5. Monitor Server Status and Operation Logs
+6. Verify rollback success:
+```bash
+curl http://server:8081/version
+{"version":"1.0.3"}
+```
+![php-rollback-task-1](https://github.com/user-attachments/assets/cd6dc4da-b788-42b1-afd3-ba324cb68adc)
+
+![php-rollback-task-2](https://github.com/user-attachments/assets/700f7e78-941d-4aca-876e-8306afd3c5d8)
+
+![php-rollback-task-3](https://github.com/user-attachments/assets/27b76505-33c9-42fc-8927-7de5d495fbfd)
+
+
+For detailed rollback instructions, see:
+- [Rollback Deployment](/user-guide/rollback-deployment#initiating-a-rollback)
+- [Execute Deployment Task](/user-guide/execute-deployment-task)
