@@ -1,4 +1,4 @@
-# Deploying PHP Projects with Symfony Framework
+# Deploying PHP Projects with CelerBuild Using the Symfony Framework Example
 
 This guide demonstrates how to deploy a PHP project using CelerBuild Standard Version, including:
 - Branch deployment for development environment
@@ -115,9 +115,72 @@ sudo systemctl enable nginx
 nginx -v
 ```
 
+#### Nginx Configuration
+1. Create Site Configuration File:
+
+Create a new configuration file named `my_php_project` in `/etc/nginx/sites-available/`:
+
+```bash
+   server {
+       listen 8081;
+       server_name your_server_ip_or_domain;
+
+       root /home/ubuntu/celerbuild-example-php/public;
+       index index.php index.html index.htm;
+
+       location / {
+           try_files $uri $uri/ /index.php?$query_string;
+       }
+
+       location ~ \.php$ {
+           include snippets/fastcgi-php.conf;
+           fastcgi_pass unix:/var/run/php/php8.1-fpm.sock;
+           fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+           include fastcgi_params;
+       }
+
+       location ~ /\.ht {
+           deny all;
+       }
+   }
+```
+2. Enable Site Configuration
+
+Create a symbolic link to sites-enabled:
+
+```bash
+sudo ln -s /etc/nginx/sites-available/my_php_project /etc/nginx/sites-enabled/
+```
+
+3. Test and Restart Nginx
+
+Test the configuration for syntax errors and restart Nginx:
+
+```bash
+sudo nginx -t
+sudo systemctl restart nginx
+```
+
+These steps will help you configure Nginx to serve your PHP Symfony application.
+
 > **Note**:
 > - Nginx should be installed on the deployment machine, typically a Linux server, to serve the PHP Symfony application.
 > - Ensure Nginx is configured to work with PHP-FPM for handling PHP requests.
+
+### 5. Additional Permissions
+
+Before setting permissions, ensure that your project is created under the current user. In this example, the project `celerbuild-example-php` is created under the `ubuntu` user. You can adjust this according to your actual setup.
+
+```bash
+# Allow others to access the home directory
+sudo chmod o+x /home/ubuntu
+
+# Allow others to access the project directory
+sudo chmod o+x /home/ubuntu/celerbuild-example-php
+
+# Add www-data to the ubuntu group to allow Nginx access
+sudo usermod -aG ubuntu www-data
+```
 
 ## Branch Deployment
 
@@ -146,6 +209,7 @@ nginx -v
 - Template source: [celerbuild-example-php dev template](https://github.com/celerbuild/celerbuild-example-php/blob/main/project-template/celerbuild-example-php-dev.yaml)
 
 ![celerbuild-php-project-template](https://github.com/user-attachments/assets/28b3f646-5cd5-46c4-b950-e2156fe32a80)
+
 
 #### Import Template
 - Navigate to `Projects/Projects`
@@ -188,7 +252,6 @@ For detailed steps, see [Creating Deployment](/user-guide/creating-deployment)
 
 ![php-example-task-3](https://github.com/user-attachments/assets/3bd1c8f2-34ff-4c9c-a622-3c9dc6dbabc8)
 
-
 ### 5. Verification
 Access `http://server:8081/version` (replace "server" with your server address)
 
@@ -208,7 +271,6 @@ Access `http://server:8081/version` (replace "server" with your server address)
 >   - Port 8081 accessibility
 >   - Application running status
 
-
 ## Tag Deployment
 
 
@@ -219,6 +281,7 @@ Access `http://server:8081/version` (replace "server" with your server address)
 - Create a cluster named "example-php-server-cluster(prod)"
 
 ![php-example-tag-new-server-cluster](https://github.com/user-attachments/assets/6c474b00-3239-4bd3-93e5-f11a80380dde)
+
 
 #### Add Server
 - Navigate to the `Global/Servers` section or go to the `Actions` menu of the newly created `example-php-server-cluster(prod)` and select "Servers"
@@ -231,6 +294,7 @@ Access `http://server:8081/version` (replace "server" with your server address)
 
 ![php-tag-add-server](https://github.com/user-attachments/assets/04947f2a-75b8-4621-ac4a-20d05ee95881)
 
+
 ### 2. Import Project Template
 
 #### Download Template
@@ -238,6 +302,7 @@ Access `http://server:8081/version` (replace "server" with your server address)
 - Template source: [celerbuild-example-php prod template](https://github.com/celerbuild/celerbuild-example-php/blob/main/project-template/celerbuild-example-php-prod.yaml)
 
 ![image](https://github.com/user-attachments/assets/0ac993c9-febf-418a-8e7a-2a32bdcf3cea)
+
 
 #### Import Template
 - Navigate to `Projects/Projects`
@@ -254,7 +319,6 @@ Access `http://server:8081/version` (replace "server" with your server address)
 
 ![php-tag-deploy-import-3](https://github.com/user-attachments/assets/01b877a7-a52b-48a8-a0d3-ba8f8a97ea51)
 
-
 ### 3. Initiating Deployment
 1. Go to `Operations/Applications`
 2. Select project "celerbuild-example-php-prod" and Click "Apply Deploy"
@@ -267,7 +331,6 @@ Access `http://server:8081/version` (replace "server" with your server address)
 ![php-tag-apply-deploy-2](https://github.com/user-attachments/assets/f87a007e-3d10-43de-910a-e350e9b817df)
 
 For detailed steps, see [Creating Deployment](/user-guide/creating-deployment)
-
 
 ### 4. Executing Deployment
 Follow the same steps as branch deployment execution.
@@ -286,16 +349,15 @@ Access `http://server:8081/version` (replace "server" with your server address)
 ➜  ~ curl http://server:8081/version
 
 # Expected response
-{"version":"1.0.3"}
+{"version":"1.0.1"}
 ```
 > **Note**:
 > - Replace "server" with your actual server IP address
-> - A response similar to `{"version":"1.0.3"}` indicates successful deployment
+> - A response similar to `{"version":"1.0.1"}` indicates successful deployment
 > - If you cannot access the endpoint, check:
 >   - Server firewall settings
->   - Port 8080 accessibility
+>   - Port 8081 accessibility
 >   - Application running status
-
 
 ## Rollback Operations
 
@@ -306,6 +368,9 @@ Access `http://server:8081/version` (replace "server" with your server address)
 #### 1. Initial Deployment (v1.0.3)
 > For detailed deployment steps, refer to:
 
+> For detailed deployment steps, refer to:
+> - [Initiating Deployment](/deployment-examples/php-projects/symfony-framework#3-initiating-deployment-1)
+> - [Executing Deployment](/deployment-examples/php-projects/symfony-framework#4-executing-deployment-1)
 
 1. Go to `Operations/Applications`
 2. Select project "celerbuild-example-php-prod"
@@ -325,6 +390,9 @@ curl http://server:8081/version
 
 > For detailed deployment steps, refer to:
 
+> - [Initiating Deployment](/deployment-examples/php-projects/symfony-framework#3-initiating-deployment-1)
+> - [Executing Deployment](/deployment-examples/php-projects/symfony-framework#4-executing-deployment-1)
+
 1. Go to `Operations/Applications`
 2. Create new deployment
 3. Fill in deployment information:
@@ -342,8 +410,8 @@ curl http://server:8081/version
 1. In `Operations/Applications`, find your project
 2. Click Actions (three dots) and select "Apply Rollback"
 3. Fill in rollback information:
-  - Title: "Rollback to v1.0.3"
-  - Description: "Rolling back from v1.0.4 to v1.0.3"
+      - Title: "Rollback to v1.0.3"
+      - Description: "Rolling back from v1.0.4 to v1.0.3"
 4. Click sync icon next to "Select Rollback Tag"
 5. Select "v1.0.3" from the available tags
 6. Click "Submit Rollback"
@@ -363,12 +431,12 @@ curl http://server:8081/version
 curl http://server:8081/version
 {"version":"1.0.3"}
 ```
+
 ![php-rollback-task-1](https://github.com/user-attachments/assets/cd6dc4da-b788-42b1-afd3-ba324cb68adc)
 
 ![php-rollback-task-2](https://github.com/user-attachments/assets/700f7e78-941d-4aca-876e-8306afd3c5d8)
 
 ![php-rollback-task-3](https://github.com/user-attachments/assets/27b76505-33c9-42fc-8927-7de5d495fbfd)
-
 
 For detailed rollback instructions, see:
 - [Rollback Deployment](/user-guide/rollback-deployment#initiating-a-rollback)
