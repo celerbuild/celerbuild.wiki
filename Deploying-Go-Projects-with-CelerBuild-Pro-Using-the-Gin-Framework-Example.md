@@ -1,4 +1,4 @@
-# Deploying Go Projects with Gin Framework (Pro Version)
+# Deploying Go Projects with CelerBuild Pro Using the Gin Framework Example
 
 This guide demonstrates how to deploy a Go project using CelerBuild Pro Version, covering both branch and tag deployments with multiple roles. We'll use the [celerbuild-example-go](https://github.com/celerbuild/celerbuild-example-go) project built with the Gin framework.
 
