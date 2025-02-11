@@ -237,12 +237,61 @@ Access `http://server:8081/version` (replace "server" with your server address)
 - Download project template: celerbuild-example-php-prod.yaml
 - Template source: [celerbuild-example-php prod template](https://github.com/celerbuild/celerbuild-example-php/blob/main/project-template/celerbuild-example-php-prod.yaml)
 
+![image](https://github.com/user-attachments/assets/0ac993c9-febf-418a-8e7a-2a32bdcf3cea)
+
 #### Import Template
 - Navigate to `Projects/Projects`
 - Click "Import YAML"
 - Upload the downloaded template
 
+![php-tag-deploy-import-1](https://github.com/user-attachments/assets/af48d921-d7b9-4567-9c84-ff5a560cb8e1)
 
 #### Create Project
 - Review and confirm project settings
 - Click "Create Project" to finish
+
+![php-tag-deploy-import-2](https://github.com/user-attachments/assets/16a5b769-f07a-4a46-9ec3-d6f1e83c6e35)
+
+![php-tag-deploy-import-3](https://github.com/user-attachments/assets/01b877a7-a52b-48a8-a0d3-ba8f8a97ea51)
+
+
+### 3. Initiating Deployment
+1. Go to `Operations/Applications`
+2. Select project "celerbuild-example-php-prod" and Click "Apply Deploy"
+3. Fill in Title and Description
+4. Click sync icon next to "Tag" and select latest tag
+5. Click "Submit Application"
+
+![php-tag-apply-deploy-1](https://github.com/user-attachments/assets/e7f3e23d-3056-4d9f-8417-903b0af25085)
+
+![php-tag-apply-deploy-2](https://github.com/user-attachments/assets/f87a007e-3d10-43de-910a-e350e9b817df)
+
+For detailed steps, see [Creating Deployment](/user-guide/creating-deployment)
+
+
+### 4. Executing Deployment
+Follow the same steps as branch deployment execution.
+
+![php-tag-apply-deploy-3](https://github.com/user-attachments/assets/8c84980c-4ae7-462f-94f9-35af6b9308ef)
+
+![php-tag-apply-deploy-4](https://github.com/user-attachments/assets/b8f0a54b-e6f2-4eb3-b782-c38552ed6b3e)
+
+![php-tag-apply-deploy-5](https://github.com/user-attachments/assets/a5d429ad-54f7-46c9-8438-f23339ecfecf)
+
+### 5. Verification
+Access `http://server:8081/version` (replace "server" with your server address)
+
+```bash
+# Example command
+➜  ~ curl http://server:8081/version
+
+# Expected response
+{"version":"1.0.3"}
+```
+> **Note**:
+> - Replace "server" with your actual server IP address
+> - A response similar to `{"version":"1.0.3"}` indicates successful deployment
+> - If you cannot access the endpoint, check:
+>   - Server firewall settings
+>   - Port 8080 accessibility
+>   - Application running status
