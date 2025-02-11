@@ -207,3 +207,42 @@ Access `http://server:8081/version` (replace "server" with your server address)
 >   - Server firewall settings
 >   - Port 8081 accessibility
 >   - Application running status
+
+
+## Tag Deployment
+
+
+### 1. Create Server Infrastructure
+
+#### Create Server Cluster
+- Navigate to `Global/Server Clusters`
+- Create a cluster named "example-php-server-cluster(prod)"
+
+![php-example-tag-new-server-cluster](https://github.com/user-attachments/assets/6c474b00-3239-4bd3-93e5-f11a80380dde)
+
+#### Add Server
+- Navigate to the `Global/Servers` section or go to the `Actions` menu of the newly created `example-php-server-cluster(prod)` and select "Servers"
+
+- Select cluster "example-php-server-cluster(prod)"
+- Fill in:
+  - Server Name
+  - Server IP
+  - SSH Port
+
+![php-tag-add-server](https://github.com/user-attachments/assets/04947f2a-75b8-4621-ac4a-20d05ee95881)
+
+### 2. Import Project Template
+
+#### Download Template
+- Download project template: celerbuild-example-php-prod.yaml
+- Template source: [celerbuild-example-php prod template](https://github.com/celerbuild/celerbuild-example-php/blob/main/project-template/celerbuild-example-php-prod.yaml)
+
+#### Import Template
+- Navigate to `Projects/Projects`
+- Click "Import YAML"
+- Upload the downloaded template
+
+
+#### Create Project
+- Review and confirm project settings
+- Click "Create Project" to finish
