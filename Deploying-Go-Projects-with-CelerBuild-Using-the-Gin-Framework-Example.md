@@ -133,7 +133,8 @@ make --version
 - Download project template: celerbuild-example-go-dev.yaml
 - Template source: [celerbuild-example-go dev template](https://github.com/celerbuild/celerbuild-example-go/blob/main/project-template/celerbuild-example-go-dev.yaml)
 
-![image](https://github.com/user-attachments/assets/13ce1c95-816b-4a85-a96f-865c8aa2e6dc)
+![image](https://github.com/user-attachments/assets/5ad1a5b0-1a71-4fa2-8dea-ef22d9ca9aa9)
+
 
 #### Import Template
 - Navigate to `Projects/Projects`
@@ -224,7 +225,8 @@ Access `http://server:8080/version` (replace "server" with your server address)
 - Download project template: celerbuild-example-go-prod.yaml
 - Template source: [celerbuild-example-go prod template](https://github.com/celerbuild/celerbuild-example-go/blob/main/project-template/celerbuild-example-go-prod.yaml)
 
-![image](https://github.com/user-attachments/assets/d20831b9-152f-453a-b425-c7e847c33239)
+![image](https://github.com/user-attachments/assets/e1d3275a-8716-40ab-82c1-b75c8f2e809b)
+
 #### Import Template
 - Navigate to `Projects/Projects`
 - Click "Import YAML"
