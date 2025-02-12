@@ -329,7 +329,7 @@ Once imported, the space server cluster can be used as a selectable server clust
 - Download project template: celerbuild-example-php-dev.yaml
 - Template source: [celerbuild-example-php dev template](https://github.com/celerbuild/celerbuild-example-php/blob/main/project-template/celerbuild-example-php-dev.yaml)
 
-![celerbuild-php-project-template](https://github.com/user-attachments/assets/28b3f646-5cd5-46c4-b950-e2156fe32a80)
+![image](https://github.com/user-attachments/assets/4c3173be-163b-4b71-b802-96a9194646f9)
 
 ##### Import Template
 The imported project name, Space, and server cluster need to be changed, and others need to be modified according to your own requirements
@@ -376,7 +376,7 @@ The imported project name, Space, and server cluster need to be changed, and oth
 - Download project template: celerbuild-example-php-prod.yaml
 - Template source: [celerbuild-example-php prod template](https://github.com/celerbuild/celerbuild-example-php/blob/main/project-template/celerbuild-example-php-prod.yaml)
 
-![image](https://github.com/user-attachments/assets/0ac993c9-febf-418a-8e7a-2a32bdcf3cea)
+![celerbuild-php-project-template](https://github.com/user-attachments/assets/93f2cf54-b095-4c5b-b178-6f1ab432e960)
 
 
 ##### Import Template
