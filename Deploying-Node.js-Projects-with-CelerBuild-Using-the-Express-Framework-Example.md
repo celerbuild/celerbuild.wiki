@@ -215,8 +215,6 @@ Follow the same steps as branch deployment execution.
 
 ![image](https://github.com/user-attachments/assets/a60e0b8d-4126-4468-9733-ca11b29d0caf)
 
-![image](https://github.com/user-attachments/assets/1c4d7cee-8c74-453a-9b22-5a2f8ce9b92e)
-
 ![image](https://github.com/user-attachments/assets/713038af-4f47-49dd-9f11-34e5d2b15351)
 
 ### 5. Verification
@@ -309,8 +307,6 @@ curl http://server:8082/version
 ```
 
 ![image](https://github.com/user-attachments/assets/4ebc5bbe-b357-4657-9b3a-7e746eeb8db4)
-
-![image](https://github.com/user-attachments/assets/2592ba63-e9c9-49d5-bc37-c47b1edd1bcc)
 
 ![image](https://github.com/user-attachments/assets/1515a28e-9b75-4942-bcde-86b8b3b7f92e)
 
