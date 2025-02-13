@@ -337,8 +337,6 @@ Follow the same steps as branch deployment execution.
 
 ![php-tag-apply-deploy-3](https://github.com/user-attachments/assets/8c84980c-4ae7-462f-94f9-35af6b9308ef)
 
-![php-tag-apply-deploy-4](https://github.com/user-attachments/assets/b8f0a54b-e6f2-4eb3-b782-c38552ed6b3e)
-
 ![php-tag-apply-deploy-5](https://github.com/user-attachments/assets/a5d429ad-54f7-46c9-8438-f23339ecfecf)
 
 ### 5. Verification
