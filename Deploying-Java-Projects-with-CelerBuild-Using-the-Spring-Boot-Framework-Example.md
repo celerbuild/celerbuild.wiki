@@ -4,6 +4,13 @@ This guide demonstrates how to deploy a Java Spring Boot application using Celer
 
 ## Prerequisites
 
+> **Important Note**:
+> - For this tutorial, Java and Maven installation is required on the target server
+> - Local Java and Maven installation is recommended depending on your build strategy:
+>   - If building locally and uploading to remote server: both local and remote installation needed
+>   - If building only on remote server: only remote installation needed
+> - The System Service Setup must be configured on the target deployment server
+
 ### 1. System Prerequisites
 Complete all [Prerequisites](/prerequisites) setup steps.
 
