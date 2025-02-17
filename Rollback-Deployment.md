@@ -2,7 +2,11 @@
 
 This guide explains how to initiate a rollback deployment in CelerBuild when you need to revert to a previous version.
 
-> **Important**: Rollback is only available for versions that were successfully deployed through CelerBuild. This ensures system consistency and reliability.
+> **Important**:
+> - Rollback supports both branch and tag rollbacks (this example demonstrates tag rollback)
+> - Rollback is only available for versions that were successfully deployed through CelerBuild
+> - Previous versions (branches or tags) that haven't been deployed through CelerBuild won't appear in the rollback list
+> - Branch rollback follows a similar process to tag rollback
 
 ## When to Rollback
 
