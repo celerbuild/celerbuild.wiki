@@ -132,8 +132,8 @@ Create Bob's account:
 #### 2.2 Create Space
 1. Navigate to `Global/Spaces`
 2. Create new space:
- - Name: java-example-space
- - Description (Optional): A dedicated space for Java language deployment examples, including Spring Boot framework and other Java-based applications.
+     - Name: java-example-space
+     - Description (Optional): A dedicated space for Java language deployment examples, including Spring Boot framework and other Java-based applications.
 
 ![image](https://github.com/user-attachments/assets/d3f3fa07-c2fa-4674-ac6a-21c9b757ce69)
 
@@ -162,7 +162,7 @@ In this example, set Tom as the Space Owner.
 
 ![image](https://github.com/user-attachments/assets/a6718e65-4905-4f28-8624-27f3f57cca06)
 
-
+![image](https://github.com/user-attachments/assets/d1cf2e1d-a6c5-4e95-861a-ada64c7fa30c)
 
 ### 3. Create Server Infrastructure
 
@@ -171,10 +171,12 @@ In this example, set Tom as the Space Owner.
 2. Create development cluster:
  - Click "New"
  - Fill in cluster details:
-  - Name: pro-example-java-server-cluster(dev)
-  - Select Environment: dev
-  - Select Status: Available
+      - Name: pro-example-java-server-cluster(dev)
+      - Select Environment: dev
+      - Select Status: Available
  - Click "Create"
+
+![image](https://github.com/user-attachments/assets/ce5c2002-6103-4f2c-8040-772753aacd87)
 
 3. Create production cluster:
   - Click "New"
@@ -184,6 +186,7 @@ In this example, set Tom as the Space Owner.
    - Select Status: Available
   - Click "Create"
 
+![image](https://github.com/user-attachments/assets/fbb83a2d-3491-4efe-ab51-282232a1b3c0)
 
 #### 3.2 Add Servers
 1. Navigate to `Global/Servers`
@@ -196,15 +199,18 @@ In this example, set Tom as the Space Owner.
    - SSH Port: Your SSH port (default: 22)
  - Click "Create"
 
+![image](https://github.com/user-attachments/assets/999285f4-beee-47da-b244-7c5bf43f7233)
 
 3. Add production server:
  - Click "New"
  - Fill in server details:
-  - Select cluster: pro-example-java-server-cluster(prod)
-  - Server Name: pro-java-prod-server-1
-  - Server IP: Your server IP
-  - SSH Port: Your SSH port (default: 22)
+      - Select cluster: pro-example-java-server-cluster(prod)
+      - Server Name: pro-java-prod-server-1
+      - Server IP: Your server IP
+      - SSH Port: Your SSH port (default: 22)
  - Click "Create"
+
+![image](https://github.com/user-attachments/assets/ef9b26f5-f183-4e57-97d3-d2ebc38c8d50)
 
 > **Note**:
 > - Server names are prefixed with "pro-" to distinguish from standard version
@@ -220,6 +226,11 @@ In this example, set Tom as the Space Owner.
 
 Once imported, the space server cluster can be used as a selectable server cluster list for projects within the current space.
 
+![image](https://github.com/user-attachments/assets/9552a4e2-44da-4f9c-885f-c8d5594957ec)
+
+![image](https://github.com/user-attachments/assets/b62acc56-ce41-4916-92fc-4e21392d7ce8)
+
+![image](https://github.com/user-attachments/assets/72cac3d8-a18f-4e6d-b434-9ce01018f92d)
 
 ### 4. Create Projects and Import Project Members
 
@@ -229,6 +240,8 @@ Once imported, the space server cluster can be used as a selectable server clust
 - Download project template: celerbuild-example-java-dev.yaml
 - Template source: [celerbuild-example-java dev template](https://github.com/celerbuild/celerbuild-example-java/blob/main/project-template/celerbuild-example-java-dev.yaml)
 
+![image](https://github.com/user-attachments/assets/be161d96-6adc-4f84-a8b8-af727b2b5345)
+
 ##### Import Template
 The imported project name, Space, and server cluster need to be changed, and others need to be modified according to your own requirements
 
@@ -236,11 +249,16 @@ The imported project name, Space, and server cluster need to be changed, and oth
 2. Click "Import YAML"
 3. Upload the downloaded template
 4. Configure development project:
-  - Project name: "pro-celerbuild-example-java-dev"
-  - Select cluster: "pro-example-java-server-cluster(dev)"
-  - The development environment can choose not to enable deployment approval (It is off by default)
+      - Project name: "pro-celerbuild-example-java-dev"
+      - Select cluster: "pro-example-java-server-cluster(dev)"
+      - The development environment can choose not to enable deployment approval (It is off by default)
 5. Click "Create Project"
 
+![image](https://github.com/user-attachments/assets/030f56fc-b8fd-459b-856e-c3a7a2473df8)
+
+![image](https://github.com/user-attachments/assets/1643ac3d-4d1e-46ea-bb50-fdf68fab3bf8)
+
+![image](https://github.com/user-attachments/assets/1a8b4f83-46bf-4a14-b458-116ed92cdfbd)
 
 ##### Import Project Members
 1. In the newly created project, find `Members` under the `Actions` menu and click to import project members.
@@ -250,12 +268,23 @@ The imported project name, Space, and server cluster need to be changed, and oth
      - Set Jerry as the Project Master
      - Set Bob as the Developer
 
+![image](https://github.com/user-attachments/assets/55bf64d7-0abc-4a68-85e7-dd90e22feed9)
+
+![image](https://github.com/user-attachments/assets/cca0baf5-b13d-4d76-b2e4-9ca6a313f67d)
+
+![image](https://github.com/user-attachments/assets/ca888529-3b63-45de-9d48-61adbf7f8461)
+
+![image](https://github.com/user-attachments/assets/34e5a578-53e4-4bde-93b0-2c86eb956cca)
+
+![image](https://github.com/user-attachments/assets/5638bc07-ecf9-4734-bb0f-6d266a63bd08)
 
 #### 4.2 Production Project
 
 ##### Download Template
 - Download project template: celerbuild-example-java-prod.yaml
 - Template source: [celerbuild-example-java prod template](https://github.com/celerbuild/celerbuild-example-java/blob/main/project-template/celerbuild-example-java-prod.yaml)
+
+![image](https://github.com/user-attachments/assets/488fe981-9b79-4876-90ee-2cb1583cf8b0)
 
 ##### Import Template
 
@@ -270,19 +299,31 @@ The imported project name and server cluster need to be changed, and others need
 5. Click "Create Project"
 6. Enable deployment approval requirement
 
+![image](https://github.com/user-attachments/assets/d9d2888f-8107-429e-a547-ad0beead53e5)
+
+![image](https://github.com/user-attachments/assets/5afafd78-38e9-4d7e-9f1a-c00e1f80370c)
 
 ##### Import Project Members
 1. In the newly created project, find `Members` under the `Actions` menu and click to import project members.
 2. Click "Import Members" to add project members.
 3. After importing, assign specific roles to the members:
-  - Set Tom as the Project Owner
-  - Set Jerry as the Project Master
-  - Set Bob as the Developer
+      - Set Tom as the Project Owner
+      - Set Jerry as the Project Master
+      - Set Bob as the Developer
+
+![image](https://github.com/user-attachments/assets/8c9bc3fb-88a2-4143-9c2b-47c47de34acb)
+
+![image](https://github.com/user-attachments/assets/4629b31f-9fff-4bf5-946b-f27e924226b9)
+
+![image](https://github.com/user-attachments/assets/88f0fc61-9b68-4ff0-908b-df9b37fcd644)
+
+![image](https://github.com/user-attachments/assets/fddf760d-6acf-455c-9153-270688327917)
+
+![image](https://github.com/user-attachments/assets/be9cc811-b24b-4bac-9f75-3278b63c344a)
 
 > **Note**:
 > - Development project allows direct deployment without approval
 > - Production project requires approval from Project Owner (Tom) or Project Master (Jerry)
-> - Project templates can be found in the [example repository](https://github.com/celerbuild/celerbuild-example-java/tree/main/project-template)
 > - Make sure to review project settings before creation
 
 ## Deployment Workflows
@@ -335,13 +376,17 @@ Project Owner/Master Role (Leader/Developer A):
 1. Developer B (Bob) creates deployment for dev environment:
 
 Navigate to `Operations/Applications`
-- Select the space `go-example-space`.
+- Select the space `java-example-space`.
 - Select project "pro-celerbuild-example-java-dev"
 - Fill in:
-- Title: "Deploy version update to Dev"
-- Description: "Deploy version update to Dev.Branch: dev"
+    - Title: "Deploy version update to Dev"
+    - Description: "Deploy version update to Dev.Branch: dev"
 - Select dev branch (click the branch sync icon, and select the latest version)
 - Click "Submit Application"
+
+![image](https://github.com/user-attachments/assets/9b20b5c1-5196-4ef5-ae42-dd979afa6ac9)
+
+![image](https://github.com/user-attachments/assets/bb556955-49a0-4023-8ad6-6b42988c4eb6)
 
 2. Developer B (Bob) executes deployment:
 
@@ -351,6 +396,11 @@ Navigate to `Operations/Tasks`
 - Click "Start Deploy"
 - Monitor deployment progress in Operation Logs
 
+![image](https://github.com/user-attachments/assets/ed50ff24-6222-4f63-9e4a-c9cc9e56c273)
+
+![image](https://github.com/user-attachments/assets/d2806f33-1165-4b34-a773-e80538790748)
+
+![image](https://github.com/user-attachments/assets/047f490d-7cc6-4ff6-9200-7e1bb8bae780)
 
 3. Verify deployment:
 ```bash
@@ -376,10 +426,13 @@ curl http://server:8083/
 Navigate to `Operations/Applications`
 - Select project "pro-celerbuild-example-java-prod"
 - Fill in:
-- Title: "Deploy v1.0.0 to Production"
-- Description: "Updating production version to v1.0.0"
+    - Title: "Deploy v1.0.0 to Production"
+    - Description: "Updating production version to v1.0.0"
 - Submit for review
 
+![image](https://github.com/user-attachments/assets/d1c21413-a17b-4ab5-82f1-5ba94334c6fb)
+
+![image](https://github.com/user-attachments/assets/2b9e9a10-0a92-424f-b797-35b4f965f3aa)
 
 > **Note**:
 > - Here we select v1.0.0 as an example
@@ -395,6 +448,9 @@ Navigate to `Operations/Applications`
 * 2. Check the notification icon for new messages. You'll see a new ticket assigned to you; click "View Details".
 * 3. Click "Review", select "Approved", provide feedback, and finally click "Submit Review".
 
+![image](https://github.com/user-attachments/assets/90b083b7-6221-4774-9330-7cc888f510d5)
+
+![image](https://github.com/user-attachments/assets/9d8d82c2-f5a6-4502-a796-ffecd1e9e807)
 
 3. Developer B (Bob) executes deployment:
 
@@ -404,6 +460,13 @@ Navigate to `Operations/Applications`
 * 4. Navigate to the specific task page, click "Start Deployment" to begin the deployment.
 * 5. Monitor the logs and server status. If any issues arise, a prompt will provide guidance.
 
+![image](https://github.com/user-attachments/assets/18e9ee1f-70f6-49b9-8562-7e730f43d5fc)
+
+![image](https://github.com/user-attachments/assets/14976e05-0073-4ae9-ac50-b6b0cf0226b6)
+
+![image](https://github.com/user-attachments/assets/ed195fb0-f9db-4e36-932a-a67be87e3191)
+
+![image](https://github.com/user-attachments/assets/541ee6b9-05b4-4265-beb9-31e517ff171f)
 
 4. Verify deployment:
 ```bash
@@ -426,18 +489,15 @@ curl http://server:8083/
 ### Tag Deployment Rollback Example
 
 #### 1. Initial Deployment (v1.0.0)
-> For detailed deployment steps, refer to the [Production Tag Deployment](/deployment-examples/go-projects/gin-framework-pro#scenario-2-production-tag-deployment) section above.
+> For detailed deployment steps, refer to the [Production Tag Deployment](/deployment-examples/java-projects/spring-boot-framework-pro#scenario-2-production-tag-deployment) section above.
 
 1. Developer B (Bob) creates deployment:
 
 Navigate to `Operations/Applications`
 - Select project "pro-celerbuild-example-java-prod"
 - Fill in:
-Title: "Initial Deploy v1.0.0"
-Description: "Initial production deployment:
-- Version: v1.0.0
-- Base version for testing rollback
-- All endpoints tested in development"
+    - Title: "Initial Deploy v1.0.0"
+    - Description: "Initial production deployment:Version: v1.0.0"
 - Select tag "v1.0.0"
 - Submit for review
 
@@ -450,7 +510,7 @@ curl http://server:8083/version
 ```
 
 #### 2. Upgrade to v1.0.1
-> For detailed deployment steps, refer to the [Production Tag Deployment](/deployment-examples/go-projects/gin-framework-pro#scenario-2-production-tag-deployment) section above.
+> For detailed deployment steps, refer to the [Production Tag Deployment](/deployment-examples/java-projects/spring-boot-framework-pro#scenario-2-production-tag-deployment) section above.
 
 
 1. Developer B (Bob) creates deployment:
@@ -458,9 +518,9 @@ curl http://server:8083/version
 Navigate to `Operations/Applications`
 - Select project "pro-celerbuild-example-java-prod"
 - Fill in:
-  - Title: "Upgrade to v1.0.6"
-  - Description: "Production version upgrade: From v1.0.5 To v1.0.6"
-- Select tag "v1.0.6"
+  - Title: "Upgrade to v1.0.1"
+  - Description: "Production version upgrade: From v1.0.0 To v1.0.1"
+- Select tag "v1.0.1"
 - Submit for review
 
 
@@ -470,31 +530,37 @@ Navigate to `Operations/Applications`
 
 4. Verify upgrade:
 ```bash
-curl http://server:8080/version
-{"version":"1.0.6"}
+curl http://server:8083/version
+{"version":"1.0.1"}
 ```
 
-#### 3. Rollback to v1.0.5
+#### 3. Rollback to v1.0.0
 1. Developer B (Bob) initiates rollback:
 
 Navigate to `Operations/Applications`
 - Find project
 - Click Actions → "Apply Rollback"
 - Fill in:
-  - Title: "Rollback from v1.0.6 to v1.0.5"
+  - Title: "Rollback from v1.0.1 to v1.0.0"
   - Description: "Rolling back production version"
-- Select rollback version v1.0.5
+- Select rollback version v1.0.0
 - Submit for review
 
+![image](https://github.com/user-attachments/assets/c1673df4-1060-449a-8b67-c430c56d5f4b)
+
+![image](https://github.com/user-attachments/assets/95b7cace-d5cc-4464-a401-0d0b635c9884)
 
 2. Leader (Tom) reviews and approves:
 
 Navigate to `Operations/Applications`
 - Review rollback request
 - Select Review Status "Approved"
-- Add approval comments: "Rollback to v1.0.5 approved."
+- Add approval comments: "Rollback to v1.0.0 approved."
 - Click "Submit Review"
 
+![image](https://github.com/user-attachments/assets/dc9b7f1c-8397-4596-995a-cce13c82f93f)
+
+![image](https://github.com/user-attachments/assets/8bd23f28-ac2f-4af5-b92e-bc9e0d2c9697)
 
 > **Note**:
 > - Both Project Owner (Tom) and Project Master (Jerry) have permission to review rollback requests
@@ -508,11 +574,18 @@ Navigate to `Operations/Applications`
 - Click "Start Rollback"
 - Monitor rollback progress
 
+![image](https://github.com/user-attachments/assets/45c63e95-b9bb-4dd0-80eb-7c7df441b994)
+
+![image](https://github.com/user-attachments/assets/4c93f1af-64a1-4165-8cd7-cad27ce55403)
+
+![image](https://github.com/user-attachments/assets/1c5af95a-a146-40a2-9b95-7745c6eb5e3f)
+
+![image](https://github.com/user-attachments/assets/4a53953d-3f48-47d4-ba75-cc1c51148c05)
 
 4. Verify rollback:
 ```bash
-curl http://server:8080/version
-{"version":"1.0.5"}
+curl http://server:8083/version
+{"version":"1.0.0"}
 ```
 
 For detailed rollback instructions, see:
