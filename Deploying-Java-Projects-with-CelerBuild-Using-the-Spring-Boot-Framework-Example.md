@@ -151,11 +151,11 @@ WantedBy=multi-user.target
 4. Monitor Server Status and Operation Logs
 5. If issues occur, check error messages and retry deployment after fixing
 
-![image](https://github.com/user-attachments/assets/ebe7cdc1-6481-41f8-aa21-5a3695e0bb64)
+![image](https://github.com/user-attachments/assets/2ba193c5-3cef-4aac-a729-01142a37cb46)
 
-![image](https://github.com/user-attachments/assets/76e3fb6a-a12a-4552-b311-5032ae12ebd0)
+![image](https://github.com/user-attachments/assets/02e03070-c780-4eb3-9a3d-4a41b828a504)
 
-![image](https://github.com/user-attachments/assets/d423bffc-25e5-4bbb-a091-a93521157f1a)
+![image](https://github.com/user-attachments/assets/be9d3fa8-ff15-4cb3-8014-85fa6e55e83b)
 
 ### 5. Verification
 Access `http://server:8083/version` (replace "server" with your server address)
