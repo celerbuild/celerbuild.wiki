@@ -283,9 +283,9 @@ curl http://server:8083/version
 5. Select "v1.0.0" from the available tags
 6. Click "Submit Rollback"
 
-![image](https://github.com/user-attachments/assets/5bc496a4-cef7-41bf-9ecc-95d492d5a954)
+![image](https://github.com/user-attachments/assets/9e5dfd95-a65d-4b0c-8b5f-d117d4a595e9)
 
-![image](https://github.com/user-attachments/assets/18d2e286-a831-47b4-8230-97a997cd3747)
+![image](https://github.com/user-attachments/assets/56c496ea-044e-47a5-ac5c-1bd694593f11)
 
 #### 4. Execute Rollback
 1. Go to `Operations/Tasks`
@@ -295,11 +295,11 @@ curl http://server:8083/version
 5. Monitor Server Status and Operation Logs
 6. Verify rollback success:
 
-![image](https://github.com/user-attachments/assets/e6aa9cb9-02ed-4a57-97e9-db113f855ff1)
+![image](https://github.com/user-attachments/assets/c7fb443b-382d-487b-8019-6515a61df943)
 
-![image](https://github.com/user-attachments/assets/d1e02554-9040-4f0a-9691-973fbc735b76)
+![image](https://github.com/user-attachments/assets/744576b7-c75f-4976-8bd9-66a95d831636)
 
-![image](https://github.com/user-attachments/assets/e5a63744-576e-4647-90a8-f3db2aca9193)
+![image](https://github.com/user-attachments/assets/6896919c-124a-430c-9a55-4d77b69b4ca6)
 
 ```bash
 curl http://server:8083/version
