@@ -285,7 +285,7 @@ The imported project name, Space, and server cluster need to be changed, and oth
 
 ![set-project-master](https://github.com/user-attachments/assets/305f38cc-15c8-4767-8ea4-ab45c2fcc4ce)
 
-![project-members](https://github.com/user-attachments/assets/f38b32ec-6ae5-4ead-baaa-9e018163098e)
+![image](https://github.com/user-attachments/assets/26cd1492-1e5e-4f91-85ea-839eb0d5c103)
 
 
 #### 4.2 Production Project
@@ -404,7 +404,8 @@ Navigate to `Operations/Tasks`
 - Click "Start Deploy"
 - Monitor deployment progress in Operation Logs
 ```
-![Execute Dev Deployment](https://github.com/user-attachments/assets/d5caf8e6-307e-49cf-b918-fe382abbef1e)
+![image](https://github.com/user-attachments/assets/e490ad8f-9888-44ef-9fc0-957d98c0bb1a)
+
 ![image](https://github.com/user-attachments/assets/155868ea-ca41-43e4-b880-e5f00878b7d4)
 
 3. Verify deployment:
@@ -458,7 +459,7 @@ Navigate to `Operations/Applications`
 - Click "Approve"
 ```
 
-![review-tag-ticket-1](https://github.com/user-attachments/assets/27bdc37f-8d11-400e-980c-9cb40a26ad8b)
+![image](https://github.com/user-attachments/assets/0052e4a1-d5db-4688-844a-c6f94be7a203)
 
 ![review-tag-ticket-2](https://github.com/user-attachments/assets/cf9d0480-e4e2-469e-a207-e67979668d3a)
 
@@ -472,7 +473,9 @@ Navigate to `Operations/Applications`
 
 
 ![ticket-approved-1](https://github.com/user-attachments/assets/890c25d0-c23d-45a0-ae96-1df022fa3521)
-![ticket-approved-2](https://github.com/user-attachments/assets/69220d5d-1bf5-4894-8e58-1ebda8fade51)
+
+![image](https://github.com/user-attachments/assets/0d90a1e2-e35b-40d7-841b-ec1fbe7b45f6)
+
 ![ticket-approved-3](https://github.com/user-attachments/assets/57ce6d30-2cb1-4d92-a228-d280ebd3099b)
 
 
