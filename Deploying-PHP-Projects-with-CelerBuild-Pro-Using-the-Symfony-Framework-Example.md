@@ -413,7 +413,7 @@ The imported project name and server cluster need to be changed, and others need
 
 ![php-pro-import-members-5](https://github.com/user-attachments/assets/c2ea7ab0-46ec-4367-b0be-512d89ad0be9)
 
-![php-pro-import-members-6](https://github.com/user-attachments/assets/8beedca6-8d3f-4af0-a505-e31ecc8738f1)
+![image](https://github.com/user-attachments/assets/183507d4-9665-42e4-a46c-e742c486929e)
 
 > **Note**:
 > - Development project allows direct deployment without approval
@@ -681,7 +681,7 @@ Navigate to `Operations/Applications`
 
 ![pro-php-example-apply-rollback-6](https://github.com/user-attachments/assets/4875c268-810a-45da-922b-1daa032bb1e5)
 
-![pro-php-example-apply-rollback-7](https://github.com/user-attachments/assets/c5300483-0dcf-4c0b-9ab9-9a91bcb27a87)
+![pro-php-example-apply-rollback-7](https://github.com/user-attachments/assets/50af0a48-948b-4c1d-8dbd-b8f7d9b828d5)
 
 ![pro-php-example-apply-rollback-8](https://github.com/user-attachments/assets/141dcd77-c2b4-4e57-affb-1630f615c5ef)
 
