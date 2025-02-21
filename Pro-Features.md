@@ -35,13 +35,14 @@ Efficiently manage shared resources within a space for seamless collaboration.
 * Facilitate resource sharing across multiple projects within the space
 
 ## Project Member Management
-![members](https://github.com/user-attachments/assets/f9b294cc-899d-4308-885a-16d1cacdbe95)
 
-Simplify project member management with precise control over roles and access.
+![image](https://github.com/user-attachments/assets/131567e0-cfec-408e-be1f-f9948fc27d5a)
 
-* Direct member addition by project owner
-* Granular role-based permissions
-* Easy member role editing and removal
+Streamline project member management by leveraging the space's member pool for precise role and access control.
+
+* Import members from the current space's member pool managed under Space Resources
+* Assign granular role-based permissions for tailored access
+* Effortlessly edit and remove member roles as needed
 
 ## Project Notifications
 ![notifications](https://github.com/user-attachments/assets/3e459afb-8c39-4763-a12b-70610a16022b)
