@@ -129,7 +129,8 @@ WantedBy=multi-user.target
 4. Click sync icon next to "Branch" and select latest dev branch
 5. Click "Submit Application"
 
-![image](https://github.com/user-attachments/assets/479b0ee1-8b70-4b39-bbe7-b984ce702442)
+![image](https://github.com/user-attachments/assets/6beba9ae-1179-416f-8bd5-559439c6fd4f)
+
 
 ![image](https://github.com/user-attachments/assets/9161e2c8-3f36-4768-87b8-6a380935bc25)
 
@@ -142,7 +143,7 @@ WantedBy=multi-user.target
 
 ![image](https://github.com/user-attachments/assets/f3257112-c18d-432f-97e0-1739dd6bbe75)
 
-![image](https://github.com/user-attachments/assets/57aab990-3e4b-436d-8495-aaffaa581855)
+![image](https://github.com/user-attachments/assets/3ca7b38e-d09c-4eb0-8ce0-be89f5850276)
 
 ![image](https://github.com/user-attachments/assets/0d81ebc7-e73d-4b6b-90f7-c81b48899bd1)
 
@@ -282,8 +283,8 @@ curl http://server:8084/version
 5. Monitor Server Status and Operation Logs
 6. Verify rollback success:
 
-![image](https://github.com/user-attachments/assets/bc5907a4-5546-4939-aea5-f1d5145a5338)
-![image](https://github.com/user-attachments/assets/9025e70c-96e3-47b8-9aca-4b4e1b854c14)
+![image](https://github.com/user-attachments/assets/efdb8fe3-f1cd-49e5-a332-f7fe2246335e)
+
 ![image](https://github.com/user-attachments/assets/4276c21e-06ad-4c41-b583-57d166a3a250)
 
 ```bash
