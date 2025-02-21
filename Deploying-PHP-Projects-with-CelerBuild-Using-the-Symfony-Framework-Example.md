@@ -430,7 +430,8 @@ curl http://server:8081/version
 {"version":"1.0.3"}
 ```
 
-![php-rollback-task-1](https://github.com/user-attachments/assets/cd6dc4da-b788-42b1-afd3-ba324cb68adc)
+![image](https://github.com/user-attachments/assets/44193622-6d78-4ed5-a8af-77a633cd18cb)
+
 
 ![php-rollback-task-2](https://github.com/user-attachments/assets/700f7e78-941d-4aca-876e-8306afd3c5d8)
 
