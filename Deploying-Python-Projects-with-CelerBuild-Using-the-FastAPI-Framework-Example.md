@@ -326,3 +326,4 @@ sudo systemctl stop celerbuild-example-python
 # Restart service
 sudo systemctl restart celerbuild-example-python
 ```
+Congratulations! You have successfully learned how to deploy FastAPI Framework using CelerBuild Standard Edition, including branch deployment, tag deployment, and tag version rollback operations! 🎉
