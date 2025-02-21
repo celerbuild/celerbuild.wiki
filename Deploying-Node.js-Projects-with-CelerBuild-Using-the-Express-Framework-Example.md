@@ -306,7 +306,8 @@ curl http://server:8082/version
 {"version":"1.0.0"}
 ```
 
-![image](https://github.com/user-attachments/assets/4ebc5bbe-b357-4657-9b3a-7e746eeb8db4)
+![image](https://github.com/user-attachments/assets/5583af96-ce74-4655-95b9-8b24e6cdd0ba)
+
 
 ![image](https://github.com/user-attachments/assets/1515a28e-9b75-4942-bcde-86b8b3b7f92e)
 
