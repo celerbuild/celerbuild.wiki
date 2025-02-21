@@ -137,7 +137,8 @@ In this example, set Tom as the Space Owner.
 
 ![image](https://github.com/user-attachments/assets/31e82694-4e80-410f-9391-c5a6c27faaff)
 
-![image](https://github.com/user-attachments/assets/0ea42c91-294c-44ca-bcd2-275991b1081d)
+![image](https://github.com/user-attachments/assets/5d4b97ab-24fe-4524-a52d-a80fb4c0b4c8)
+
 
 ### 3. Create Server Infrastructure
 
@@ -435,9 +436,9 @@ Navigate to `Operations/Applications`
 * 4. Navigate to the specific task page, click "Start Deployment" to begin the deployment.
 * 5. Monitor the logs and server status. If any issues arise, a prompt will provide guidance.
 
-![image](https://github.com/user-attachments/assets/3ab0e4f1-4f1a-4ca4-be3c-2dcad666b1bf)
+![image](https://github.com/user-attachments/assets/44601e81-fc24-4d3a-9539-9e53efff30a2)
 
-![image](https://github.com/user-attachments/assets/f3572eb5-bd3d-4c65-8217-7715442735ea)
+![image](https://github.com/user-attachments/assets/8ba4e1a7-faef-4e81-ac0e-999ffaec982e)
 
 ![image](https://github.com/user-attachments/assets/83748cea-671a-4705-812a-d042917a84e6)
 
