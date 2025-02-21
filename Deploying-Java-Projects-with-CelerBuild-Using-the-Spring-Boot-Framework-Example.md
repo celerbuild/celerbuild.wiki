@@ -311,8 +311,6 @@ For detailed rollback instructions, see:
 - [Execute Deployment Task](/user-guide/execute-deployment-task)
 
 
-Congratulations! You have successfully learned how to deploy Spring Boot Framework using CelerBuild Standard Edition, including branch deployment, tag deployment, and tag version rollback operations! 🎉
-
 ## Additional Notes
 
 ### Application Logs
@@ -343,3 +341,4 @@ sudo systemctl stop celerbuild-example-java
 # Restart service
 sudo systemctl restart celerbuild-example-java
 ```
+Congratulations! You have successfully learned how to deploy Spring Boot Framework using CelerBuild Standard Edition, including branch deployment, tag deployment, and tag version rollback operations! 🎉
