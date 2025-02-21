@@ -149,7 +149,6 @@ Import members from the global user pool to ensure team members have access and 
 
 ![image](https://github.com/user-attachments/assets/6b9faf07-8522-4c87-b8d5-c2dddae843d2)
 
-![image](https://github.com/user-attachments/assets/bf6acace-00f9-4d9c-9ccd-f29a11f18222)
 
 #### 2.4 Set Space Owner
 
@@ -161,8 +160,6 @@ In this example, set Tom as the Space Owner.
 3. Change his permissions to **Owner**.
 
 ![image](https://github.com/user-attachments/assets/a6718e65-4905-4f28-8624-27f3f57cca06)
-
-![image](https://github.com/user-attachments/assets/d1cf2e1d-a6c5-4e95-861a-ada64c7fa30c)
 
 ### 3. Create Server Infrastructure
 
@@ -276,7 +273,8 @@ The imported project name, Space, and server cluster need to be changed, and oth
 
 ![image](https://github.com/user-attachments/assets/34e5a578-53e4-4bde-93b0-2c86eb956cca)
 
-![image](https://github.com/user-attachments/assets/5638bc07-ecf9-4734-bb0f-6d266a63bd08)
+![image](https://github.com/user-attachments/assets/1c274b2e-66a5-4250-82b2-6191d768434f)
+
 
 #### 4.2 Production Project
 
@@ -311,7 +309,7 @@ The imported project name and server cluster need to be changed, and others need
       - Set Jerry as the Project Master
       - Set Bob as the Developer
 
-![image](https://github.com/user-attachments/assets/8c9bc3fb-88a2-4143-9c2b-47c47de34acb)
+![image](https://github.com/user-attachments/assets/c21963b3-9a29-42b8-8990-dbf86d64b509)
 
 ![image](https://github.com/user-attachments/assets/4629b31f-9fff-4bf5-946b-f27e924226b9)
 
@@ -319,7 +317,8 @@ The imported project name and server cluster need to be changed, and others need
 
 ![image](https://github.com/user-attachments/assets/fddf760d-6acf-455c-9153-270688327917)
 
-![image](https://github.com/user-attachments/assets/be9cc811-b24b-4bac-9f75-3278b63c344a)
+![image](https://github.com/user-attachments/assets/74ecfdf0-fe7c-49e4-95f3-78e68d66b832)
+
 
 > **Note**:
 > - Development project allows direct deployment without approval
@@ -396,11 +395,11 @@ Navigate to `Operations/Tasks`
 - Click "Start Deploy"
 - Monitor deployment progress in Operation Logs
 
-![image](https://github.com/user-attachments/assets/ed50ff24-6222-4f63-9e4a-c9cc9e56c273)
+![image](https://github.com/user-attachments/assets/512d4484-1aa8-442a-a304-2db3a1f5234a)
 
-![image](https://github.com/user-attachments/assets/d2806f33-1165-4b34-a773-e80538790748)
+![image](https://github.com/user-attachments/assets/55c065e5-a9e3-4e18-8f71-bf355a8aa3ab)
 
-![image](https://github.com/user-attachments/assets/047f490d-7cc6-4ff6-9200-7e1bb8bae780)
+![image](https://github.com/user-attachments/assets/6e53f5d3-1dfd-4ba6-90a1-b6cf396dbfe7)
 
 3. Verify deployment:
 ```bash
@@ -448,9 +447,10 @@ Navigate to `Operations/Applications`
 * 2. Check the notification icon for new messages. You'll see a new ticket assigned to you; click "View Details".
 * 3. Click "Review", select "Approved", provide feedback, and finally click "Submit Review".
 
-![image](https://github.com/user-attachments/assets/90b083b7-6221-4774-9330-7cc888f510d5)
+![image](https://github.com/user-attachments/assets/a38077ef-bcf2-4c8d-b14e-4cff578f0440)
 
-![image](https://github.com/user-attachments/assets/9d8d82c2-f5a6-4502-a796-ffecd1e9e807)
+![image](https://github.com/user-attachments/assets/646549a8-ab1c-4e89-aa76-73171bdfb5d4)
+
 
 3. Developer B (Bob) executes deployment:
 
@@ -460,7 +460,7 @@ Navigate to `Operations/Applications`
 * 4. Navigate to the specific task page, click "Start Deployment" to begin the deployment.
 * 5. Monitor the logs and server status. If any issues arise, a prompt will provide guidance.
 
-![image](https://github.com/user-attachments/assets/18e9ee1f-70f6-49b9-8562-7e730f43d5fc)
+![image](https://github.com/user-attachments/assets/bfd3ffb8-fb2c-4e87-bc08-7b9b2734ddee)
 
 ![image](https://github.com/user-attachments/assets/14976e05-0073-4ae9-ac50-b6b0cf0226b6)
 
@@ -574,9 +574,9 @@ Navigate to `Operations/Applications`
 - Click "Start Rollback"
 - Monitor rollback progress
 
-![image](https://github.com/user-attachments/assets/45c63e95-b9bb-4dd0-80eb-7c7df441b994)
+![image](https://github.com/user-attachments/assets/6e9a0ca9-cedf-4ae2-9b39-9dad2674865e)
 
-![image](https://github.com/user-attachments/assets/4c93f1af-64a1-4165-8cd7-cad27ce55403)
+![image](https://github.com/user-attachments/assets/4ef88dd7-17a2-4009-a22d-0985e9391083)
 
 ![image](https://github.com/user-attachments/assets/1c5af95a-a146-40a2-9b95-7745c6eb5e3f)
 
