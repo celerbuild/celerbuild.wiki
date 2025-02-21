@@ -261,7 +261,6 @@ For detailed steps, see [Creating Deployment](/user-guide/creating-deployment)
 Follow the same steps as branch deployment execution.
 
 ![prod-task-1](https://github.com/user-attachments/assets/9de56bc4-2bde-4b45-914a-d3053b3b22a8)
-![prod-task-2](https://github.com/user-attachments/assets/51997b6a-027f-4b78-861f-199425702e65)
 ![prod-task-3](https://github.com/user-attachments/assets/b368d74a-bd09-4b0d-8e19-39f342a7396c)
 
 ### 5. Verification
