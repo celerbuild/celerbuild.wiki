@@ -48,7 +48,7 @@ Streamline project member management by leveraging the space's member pool for p
 
 ![image](https://github.com/user-attachments/assets/dd46c0ac-256f-428e-8831-e822b8945ede)
 
-Project masters and owners have the authority to review deployment tickets, ensuring enhanced security and quality control.
+Project owners and masters have the authority to review deployment tickets, ensuring enhanced security and quality control.
 
 * Approve or reject deployment tickets with detailed feedback
 * Cancel deployment tickets to invalidate deployment requests
