@@ -3,7 +3,8 @@
 - [Space Management](#space-management)
 - [Space Resources Management](#space-resources-management)
 - [Project Member Management](#project-member-management)
-- [Project Notifications](#project-notifications)
+- [Ticket Review & Cancel](#ticket-review--cancel)
+- [Activity Notifications](#activity-notifications)
 - [Comprehensive Audit Logs](#comprehensive-audit-logs)
 - [Detailed Operation Logs](#detailed-operation-logs)
 
@@ -35,7 +36,6 @@ Efficiently manage shared resources within a space for seamless collaboration.
 * Facilitate resource sharing across multiple projects within the space
 
 ## Project Member Management
-
 ![image](https://github.com/user-attachments/assets/131567e0-cfec-408e-be1f-f9948fc27d5a)
 
 Streamline project member management by leveraging the space's member pool for precise role and access control.
@@ -44,14 +44,24 @@ Streamline project member management by leveraging the space's member pool for p
 * Assign granular role-based permissions for tailored access
 * Effortlessly edit and remove member roles as needed
 
-## Project Notifications
+## Ticket Review & Cancel
+
+![image](https://github.com/user-attachments/assets/dd46c0ac-256f-428e-8831-e822b8945ede)
+
+Empower project masters and owners with comprehensive deployment ticket control for enhanced security and quality assurance.
+
+* Approve or reject deployment tickets with detailed feedback
+* Cancel deployment tickets to invalidate deployment requests
+* Track all review decisions and ticket cancellations in the operation history
+
+## Activity Notifications
 ![notifications](https://github.com/user-attachments/assets/3e459afb-8c39-4763-a12b-70610a16022b)
 
-Keep track of important project activities and changes.
+Stay informed about key activities and changes across your projects and spaces.
 
-* Receive alerts for project invitations and role changes
-* Get notified about Space ownership changes
-* Track deployment and rollback request notifications
+* Receive alerts for project member role changes and ticket updates
+* Get notified about space role changes and user role updates
+* Track updates to Global Server Clusters, notifying relevant space and project owners
 
 ## Comprehensive Audit Logs
 ![image](https://github.com/user-attachments/assets/72873136-4af2-4aa5-94d9-482a0aa36286)
