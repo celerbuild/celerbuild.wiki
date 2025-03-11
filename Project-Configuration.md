@@ -15,8 +15,10 @@
 CelerBuild project configuration consists of four main sections: Project Information, Repository Settings, Deployment Configuration, and Deployment Commands. This guide will help you understand and set up each section effectively.
 
 ## Configuration Overview
-![configuration-project-overview-1](https://github.com/user-attachments/assets/60ef80e7-038b-4d95-9148-8d1572c94159)
-![configuration-project-overview-2](https://github.com/user-attachments/assets/3e88b7cf-c622-4ddb-a831-66c54e48d39f)
+![image](https://github.com/user-attachments/assets/ba34144d-bff5-40fe-b1c3-43bbb8b3137b)
+
+![image](https://github.com/user-attachments/assets/edbd6054-8111-4a31-936c-e443f041bb96)
+
 
 ### Space Selection
 - **Standard Version**: Use the 'default' space.
@@ -56,7 +58,7 @@ Set up your deployment environment:
     - Specify the server path for project deployment
     - Example: `/var/www/myapp`
 
-2. **Target Repository Path**
+2. **Target Deploy Warehouse Path**
     - Define storage location for project packages
     - Example: `/var/repositories/myapp`
 
