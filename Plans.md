@@ -1,20 +1,22 @@
 # Compare Plans
 
-|Offering Details   | Standard     | Pro                   |
-|-----------| -----------  | -----------           |
-|Server Cluster Management |  ✅     |    ✅       |
-|Project Management        |  ✅     |    ✅        |
-|Environment Management        |  ✅     |    ✅        |
-|Deployment & Rollback        |  ✅     |    ✅        |
-|Ticket View        |  ✅     |    ✅        |
-|User Management        |  ❌    |    ✅        |
-|Space Management        |  ❌    |    ✅        |
-|Project Member Management        |  ❌    |    ✅        |
-|Ticket Review & Cancel        |  ❌    |    ✅        |
-|Operation Logs        |  ❌    |    ✅        |
-|Notifications        |  ❌    |    ✅        |
-|Technical Support |Standard support  |Priority support  |
-
-
+| Offering Details              | Standard | Pro                |
+|-------------------------------|----------|--------------------|
+| Server Cluster Management     | ✓       | ✓                 |
+| Server Management             | ✓     | ✓                 |
+| Project Management            | ✓       | ✓                 |
+| Environment Management        | ✓       | ✓                 |
+| Application Management        | ✓       | ✓                 |
+| Deployment & Rollback         | ✓       | ✓                 |
+| Ticket View                   | ✓       | ✓                 |
+| User Management               | ✕       | ✓                 |
+| Space Management              | ✕      | ✓                 |
+| Space Resources Management    | ✕        | ✓                |
+| Project Member Management     | ✕        | ✓                 |
+| Ticket Review & Cancel        | ✕        | ✓                 |
+| Audit Logs                    | ✕        | ✓                 |
+| Task Operation History View   | ✕        | ✓                 |
+| Activity Notifications         | ✕        | ✓                |
+| Technical Support             | Standard Support | Priority Support |
 
 If you haven't subscribed yet, go subscribe: https://celerbuild.com/pricing
